@@ -1,5 +1,5 @@
 {
-  "created_at": "2026-12-08T11:50:16.922896+00:00",
+  "created_at": "2026-12-08T12:27:51.096824+00:00",
   "self_excluded": true,
   "scope": "tracked repository files",
   "files": [
@@ -15,8 +15,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 21491,
-      "sha256": "10af417ec16ffe5d8921ce20995f0989061fe688a74527644cb12cd17445ed23"
+      "bytes": 21502,
+      "sha256": "e3a1c66c04108ac4d41bceb6eddd8e449eb1ca8b7d45d0816c07318c71bfb6ac"
     },
     {
       "path": "THIRD_PARTY_NOTICES.txt",
@@ -85,8 +85,8 @@
     },
     {
       "path": "docs/concise_implementation_design.txt",
-      "bytes": 6128,
-      "sha256": "974e8def80e368c27474fe073dbe41fa6eef33fdcd246a0851d812470163b261"
+      "bytes": 6396,
+      "sha256": "e8e4d09074c9c312d08c65be5f0e848848ded71216bfdefd05bb57ac0089a7dd"
     },
     {
       "path": "docs/free_tinker_runtime.txt",
@@ -110,13 +110,13 @@
     },
     {
       "path": "docs/submission_checklist.txt",
-      "bytes": 2288,
-      "sha256": "1e7f266672129db43fbca7de93374a38c3d663b6e8e56e828ffca9f9b662ca39"
+      "bytes": 2415,
+      "sha256": "414000d6abd3638472e763dd13213c9105817a61eba086709220d53330136b88"
     },
     {
       "path": "docs/submission_design.txt",
-      "bytes": 6128,
-      "sha256": "974e8def80e368c27474fe073dbe41fa6eef33fdcd246a0851d812470163b261"
+      "bytes": 6396,
+      "sha256": "e8e4d09074c9c312d08c65be5f0e848848ded71216bfdefd05bb57ac0089a7dd"
     },
     {
       "path": "docs/successor_stage_results.txt",

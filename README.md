@@ -10,7 +10,7 @@ in a fresh warehouse before grading its actual state.
 
 ## Reviewer entry points
 
-- Concise implementation design: [Google Doc](https://docs.google.com/document/d/1RrgzlcsTSZ8034Ppr1FHaa9b36AFtOjL9z9cK0tzknk) and [plain-text mirror](docs/submission_design.txt).
+- Concise implementation design: [Google Doc](https://docs.google.com/document/d/1RrgzlcsTSZ8034Ppr1FHaa9b36AFtOjL9z9cK0tzknk) and [integrated repository design](docs/submission_design.txt).
 - Required tests, commands and evidence: [docs/submission_checklist.txt](docs/submission_checklist.txt).
 - Official cloud runs: [native-tool run](results/official_trains_free_native_20261208/service_receipt.json) and [semantic-review run](results/official_trains_free_semantic_review_20261208/service_receipt.json).
 - Real execution-reward Tinker update: [optimizer receipt](results/tinker_free_step/receipt.json).

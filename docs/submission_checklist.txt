@@ -26,6 +26,7 @@ Design content: docs/submission_design.txt.
 Covers task/state, prompts/tools/termination, destination extension, correctness/reward, training, reward hacking, efficiency and measured RSI extension.
 Verified native Google Doc: https://docs.google.com/document/d/1RrgzlcsTSZ8034Ppr1FHaa9b36AFtOjL9z9cK0tzknk
 Public link access is enabled for viewing and commenting.
+The repository design integrates technical clarifications from the Google Doc; the Google Doc itself is maintained separately.
 
 Detailed local-model study: docs/successor_stage_results.txt.
 Current machine-readable aggregate: results/current_results.json.
