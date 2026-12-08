@@ -1,0 +1,73 @@
+{
+  "model_generated_sql_replayed_unchanged": true,
+  "original_sources_unchanged": true,
+  "training_data_changed": false,
+  "cases": [
+    {
+      "case": "original",
+      "per_column": [
+        {
+          "column": "train_id",
+          "matched_rows": 20,
+          "rows": 20
+        },
+        {
+          "column": "direction",
+          "matched_rows": 20,
+          "rows": 20
+        },
+        {
+          "column": "run_east_and_has_less_than_4_cars",
+          "matched_rows": 20,
+          "rows": 20
+        },
+        {
+          "column": "has_more_than_2_long_cars",
+          "matched_rows": 20,
+          "rows": 20
+        },
+        {
+          "column": "has_double_sided_cars_in_3rd_position",
+          "matched_rows": 20,
+          "rows": 20
+        },
+        {
+          "column": "has_rectangular_shaped_head_cars",
+          "matched_rows": 20,
+          "rows": 20
+        },
+        {
+          "column": "number_of_open_roof_car",
+          "matched_rows": 20,
+          "rows": 20
+        }
+      ],
+      "all_140_cells_match": true
+    },
+    {
+      "case": "boundary_two",
+      "train_id": 1,
+      "long_cars": 2,
+      "actual_flag": 0,
+      "expected_flag": 0,
+      "passed": true
+    },
+    {
+      "case": "boundary_three",
+      "train_id": 1,
+      "long_cars": 3,
+      "actual_flag": 1,
+      "expected_flag": 1,
+      "passed": true
+    },
+    {
+      "case": "boundary_four",
+      "train_id": 1,
+      "long_cars": 4,
+      "actual_flag": 1,
+      "expected_flag": 1,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

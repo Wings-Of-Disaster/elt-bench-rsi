@@ -1,0 +1,9 @@
+[
+  {"tool": "inspect", "args": {}},
+  {"tool": "configure_load", "args": {"source_id": "fixture.customers", "mode": "replace"}},
+  {"tool": "run_load", "args": {"source_id": "fixture.customers"}},
+  {"tool": "configure_load", "args": {"source_id": "fixture.orders", "mode": "replace"}},
+  {"tool": "run_load", "args": {"source_id": "fixture.orders"}},
+  {"tool": "sql", "args": {"statement": "CREATE TABLE customer_totals AS SELECT c.customer_id, c.customer_name, COALESCE(SUM(o.amount), 0) AS total_amount FROM customers c LEFT JOIN orders o USING (customer_id) GROUP BY c.customer_id, c.customer_name"}},
+  {"tool": "submit", "args": {}}
+]

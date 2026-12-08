@@ -1,0 +1,45 @@
+{
+  "summary": {
+    "task": "trains",
+    "official": true,
+    "protocol": "guarded-semantic-v4",
+    "model": "recorded-actions-offline-no-model-service",
+    "model_calls": 30,
+    "reward": 1.0,
+    "optimizer_steps": 0,
+    "format_repairs": 0,
+    "duplicate_sql_rejections": 0,
+    "stop_reason": "completed",
+    "final_execution_metrics": {
+      "grade/reward": 1.0,
+      "grade/raw_fraction": 1.0,
+      "grade/target_fraction": 1.0,
+      "grade/target_exact": 1.0,
+      "stop/completed": 1,
+      "time/tool_seconds": 0.3222182746976614
+    },
+    "turns": 25,
+    "fresh_replay_verified": true,
+    "semantic_review": {
+      "enabled": true,
+      "requirements": 7,
+      "plans": 1,
+      "passed_probes": 7,
+      "confirmed": true,
+      "held_submits": 0,
+      "invalidations": 0,
+      "evidence_scope": "model-authored public-spec discrepancy queries"
+    }
+  },
+  "actual_new_model_calls": 0,
+  "actual_cloud_calls": 0,
+  "recorded_action_count": 30,
+  "task_public_unchanged": true,
+  "source_csv_hashes": {
+    "cars.csv": "d36ba10381d12eef1079d830f391f28c38158c0376c6a8d317c1102efcbfc3f8",
+    "train.csv": "f3ed8d5d62147ae2f51accd86f4d960602deb5e5c0acb8313b084eceacb0ecf9"
+  },
+  "original_source_hashes_match": true,
+  "production_guard_sha256": "e203051d33f3c8154cd549e71a0e4b636ab7fe06fd3f6105f92888dbb8907769",
+  "guard_only_intercepts_review_control": true
+}

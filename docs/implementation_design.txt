@@ -1,0 +1,279 @@
+ELT-Bench RLVR implementation design
+
+Goal
+Train a language model to configure extraction/loading, transform the resulting
+tables, inspect execution feedback, and submit a replayable ELT pipeline.
+
+Environment
+Each rollout owns a new warehouse. The local adapter uses an independent
+in-memory DuckDB database. The Snowflake adapter creates a UUID-named schema,
+uses a statement timeout, and deletes its own schema during cleanup.
+The environment is stateful and single-use. New rollouts do not reuse tables.
+
+The agent sees the task specification, named sources, source column descriptions,
+target models and execution feedback. It emits one JSON tool call each turn.
+Tools are inspect, configure_load, run_load, sql and submit. Source credentials,
+evaluator SQL and expected output rows remain in trusted host-side code.
+
+Extraction and loading
+The source broker supports the five official source families used by books
+PostgreSQL, MongoDB, S3/LocalStack, the paginated custom HTTP API and flat files.
+Source IDs and source-to-table mappings are fixed by the official configuration.
+The model chooses which source to configure and when to execute its load.
+For a small initial implementation, native source clients replace Airbyte jobs.
+Consequently, this implementation evaluates data extraction and loading results,
+not proficiency with Airbyte or Terraform. Replace mode prevents append duplication.
+
+Destination interface
+Warehouse adapters implement load, execute, fetch and close. Task logic, tools,
+pipeline recording and grading do not contain Snowflake connection operations.
+MotherDuck implements the same interface with per-rollout isolated namespaces.
+Other warehouses can supply a new adapter without rewriting the environment.
+
+Submission and reward
+Successful loads and SQL mutations are recorded in order. At submit, the broker
+creates a second fresh warehouse, replays that pipeline, and grades its state.
+Working tables alone cannot earn credit. Successful SELECT queries are feedback
+and are not persisted in the submitted pipeline.
+
+Reward is 0.2 times the fraction of correctly loaded source tables plus 0.8
+times the fraction of correct target columns. It is returned only at submission.
+Explicit target_exact records complete target correctness and complete loading.
+Unexpected output columns reduce the dense target fraction and fail strict
+verification. An episode that exhausts its turn/time/context budget without
+submission gets 0.
+For official tasks, stage-2 target comparison and sorting reuse the official
+ELT-Bench evaluator, with its typed numeric comparison. Source fidelity uses a
+separate strict multiset check. This additional shaping term is not claimed to
+be the official benchmark's original aggregate score.
+
+Reward hacking controls
+The model receives no shell, filesystem, Python evaluator, arbitrary URL or
+credential tool. SQL is parsed as an AST and restricted to a single SELECT,
+CREATE TABLE/VIEW AS SELECT, or INSERT in the rollout namespace. Qualified
+tables, qualified/UDF calls, unknown functions, external readers, storage
+locations, permissions, attachment commands and multi-statements are rejected.
+DuckDB additionally disables external access. This is a deliberately restricted
+SQL interface; extending the SQL allowlist requires reviewing new capabilities.
+Source data are cached on the host and returned as copies. Graders and expected
+rows are not visible through any model tool. Training and held-out task IDs
+must not overlap. Do not give an external agent the host process or filesystem.
+
+Training
+The recipe reuses Tinker Cookbook Env, EnvGroupBuilder, RLDataset,
+RLDatasetBuilder, renderer, sampling loop and train.main. Each group member has
+its own warehouse. The default diagnostic performs one update with four model
+rollouts. AsyncConfig with sampling_steps_ahead=0 uses on-policy execution and
+the Cookbook stable_reinforce loss. The model name is supplied by the operator
+after checking service availability. No custom or simulated optimizer is used.
+
+Execution traces record every action, tool result, timing, reward and pipeline.
+Cookbook additionally records training metrics, model transcripts and checkpoints.
+An optimizer update with identical group rewards can have zero centered advantage;
+inspect reward variation and optimizer metrics before claiming learning progress.
+
+Efficiency
+Load a source once per rollout, reuse its immutable extracted frame for replay,
+and avoid grading after every SQL statement. Score all targets once at submit.
+Warehouse transitions run outside the asyncio event loop. Independent rollout
+schemas allow concurrent groups. Record extraction/load time, SQL time, grading
+time, model sampling time and total wall-clock separately before optimizing.
+A larger deployment can share immutable source snapshots across group members;
+it must never share mutable output tables or persist a prior rollout's answers.
+
+Reproducibility and current scope
+ELT-Bench pin 3b068d5f15f64541d05fbc33a817e4b08c6bf173
+Tinker Cookbook pin a8e719a50f21290d02e6e53899128ee37d1d2364
+ELT-Bench is CC BY-SA 4.0; retain its attribution and license for benchmark data.
+Tinker Cookbook is Apache-2.0. Dependencies are fetched separately, not copied
+into this repository. The small local orders fixture is diagnostic, not an
+official ELT-Bench performance result.
+
+Credentialed official trains rollouts have run against MotherDuck using original
+BIRD source tables, with submitted pipelines replayed in fresh cloud databases.
+The earlier local frozen-base protocol obtained reward0.885714 and six of seven target
+columns correct. Original and failed trajectories are retained. Following the
+applicant's account top-up, the fixed free Inkling2Mini recipe completed one
+real optimizer step on December8. Its four execution-derived rewards were
+[1,0,0,0], with typed forward/backward and optimizer success acknowledgements.
+No persistent checkpoint or paid-model fallback was requested.
+
+Optional experience iteration
+--experience-mode defaults to off. write-only collects verified categories;
+read-only injects a fixed bank; read-write updates it between completed groups.
+The trusted fresh-replay certificate requires both complete source fidelity and
+target correctness. A reward value alone cannot authorize memory admission.
+One immutable snapshot is captured before siblings begin. Cookbook's completed
+group hook admits experience; cleanup never does. Held-out groups have no bank.
+The split/origin-scoped store accepts only host-defined generic tool/repair
+categories and counts. It never reads raw traces, SQL, source rows or gold.
+Scripted diagnostics cannot silently seed a model-training bank. Details and
+ablation controls are in docs/experience_iteration_design.txt.
+
+Official CSV compatibility
+Gold uses the same dtype=str and keep_default_na=True parsing as the pinned
+official evaluator. An offline roundtrip of all three books target CSVs receives
+full target-column credit; deliberately corrupting data reduces it. This is a
+host-side comparator test with no model and no raw-source completion credit.
+
+State-conditioned teaching selection
+A local extension learns which verified teaching experiences to combine for the
+current learner. Four task families use independent Python warehouse-state
+oracles for version/status ordering, join multiplicity, as-of boundaries and
+NULL predicates. Separate training-probe, inner-dev, research-dev and final-audit
+instance lists are fixed before training.
+
+The four menus are ordinary/ordinary, A/ordinary, ordinary/B and A/B. A contrasts
+a newer cancelled record with an older paid version; B supplies the reverse
+case. Teaching bundles contain model-generated training trajectories that pass
+fresh replay. Four child adapters start from the same parent with empty AdamW
+states and equal assistant-token budgets. These inner teaching updates use SFT
+on verified repairs, alongside the separate execution-reward RLVR recipe.
+
+A separate researcher adapter assigns normalized sequence probabilities to the
+four menus. Its update maximizes their exact expected execution gain, measured
+by running the trained children on inner-dev. Fresh-state evaluation restores
+two actual child checkpoints, remeasures their training probes and reruns all
+four teaching trials before comparing the old and new researchers. The main
+evaluation uses the same menu distribution as training; greedy choices are
+reported separately. No researcher is automatically promoted, and final-audit
+outcomes do not guide selection. Child weights and execution receipts are bound
+to file hashes before their rewards can train the researcher.
+
+Current verification
+The latest source checks cover233 unique tests across the isolated CPU training
+and original GPU dependency environments, including PEFT roundtrip verification. The free-model optimizer entry also passed its eight offline tests
+independently. Checks include real DuckDB replay, independent warehouse oracles,
+equal-budget forks, researcher gradients and new-state selection.
+Seven completed8B seeds produced1120 learner and168 researcher updates in the
+original teaching experiment; one original teacher-admission failure is recorded
+separately. Credentialed official trains rollouts and fresh-database replay are
+complete. The latest free-model official pipelines match all seven target columns. The
+free Tinker recipe has completed one acknowledged optimizer step.
+
+Credentialed destination setup
+A real MotherDuck Lite account without a credit card has now passed an isolated
+five-query cloud connectivity test with two rows and complete database cleanup.
+The MotherDuck destination adapter now reuses the restricted DuckDB SQL and
+DataFrame loading interface with one isolated cloud database per rollout and
+fresh replay. A real two-row adapter integration passed load, execute, fetch
+and database deletion. Failed cleanup retains warehouse/environment references
+for an explicit host-visible retry. The official ELT task rollout and fresh-database replay have since executed;
+the fixed free Tinker recipe has since completed one acknowledged optimizer step.
+
+Local teacher-researcher extension
+A teacher generates complete ELT trajectories and must pass execution on TRAIN
+contract counterexamples. Actual failed input/output witnesses guide revisions,
+without reference SQL. Teacher reasoning/inference cost is logged separately.
+Only its generated final tool JSON enters learner imitation; failed actions and
+private thoughts are excluded. Each menu uses exactly8192 assistant tokens and
+eight learner updates. A finite-menu researcher learns from measured learner
+execution gains. Initial/after00/afterAB states train it; fresh A0/0B states
+evaluate it, alongside uniform and a training-selected fixed menu. A fixed
+initial policy supports sequence-prior calibration. A final audit split remains
+reserved. These synthetic local studies supplement the actual Tinker recipe.
+
+Measured selector and protocol results,2026-12-07
+On14 fresh learner states from7 completed seeds, the calibrated trained
+researcher gives mean expected teaching gain11.19519 percentage points; the
+training-selected fixed menu gives11.16071 percentage points. Their difference
+is0.03447 percentage points. Six of seven state pairs share a best fixed menu.
+The original failed seed139 is excluded from that completed-seed comparison and
+retained as a failed run. Independent protocol ablations use fresh TRAIN tasks,
+not official target answers; source type/value summaries improved the evaluated
+adapter from6/8 to8/8 exact pipelines in the single-family panel, while the
+frozen base already scored8/8 under the original protocol. All cross-family
+base/adapter comparisons and failures remain available in execution receipts.
+
+Evaluation batch configuration
+The parallel runner exposes --eval-batch-size and forwards it to each worker
+as --batch-size. The parent plan and child manifest record the actual value.
+Historical default1 is retained; new runs explicitly choose a value after
+measuring throughput and peak memory. Real prepare-only parent/child CLI
+tests cover propagation of16, preservation of1, and rejection of0 before
+workers start. This change does not rewrite completed experiments.
+
+Verified program-memory checkpoint,2026-12-07
+The current delivery checkpoint learns from model-generated SQL programs that
+pass execution on24 independent TRAIN instances. Program memory is rebound to
+new table names and source identifiers, then replayed before learner updates.
+The frozen A32-to-AB32 learner uses64 actual AdamW updates and65536 supervised
+assistant tokens. Its adapter can be reloaded independently with matching hashes.
+
+The base and frozen candidate ran the same64 final-audit tasks with matching
+panel hashes, batch8, ten turns and source-profile feedback. Exact pipeline
+success increased from16/64 to48/64, or25% to75%. Version/status, as-of and NULL
+families each reach16/16; join multiplicity reaches0/16. The checkpoint was
+frozen before this audit. This result measures learning from verified program
+experience. The new curriculum experiments still have a common best AB menu,
+so measured extra gain from state-adaptive teaching selection is0.
+
+A separate official MotherDuck rollout of this candidate used8 model calls and
+returned0 after repeated failed SQL. The earlier local frozen-base result was
+reward0.885714 with6/7 target columns correct. Real Tinker optimization subsequently completed one step on
+the fixed free model. These receipts are separate from the local64-step
+learning result.
+
+Protocol transfer and recursive generation,2026-12-07
+Aligning the training prompt and pending-load observations with inference fixed
+the candidate's failure to load both sources. An additional public catalog maps
+loading-tool source IDs to SQL table names and lists successfully created
+relations. In a separate16-task TRAIN panel, candidate namespace rejections
+fell from44 to0 while exact success remained8/16. Base success changed from9/16
+to8/16. Catalog visibility resolves naming errors; SQL semantics remain the
+next measured bottleneck. The original audit and checkpoint remain frozen.
+
+Matched generation and independent TRAIN contracts tested whether the frozen
+learner could supply useful successor experience. The initial8B teacher produced
+60 candidates with zero full admissions. A separate14B teacher generated four
+candidates, two of which passed the source task and all three new TRAIN contracts.
+Both admitted programs solve as-of selection. Empty-group retention remained
+unresolved.
+
+Equal-budget16-update/16384-token pilots forked the same P1. New as-of replay
+improved its as-of TRAIN score to18/18 but reduced version/status retention from
+2/2 to0/2. Alternating eight old-version and eight as-of updates restored2/2
+retention. Four separate TRAIN-instance sets each reproduced old21/24 versus
+new22/24. These repetitions did not select a checkpoint using final-audit scores.
+
+The fixed first-pilot checkpoints were then tested on64 fresh audit_v2 tasks:
+P0 scored12/64, P1 34/64, matched old-experience P2 41/64 and new-experience P2
+43/64. The new P2 gained nine successes with no losses against P1 and two with
+no losses against the matched old P2. Version/status remained16/16, as-of reached
+15/16, NULL remained12/16 and join multiplicity remained0/16. The original audit
+is separate and unchanged. On another fresh TRAIN generation cohort, P1 admitted
+3/16 successor programs; both old and new P2 admitted8/16 under matched budgets.
+
+Free Tinker execution,2026-12-08
+The requested and served model both matched
+thinkingmachines/Inkling-2-Mini:peft:65536:free. Four genuine sampled rollouts
+received execution rewards[1,0,0,0], producing centered advantages
+[0.75,-0.25,-0.25,-0.25]. Cookbook assembled13 datums with7094 nonzero-advantage
+tokens. The service acknowledged one ForwardBackwardOutput and one
+OptimStepResponse. Independent local re-execution reproduced all four rewards.
+The successful trajectory passed fresh-warehouse replay. These are diagnostic
+DuckDB rewards; official credentialed ELT-Bench results are recorded separately.
+Raw actions, sampled sequence IDs, log probabilities, datum hashes and API
+acknowledgements are retained in results/tinker_free_step in the delivery.
+
+Loading efficiency
+The14B teacher stalled while materializing remote safetensors mmap pages on the
+GPU. Sequentially staging its29.55GB weights onto node-local scratch allowed
+loading and generation to finish. Initial cached reads were fast; cold shards
+measured about67MB/s. Loading, staging and sampling are recorded separately.
+The verified single-GPU generation rate was about46tokens/s before scaling.
+
+Official semantic repair verification, December8
+The fixed free Inkling2Mini model completed two actual MotherDuck official trains
+rollouts, with19 and30 model calls. Both scored reward1.0, all7 target columns
+correct, and passed fresh-database replay. All cloud namespaces were cleaned.
+Independent replay matched140/140 cells. Counts2,3,4 give flags0,1,1.
+Native tool arguments are decoded without rewriting SQL. Optional public-spec
+semantic review requires model-written discrepancy probes, actual zero-row query
+evidence and explicit confirmation; default behavior remains unchanged.
+The final guard was also checked by replaying the30 recorded model actions in
+a new local warehouse, without additional model calls.233 current unique tests
+have passing executions across the documented dependency environments.
+These inference results use the free model and are separate from local RSI
+checkpoint results. The real Tinker optimizer count remains1. Postfix diagnostic
+sampling succeeded12/12; equal rewards produced zero advantages and no new step.

@@ -1,0 +1,11 @@
+ELT-Bench
+https://github.com/uiuc-kang-lab/ELT-Bench
+Pinned revision 3b068d5f15f64541d05fbc33a817e4b08c6bf173
+Official repository and benchmark data are identified upstream as CC BY-SA 4.0.
+Fetched separately by bootstrap; not redistributed in this repository.
+
+Tinker Cookbook
+https://github.com/thinking-machines-lab/tinker-cookbook
+Pinned revision a8e719a50f21290d02e6e53899128ee37d1d2364
+Apache License 2.0.
+Imported as a dependency, fetched separately; not redistributed here.

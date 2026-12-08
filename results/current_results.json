@@ -1,0 +1,125 @@
+{
+  "updated_at": "2026-12-08T06:46:51.225048+00:00",
+  "benchmark_scope": "synthetic local ELT studies, with model seeds/panels explicitly separate per experiment",
+  "base_model": "Qwen/Qwen3-8B",
+  "base_checkpoint_sha256": "7b9847a1e1530259c3b60505e32f1c8aa99ca20bd26c8de4ac5ede00262cc347",
+  "round3": {
+    "completed_seeds": 8,
+    "learner_optimizer_steps": 1280,
+    "researcher_optimizer_steps": 168,
+    "relative_expected_gain_pp": 1.6614451805810226,
+    "seed_bootstrap_95_pp": [
+      0.4739012351963723,
+      2.9090529459836034
+    ],
+    "parent_absolute_delta_pp": -0.9814016461943353,
+    "candidate_absolute_delta_pp": 0.6800435343866873,
+    "uniform_absolute_delta_pp": 2.3193359375,
+    "training_selected_fixed_absolute_delta_pp": 8.10546875
+  },
+  "failed_contract_run": {
+    "attempts": 220,
+    "admitted": 2,
+    "generated_completion_tokens": 49222,
+    "complete_teaching_triplets": 0,
+    "learner_optimizer_steps": 0
+  },
+  "reasoning_pilot": {
+    "task_attempts": 3,
+    "tasks_admitted": 3,
+    "complete_triplets": 1,
+    "learner_optimizer_steps": 0,
+    "generated_completion_tokens": 16837
+  },
+  "active_experiment": {
+    "id": "official-free-semantic-repair-20261208",
+    "status": "completed",
+    "live_official_runs": 2,
+    "target_columns_exact": 7,
+    "target_columns_total": 7,
+    "reward": 1.0,
+    "fresh_replay_verified": true,
+    "final_source_recorded_replay": "semantic_review_recorded_replay_20261208/verification_receipt.json"
+  },
+  "acceptance": {
+    "credential_free_integration": "233_unique_tests_verified_across_documented_environments",
+    "official_credentialed_model_rollout": "two_free_model_motherduck_runs_7_of_7_fresh_replay_verified",
+    "tinker_optimizer_steps": 1,
+    "tinker_access": "fixed_free_model_training_and_sampling_verified",
+    "tinker_receipt": "tinker_free_step/receipt.json",
+    "tinker_independent_verification": "tinker_free_step/root_verification.json",
+    "earlier_local_official": {
+      "official_base_reward": 0.8857142857142857,
+      "official_target_columns_exact": 6,
+      "official_target_columns_total": 7,
+      "official_full_target_verified": false
+    },
+    "official_current_model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+    "official_reward": 1.0,
+    "official_target_columns_exact": 7,
+    "official_target_columns_total": 7,
+    "official_full_target_verified": true,
+    "independent_cells_correct": 140,
+    "independent_cells_total": 140,
+    "postfix_sampling_successes": 12,
+    "postfix_sampling_rollouts": 12,
+    "postfix_additional_optimizer_steps": 0
+  },
+  "checkpoint_release": {
+    "selected": "learner-memory-A-AB",
+    "status": "64_paired_final_audit_tasks_and_GPU_reload_verified",
+    "training_optimizer_steps": 64,
+    "training_supervised_tokens": 65536,
+    "base_exact": "16/64",
+    "candidate_exact": "48/64",
+    "paired_exact_gain_pp": 50.0,
+    "official_candidate_reward": 0.0
+  },
+  "round4_and_protocol_results": "round4_and_protocol_results.json",
+  "adaptive_researcher_latest": {
+    "common_optimal_menu": "AB",
+    "measured_extra_gain": 0,
+    "new_researcher_optimizer_steps": 0
+  },
+  "memory_eight_seed_replication": {
+    "finished_at": "2026-12-07T15:29:59.395296+00:00",
+    "checked_at": "2026-12-07T15:31:19.960359+00:00",
+    "scheme": "A32; reset optimizer;A16+B16",
+    "planned_repetitions": 8,
+    "completed_repetitions": 8,
+    "failures": [],
+    "unit": "LoRA initialization seed with fixed pretrained Qwen3-8B and fixed64 data tasks",
+    "seeds": [
+      71,
+      83,
+      97,
+      109,
+      113,
+      127,
+      139,
+      151
+    ],
+    "optimizer_steps_completed": 512,
+    "supervised_tokens_completed": 524288,
+    "teacher_model_generations_in_repeat": 0,
+    "program_memories": "same model-generated, execution-verified A/B bundles",
+    "tasks_per_repetition": 64,
+    "fresh_model_selection_on_audit": false,
+    "published_checkpoint_unchanged": "original seed71 A32->AB32,023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+    "mean_exact_success_rate": 0.724609375,
+    "sample_standard_deviation": 0.02199821801833373,
+    "minimum": 0.6875,
+    "maximum": 0.75,
+    "researcher_optimizer_steps": 0,
+    "tinker_optimizer_steps": 0
+  },
+  "primary_checkpoint": "learner-memory-P2-strongteacher-rehearsal",
+  "successor_audit": "audit_v2_complete.json",
+  "successor_audit_successes": {
+    "P0": 12,
+    "P1": 34,
+    "P2old": 41,
+    "P2new": 43,
+    "tasks_per_model": 64
+  }
+}

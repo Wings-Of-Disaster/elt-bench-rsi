@@ -1,0 +1,39 @@
+Frozen successor-stage results
+
+Selected checkpoint: first mixed TRAIN pilot, before four-course-set replication and audit.
+Parent P1:64 updates/65536 supervised tokens. Successor P2:16 additional updates/16384 tokens, balanced8192 version/8192 asof.
+
+New same-panel audit_v2
+P0 12/64
+P1 34/64
+P2 old experience41/64
+P2 new experience43/64
+New vs P1:9 wins/0 losses. New vs old:2 wins/0 losses.
+Version retention16/16 for P1 and both successors. As-of6/16 to13/16(old) to15/16(new). Null12/16 each, joins0/16 each.
+
+Matched successor-teacher TRAIN cohort
+P1 3/16 admitted,2895 completion tokens.
+P2old8/16,2864 tokens.
+P2new8/16,3013 tokens.
+Both successors improve asof teacher admission; their rates match each other.
+
+Earlier14B base official MotherDuck rollout:8 model calls, reward0.885714,6/7 target columns,fresh full verificationfalse. Cloud namespace cleanup verified.
+
+Original64-task checkpoint audit remains base16/64 toP1 48/64.
+233 unique tests verified across the local-model and free-Tinker CPU environments; see results/test_environment_matrix.json.
+Tinker real optimizer receipts are recorded separately.
+
+Official semantic repair verification, December8
+The fixed free Inkling2Mini model completed two actual MotherDuck official trains
+rollouts, with19 and30 model calls. Both scored reward1.0, all7 target columns
+correct, and passed fresh-database replay. All cloud namespaces were cleaned.
+Independent replay matched140/140 cells. Counts2,3,4 give flags0,1,1.
+Native tool arguments are decoded without rewriting SQL. Optional public-spec
+semantic review requires model-written discrepancy probes, actual zero-row query
+evidence and explicit confirmation; default behavior remains unchanged.
+The final guard was also checked by replaying the30 recorded model actions in
+a new local warehouse, without additional model calls.233 current unique tests
+have passing executions across the documented dependency environments.
+These inference results use the free model and are separate from local RSI
+checkpoint results. The real Tinker optimizer count remains1. Postfix diagnostic
+sampling succeeded12/12; equal rewards produced zero advantages and no new step.

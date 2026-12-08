@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elt-bench-rlvr"
+version = "0.1.0"
+requires-python = ">=3.11"
+description = "Execution-graded ELT environments and a Tinker Cookbook RL recipe"
+dependencies = ["duckdb>=1.2,<2", "sqlglot>=26,<31", "PyYAML>=6", "pandas>=2", "numpy>=1.24"]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "requests>=2.32"]
+snowflake = ["snowflake-connector-python[pandas]>=3.14", "psycopg[binary]>=3.2", "pymongo>=4.11", "boto3>=1.35", "requests>=2.32"]
+train = ["tinker-cookbook @ git+https://github.com/thinking-machines-lab/tinker-cookbook.git@a8e719a50f21290d02e6e53899128ee37d1d2364"]
+local = ["torch>=2.5", "transformers>=4.51,<6", "peft>=0.15,<1", "accelerate>=1,<2"]
+
+[project.scripts]
+elt-rlvr = "elt_rlvr.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

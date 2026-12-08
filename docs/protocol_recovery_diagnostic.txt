@@ -1,0 +1,26 @@
+Protocol recovery diagnostics
+
+The optional guarded-v1 runner supplies bounded observed source types/categories,
+repairs only missing final JSON object braces, stops unfinished thinking, and
+limits repeated identical failing SQL. It never supplies transformation SQL or
+expected target rows. Frozen original studies retain their protocols.
+
+Latest full suite: 170 passed, zero skipped. The protocol-focused suite has 13
+passing tests. A controlled malformed-JSON test performs real warehouse replay:
+strict reward 0; guarded reward 1 with full target verification.
+
+Three eight-GPU inference comparisons completed in 66.05, 86.39, and 116.66 seconds.
+All workers exited zero. They perform no optimizer updates. On eight new TRAIN
+order tasks, selected-adapter strict solved 6/8 and source-profile/full solved 8/8.
+The matched untrained base solved 8/8 strict and 7/8 with source profiles. On a
+separate four-family TRAIN panel, adapter strict solved 1/8 and profile solved 2/8;
+base strict solved 1/8. Full numeric results and identities are recorded in
+results/round4_and_protocol_results.json.
+
+The official trains task remains outside teaching data. Its untrained base with
+guarded-v1 completed an 8-call MotherDuck rollout and fresh cloud replay with
+reward 0.8857142857, raw loading 1.0 and six of seven exact output columns. Full
+target verification is false. The recorded adapter with the same protocol scored
+zero and hit the repeated-failing-SQL limit. Earlier failed runs remain retained.
+
+Tinker optimizer steps: zero; the last service capability call returned HTTP402.

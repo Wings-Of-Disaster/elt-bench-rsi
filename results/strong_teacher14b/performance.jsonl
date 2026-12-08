@@ -1,0 +1,42 @@
+{"at": "2026-12-07T16:54:46.158802+00:00", "wall_seconds": 0.15670678298920393, "event": "strong_teacher_start", "model": "/mnt/nas3/chenqiyuan/models/Qwen/Qwen3-14B", "model_identity": "4af303cd10f39a61e869cf225768f2b297335dc4e32183d056bb8f387b622b6b", "training_model_is_external_teacher": true}
+{"at": "2026-12-07T16:54:46.198523+00:00", "wall_seconds": 0.19642411899985746, "event": "local_stage_start", "bytes": 29552613776, "path": "/tmp/uiuc-strongteacher14b-q13fzaak"}
+{"at": "2026-12-07T16:54:46.227025+00:00", "wall_seconds": 0.22492783900815994, "event": "local_stage_file", "file": ".gitattributes", "bytes": 1570, "seconds": 0.022322078002616763}
+{"at": "2026-12-07T16:54:46.259186+00:00", "wall_seconds": 0.2570881849969737, "event": "local_stage_file", "file": "LICENSE", "bytes": 11343, "seconds": 0.02777517298818566}
+{"at": "2026-12-07T16:54:46.301624+00:00", "wall_seconds": 0.29953931699856184, "event": "local_stage_file", "file": "README.md", "bytes": 16670, "seconds": 0.03807644298649393}
+{"at": "2026-12-07T16:54:46.309020+00:00", "wall_seconds": 0.3069235509901773, "event": "local_stage_file", "file": "config.json", "bytes": 728, "seconds": 0.0018726620182860643}
+{"at": "2026-12-07T16:54:46.334433+00:00", "wall_seconds": 0.33233573599136434, "event": "local_stage_file", "file": "generation_config.json", "bytes": 239, "seconds": 0.019761367002502084}
+{"at": "2026-12-07T16:54:46.396501+00:00", "wall_seconds": 0.3944037900073454, "event": "local_stage_file", "file": "merges.txt", "bytes": 1671853, "seconds": 0.05723057099385187}
+{"at": "2026-12-07T16:54:48.941711+00:00", "wall_seconds": 2.939625133003574, "event": "local_stage_file", "file": "model-00001-of-00008.safetensors", "bytes": 3841788544, "seconds": 2.538747743004933}
+{"at": "2026-12-07T16:54:51.578053+00:00", "wall_seconds": 5.575972460996127, "event": "local_stage_file", "file": "model-00002-of-00008.safetensors", "bytes": 3963750816, "seconds": 2.631194487999892}
+{"at": "2026-12-07T16:54:58.761851+00:00", "wall_seconds": 12.759771367011126, "event": "local_stage_file", "file": "model-00003-of-00008.safetensors", "bytes": 3963750880, "seconds": 7.177401307999389}
+{"at": "2026-12-07T16:55:57.092129+00:00", "wall_seconds": 71.09004804099095, "event": "local_stage_file", "file": "model-00004-of-00008.safetensors", "bytes": 3963750880, "seconds": 58.32267656401382}
+{"at": "2026-12-07T16:56:55.985041+00:00", "wall_seconds": 129.98296155399294, "event": "local_stage_file", "file": "model-00005-of-00008.safetensors", "bytes": 3963750880, "seconds": 58.88678085702122}
+{"at": "2026-12-07T16:57:54.325615+00:00", "wall_seconds": 188.3235355009965, "event": "local_stage_file", "file": "model-00006-of-00008.safetensors", "bytes": 3963750880, "seconds": 58.335554563993355}
+{"at": "2026-12-07T16:58:51.014974+00:00", "wall_seconds": 245.0128927080077, "event": "local_stage_file", "file": "model-00007-of-00008.safetensors", "bytes": 3963750880, "seconds": 56.68418663201737}
+{"at": "2026-12-07T16:58:57.205642+00:00", "wall_seconds": 251.20355586800724, "event": "local_stage_file", "file": "model-00008-of-00008.safetensors", "bytes": 1912371880, "seconds": 6.184237290988676}
+{"at": "2026-12-07T16:58:57.212474+00:00", "wall_seconds": 251.21038127600332, "event": "local_stage_file", "file": "model.safetensors.index.json", "bytes": 36514, "seconds": 0.0018351339967921376}
+{"at": "2026-12-07T16:58:57.226534+00:00", "wall_seconds": 251.22443618200487, "event": "local_stage_file", "file": "tokenizer.json", "bytes": 11422654, "seconds": 0.009255520009901375}
+{"at": "2026-12-07T16:58:57.233036+00:00", "wall_seconds": 251.23093740499462, "event": "local_stage_file", "file": "tokenizer_config.json", "bytes": 9732, "seconds": 0.0016583380056545138}
+{"at": "2026-12-07T16:58:57.293150+00:00", "wall_seconds": 251.29105304699624, "event": "local_stage_file", "file": "vocab.json", "bytes": 2776833, "seconds": 0.05556849899585359}
+{"at": "2026-12-07T16:58:57.298007+00:00", "wall_seconds": 251.29590489598922, "event": "local_stage_complete", "path": "/tmp/uiuc-strongteacher14b-q13fzaak"}
+{"at": "2026-12-07T16:59:02.451692+00:00", "wall_seconds": 256.44959643500624, "event": "tokenizer_load_start", "model": "/tmp/uiuc-strongteacher14b-q13fzaak"}
+{"at": "2026-12-07T16:59:03.275158+00:00", "wall_seconds": 257.2730703190027, "event": "tokenizer_loaded"}
+{"at": "2026-12-07T16:59:03.279714+00:00", "wall_seconds": 257.2776137200126, "event": "model_load_start"}
+{"at": "2026-12-07T16:59:08.220795+00:00", "wall_seconds": 262.218707802007, "event": "model_loaded"}
+{"at": "2026-12-07T16:59:08.224932+00:00", "wall_seconds": 262.22283027600497, "event": "peft_setup_start"}
+{"at": "2026-12-07T16:59:08.393933+00:00", "wall_seconds": 262.3918409970065, "event": "peft_setup_complete"}
+{"at": "2026-12-07T16:59:08.768104+00:00", "wall_seconds": 262.7660103359958, "event": "generation_start", "batch_size": 4, "max_tokens": 768, "prompt_lengths": [625, 625, 670, 670]}
+{"at": "2026-12-07T16:59:12.002662+00:00", "wall_seconds": 266.0005724609946, "event": "generation_complete", "batch_size": 4, "elapsed_seconds": 3.2345376379962545, "generated_tokens": 48, "tokens_per_second": 14.839833500819996}
+{"at": "2026-12-07T16:59:12.018713+00:00", "wall_seconds": 266.01661736299866, "event": "generation_start", "batch_size": 4, "max_tokens": 768, "prompt_lengths": [1019, 1019, 1107, 1107]}
+{"at": "2026-12-07T16:59:13.548819+00:00", "wall_seconds": 267.54673904099036, "event": "generation_complete", "batch_size": 4, "elapsed_seconds": 1.5300819929980207, "generated_tokens": 104, "tokens_per_second": 67.97021367216007}
+{"at": "2026-12-07T16:59:13.566438+00:00", "wall_seconds": 267.5643417869869, "event": "generation_start", "batch_size": 4, "max_tokens": 768, "prompt_lengths": [1165, 1165, 1251, 1251]}
+{"at": "2026-12-07T16:59:14.957765+00:00", "wall_seconds": 268.9556765530142, "event": "generation_complete", "batch_size": 4, "elapsed_seconds": 1.3913180849922355, "generated_tokens": 80, "tokens_per_second": 57.49943227428576}
+{"at": "2026-12-07T16:59:14.997207+00:00", "wall_seconds": 268.9951108410023, "event": "generation_start", "batch_size": 4, "max_tokens": 768, "prompt_lengths": [1523, 1523, 1640, 1640]}
+{"at": "2026-12-07T16:59:17.044184+00:00", "wall_seconds": 271.04209834200446, "event": "generation_complete", "batch_size": 4, "elapsed_seconds": 2.046957305021351, "generated_tokens": 110, "tokens_per_second": 53.738297193674306}
+{"at": "2026-12-07T16:59:17.064678+00:00", "wall_seconds": 271.06258252300904, "event": "generation_start", "batch_size": 4, "max_tokens": 768, "prompt_lengths": [1679, 1679, 1790, 1790]}
+{"at": "2026-12-07T16:59:18.934657+00:00", "wall_seconds": 272.9325688079989, "event": "generation_complete", "batch_size": 4, "elapsed_seconds": 1.86995814400143, "generated_tokens": 86, "tokens_per_second": 45.990334209284974}
+{"at": "2026-12-07T16:59:18.978964+00:00", "wall_seconds": 272.9768685440067, "event": "generation_start", "batch_size": 4, "max_tokens": 768, "prompt_lengths": [1920, 1920, 2177, 2177]}
+{"at": "2026-12-07T16:59:26.402185+00:00", "wall_seconds": 280.4000943590072, "event": "generation_complete", "batch_size": 4, "elapsed_seconds": 7.423199946992099, "generated_tokens": 449, "tokens_per_second": 60.48604418663625}
+{"at": "2026-12-07T16:59:26.491676+00:00", "wall_seconds": 280.4895813979965, "event": "generation_start", "batch_size": 4, "max_tokens": 768, "prompt_lengths": [2128, 2126, 2399, 2400]}
+{"at": "2026-12-07T16:59:28.317174+00:00", "wall_seconds": 282.31508574000327, "event": "generation_complete", "batch_size": 4, "elapsed_seconds": 1.8254904609930236, "generated_tokens": 48, "tokens_per_second": 26.29430338074138}
+{"at": "2026-12-07T16:59:29.312297+00:00", "wall_seconds": 283.31020503898617, "event": "strong_teacher_complete", "status": "strong_teacher_admission_complete", "model": "/mnt/nas3/chenqiyuan/models/Qwen/Qwen3-14B", "external_teacher": true, "candidates": 4, "admitted": 2, "optimizer_steps": 0, "generated_completion_tokens": 925, "elapsed_seconds": 283.3028661480057, "official_data_used": false, "final_audit_used": false, "model_identity": "4af303cd10f39a61e869cf225768f2b297335dc4e32183d056bb8f387b622b6b"}

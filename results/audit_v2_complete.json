@@ -1,0 +1,186 @@
+{
+  "checked_at": "2026-12-07T17:32:28.047628+00:00",
+  "run": "/mnt/nas3/liuge/runs/uiuc_elt_rsi/uiuc-audit-v2-20261207/artifacts/parallel_teacher",
+  "freeze_manifest": "/root/.local/state/phd-applications/uiuc_interactive72h_20261206/audit_v2_pre_registration.json",
+  "full_panel_sha256": "b140519ba05fc6de0010641083e38f8a21439d34a83d9a544cf80a7c3ae22b57",
+  "tasks_per_model": 64,
+  "models": {
+    "P0": {
+      "successes": 12,
+      "count": 64,
+      "mean_reward": 0.59375,
+      "tool_errors": 30,
+      "mean_turns": 6.9375,
+      "generated_tokens": 17156,
+      "max_worker_wall_seconds": 144.77829317498254,
+      "by_family": {
+        "version_status": {
+          "successes": 0,
+          "count": 16
+        },
+        "join_multiplicity": {
+          "successes": 0,
+          "count": 16
+        },
+        "asof_boundary": {
+          "successes": 0,
+          "count": 16
+        },
+        "null_predicates": {
+          "successes": 12,
+          "count": 16
+        }
+      },
+      "by_format": {
+        "original": {
+          "successes": 8,
+          "count": 32
+        },
+        "described_namespace": {
+          "successes": 4,
+          "count": 32
+        }
+      }
+    },
+    "P1": {
+      "successes": 34,
+      "count": 64,
+      "mean_reward": 0.7989583333333333,
+      "tool_errors": 10,
+      "mean_turns": 5.625,
+      "generated_tokens": 17457,
+      "max_worker_wall_seconds": 299.0700272580143,
+      "by_family": {
+        "version_status": {
+          "successes": 16,
+          "count": 16
+        },
+        "join_multiplicity": {
+          "successes": 0,
+          "count": 16
+        },
+        "asof_boundary": {
+          "successes": 6,
+          "count": 16
+        },
+        "null_predicates": {
+          "successes": 12,
+          "count": 16
+        }
+      },
+      "by_format": {
+        "original": {
+          "successes": 22,
+          "count": 32
+        },
+        "described_namespace": {
+          "successes": 12,
+          "count": 32
+        }
+      }
+    },
+    "P2old": {
+      "successes": 41,
+      "count": 64,
+      "mean_reward": 0.8562500000000001,
+      "tool_errors": 0,
+      "mean_turns": 5.5,
+      "generated_tokens": 12163,
+      "max_worker_wall_seconds": 79.27543436398264,
+      "by_family": {
+        "version_status": {
+          "successes": 16,
+          "count": 16
+        },
+        "join_multiplicity": {
+          "successes": 0,
+          "count": 16
+        },
+        "asof_boundary": {
+          "successes": 13,
+          "count": 16
+        },
+        "null_predicates": {
+          "successes": 12,
+          "count": 16
+        }
+      },
+      "by_format": {
+        "original": {
+          "successes": 21,
+          "count": 32
+        },
+        "described_namespace": {
+          "successes": 20,
+          "count": 32
+        }
+      }
+    },
+    "P2new": {
+      "successes": 43,
+      "count": 64,
+      "mean_reward": 0.86875,
+      "tool_errors": 1,
+      "mean_turns": 5.515625,
+      "generated_tokens": 12571,
+      "max_worker_wall_seconds": 82.08901219500694,
+      "by_family": {
+        "version_status": {
+          "successes": 16,
+          "count": 16
+        },
+        "join_multiplicity": {
+          "successes": 0,
+          "count": 16
+        },
+        "asof_boundary": {
+          "successes": 15,
+          "count": 16
+        },
+        "null_predicates": {
+          "successes": 12,
+          "count": 16
+        }
+      },
+      "by_format": {
+        "original": {
+          "successes": 23,
+          "count": 32
+        },
+        "described_namespace": {
+          "successes": 20,
+          "count": 32
+        }
+      }
+    }
+  },
+  "paired": {
+    "P2new_vs_P1": {
+      "wins": 9,
+      "losses": 0,
+      "ties": 55,
+      "net_successes": 9,
+      "percentage_point_difference": 14.0625
+    },
+    "P2old_vs_P1": {
+      "wins": 9,
+      "losses": 2,
+      "ties": 53,
+      "net_successes": 7,
+      "percentage_point_difference": 10.9375
+    },
+    "P2new_vs_P2old": {
+      "wins": 2,
+      "losses": 0,
+      "ties": 62,
+      "net_successes": 2,
+      "percentage_point_difference": 3.125
+    }
+  },
+  "optimizer_steps_in_audit": 0,
+  "all8_workers_completed": true,
+  "all_checkpoint_and_panel_hashes_match": true,
+  "source_checkpoint_frozen_before_audit": true,
+  "official_task_used": false,
+  "null_empty_group_boundary_cases": 4
+}

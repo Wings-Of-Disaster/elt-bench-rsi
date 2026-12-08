@@ -1,0 +1,238 @@
+[
+  {
+    "round": 0,
+    "candidate": 0,
+    "source_reward": 1.0,
+    "source_verified": true,
+    "completion_tokens": 203,
+    "retokenized_completion_tokens": null,
+    "fingerprints": {
+      "raw": "16301865d8fcf7c27373a4f78a84a13b28fcad95ac660f88e8e695498c5b44d0",
+      "whitespace_normalized": "16301865d8fcf7c27373a4f78a84a13b28fcad95ac660f88e8e695498c5b44d0",
+      "table_alias_normalized": "9d2310256caa90514c4f2cf281dc1d1128cb1f36edef3b16a591c420b6c1f9a6"
+    },
+    "admitted": true,
+    "contract": {
+      "source_task_sha256": "6c92eb2a2a0486e31f385fece27949ae591f34db1c6eeda52e4f512d41cb2837",
+      "challenge_count": 3,
+      "passed": 3,
+      "admitted": true,
+      "challenges": [
+        {
+          "task_id": "protocol_transfer_asof_boundary_train_1500000_independent",
+          "task_sha256": "6c99ee77ca565df7450feafa0b52a6c62984f98db7aa02e5ee3b98ea7d092954",
+          "challenge_mode": "independent_values",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        },
+        {
+          "task_id": "protocol_transfer_asof_boundary_train_1500000_shifted_identifiers",
+          "task_sha256": "c597965ce592f4191f62207c30aa64b4fe539453a892595810f527941f18f799",
+          "challenge_mode": "shifted_identifiers",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        },
+        {
+          "task_id": "protocol_transfer_asof_boundary_train_1500000_missing_history_or_empty_group",
+          "task_sha256": "86b4adaf1044654456bd6cd621c8c58c828e8ee10df60585e7dd41bd573a7b90",
+          "challenge_mode": "missing_history_or_empty_group",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        }
+      ]
+    },
+    "pipeline_sha256": "16301865d8fcf7c27373a4f78a84a13b28fcad95ac660f88e8e695498c5b44d0",
+    "pipeline": [
+      {
+        "load": "flat_files.orders"
+      },
+      {
+        "load": "custom_api.price_history"
+      },
+      {
+        "sql": "CREATE TABLE order_values AS WITH order_price AS (SELECT o.order_id, o.product_id, o.ordered_day, o.quantity, ph.unit_price FROM orders AS o LEFT JOIN LATERAL (SELECT unit_price FROM price_history AS ph WHERE ph.product_id = o.product_id AND ph.effective_day <= o.ordered_day ORDER BY ph.effective_day DESC, ph.price_id DESC LIMIT 1) AS ph ON TRUE) SELECT order_id, COALESCE(unit_price * quantity, 0) AS total_price FROM order_price"
+      }
+    ],
+    "teacher": "P2new"
+  },
+  {
+    "round": 0,
+    "candidate": 1,
+    "source_reward": 1.0,
+    "source_verified": true,
+    "completion_tokens": 197,
+    "retokenized_completion_tokens": null,
+    "fingerprints": {
+      "raw": "66eae13afc90861e79733dd84edb10e61b7851d5a4a1403612a48dd2f9b28e13",
+      "whitespace_normalized": "66eae13afc90861e79733dd84edb10e61b7851d5a4a1403612a48dd2f9b28e13",
+      "table_alias_normalized": "2c1ce61398447855b64773cb68217c4c35161e074a263cf7f55374ace60d250b"
+    },
+    "admitted": true,
+    "contract": {
+      "source_task_sha256": "6c92eb2a2a0486e31f385fece27949ae591f34db1c6eeda52e4f512d41cb2837",
+      "challenge_count": 3,
+      "passed": 3,
+      "admitted": true,
+      "challenges": [
+        {
+          "task_id": "protocol_transfer_asof_boundary_train_1500000_independent",
+          "task_sha256": "6c99ee77ca565df7450feafa0b52a6c62984f98db7aa02e5ee3b98ea7d092954",
+          "challenge_mode": "independent_values",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        },
+        {
+          "task_id": "protocol_transfer_asof_boundary_train_1500000_shifted_identifiers",
+          "task_sha256": "c597965ce592f4191f62207c30aa64b4fe539453a892595810f527941f18f799",
+          "challenge_mode": "shifted_identifiers",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        },
+        {
+          "task_id": "protocol_transfer_asof_boundary_train_1500000_missing_history_or_empty_group",
+          "task_sha256": "86b4adaf1044654456bd6cd621c8c58c828e8ee10df60585e7dd41bd573a7b90",
+          "challenge_mode": "missing_history_or_empty_group",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        }
+      ]
+    },
+    "pipeline_sha256": "66eae13afc90861e79733dd84edb10e61b7851d5a4a1403612a48dd2f9b28e13",
+    "pipeline": [
+      {
+        "load": "flat_files.orders"
+      },
+      {
+        "load": "custom_api.price_history"
+      },
+      {
+        "sql": "CREATE TABLE order_values AS WITH order_price AS (SELECT orders.order_id, price_history.unit_price, orders.quantity, price_history.effective_day FROM orders LEFT JOIN LATERAL (SELECT unit_price, effective_day FROM price_history WHERE price_history.product_id = orders.product_id AND effective_day <= orders.ordered_day ORDER BY effective_day DESC, price_id DESC LIMIT 1) AS price_history ON TRUE) SELECT order_id, COALESCE(unit_price * quantity, 0) AS total_price FROM order_price"
+      }
+    ],
+    "teacher": "P2new"
+  },
+  {
+    "round": 1,
+    "candidate": 0,
+    "source_reward": 1.0,
+    "source_verified": true,
+    "completion_tokens": 197,
+    "retokenized_completion_tokens": null,
+    "fingerprints": {
+      "raw": "66eae13afc90861e79733dd84edb10e61b7851d5a4a1403612a48dd2f9b28e13",
+      "whitespace_normalized": "66eae13afc90861e79733dd84edb10e61b7851d5a4a1403612a48dd2f9b28e13",
+      "table_alias_normalized": "2c1ce61398447855b64773cb68217c4c35161e074a263cf7f55374ace60d250b"
+    },
+    "admitted": true,
+    "contract": {
+      "source_task_sha256": "6c92eb2a2a0486e31f385fece27949ae591f34db1c6eeda52e4f512d41cb2837",
+      "challenge_count": 3,
+      "passed": 3,
+      "admitted": true,
+      "challenges": [
+        {
+          "task_id": "protocol_transfer_asof_boundary_train_1500000_independent",
+          "task_sha256": "6c99ee77ca565df7450feafa0b52a6c62984f98db7aa02e5ee3b98ea7d092954",
+          "challenge_mode": "independent_values",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        },
+        {
+          "task_id": "protocol_transfer_asof_boundary_train_1500000_shifted_identifiers",
+          "task_sha256": "c597965ce592f4191f62207c30aa64b4fe539453a892595810f527941f18f799",
+          "challenge_mode": "shifted_identifiers",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        },
+        {
+          "task_id": "protocol_transfer_asof_boundary_train_1500000_missing_history_or_empty_group",
+          "task_sha256": "86b4adaf1044654456bd6cd621c8c58c828e8ee10df60585e7dd41bd573a7b90",
+          "challenge_mode": "missing_history_or_empty_group",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        }
+      ]
+    },
+    "pipeline_sha256": "66eae13afc90861e79733dd84edb10e61b7851d5a4a1403612a48dd2f9b28e13",
+    "pipeline": [
+      {
+        "load": "flat_files.orders"
+      },
+      {
+        "load": "custom_api.price_history"
+      },
+      {
+        "sql": "CREATE TABLE order_values AS WITH order_price AS (SELECT orders.order_id, price_history.unit_price, orders.quantity, price_history.effective_day FROM orders LEFT JOIN LATERAL (SELECT unit_price, effective_day FROM price_history WHERE price_history.product_id = orders.product_id AND effective_day <= orders.ordered_day ORDER BY effective_day DESC, price_id DESC LIMIT 1) AS price_history ON TRUE) SELECT order_id, COALESCE(unit_price * quantity, 0) AS total_price FROM order_price"
+      }
+    ],
+    "teacher": "P2new"
+  },
+  {
+    "round": 1,
+    "candidate": 1,
+    "source_reward": 1.0,
+    "source_verified": true,
+    "completion_tokens": 197,
+    "retokenized_completion_tokens": null,
+    "fingerprints": {
+      "raw": "66eae13afc90861e79733dd84edb10e61b7851d5a4a1403612a48dd2f9b28e13",
+      "whitespace_normalized": "66eae13afc90861e79733dd84edb10e61b7851d5a4a1403612a48dd2f9b28e13",
+      "table_alias_normalized": "2c1ce61398447855b64773cb68217c4c35161e074a263cf7f55374ace60d250b"
+    },
+    "admitted": true,
+    "contract": {
+      "source_task_sha256": "6c92eb2a2a0486e31f385fece27949ae591f34db1c6eeda52e4f512d41cb2837",
+      "challenge_count": 3,
+      "passed": 3,
+      "admitted": true,
+      "challenges": [
+        {
+          "task_id": "protocol_transfer_asof_boundary_train_1500000_independent",
+          "task_sha256": "6c99ee77ca565df7450feafa0b52a6c62984f98db7aa02e5ee3b98ea7d092954",
+          "challenge_mode": "independent_values",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        },
+        {
+          "task_id": "protocol_transfer_asof_boundary_train_1500000_shifted_identifiers",
+          "task_sha256": "c597965ce592f4191f62207c30aa64b4fe539453a892595810f527941f18f799",
+          "challenge_mode": "shifted_identifiers",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        },
+        {
+          "task_id": "protocol_transfer_asof_boundary_train_1500000_missing_history_or_empty_group",
+          "task_sha256": "86b4adaf1044654456bd6cd621c8c58c828e8ee10df60585e7dd41bd573a7b90",
+          "challenge_mode": "missing_history_or_empty_group",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        }
+      ]
+    },
+    "pipeline_sha256": "66eae13afc90861e79733dd84edb10e61b7851d5a4a1403612a48dd2f9b28e13",
+    "pipeline": [
+      {
+        "load": "flat_files.orders"
+      },
+      {
+        "load": "custom_api.price_history"
+      },
+      {
+        "sql": "CREATE TABLE order_values AS WITH order_price AS (SELECT orders.order_id, price_history.unit_price, orders.quantity, price_history.effective_day FROM orders LEFT JOIN LATERAL (SELECT unit_price, effective_day FROM price_history WHERE price_history.product_id = orders.product_id AND effective_day <= orders.ordered_day ORDER BY effective_day DESC, price_id DESC LIMIT 1) AS price_history ON TRUE) SELECT order_id, COALESCE(unit_price * quantity, 0) AS total_price FROM order_price"
+      }
+    ],
+    "teacher": "P2new"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "schema_version": 3,
+  "frozen_at": "2026-12-07T15:51:45.828798+00:00",
+  "selection_scope": "new synthetic TRAIN protocol-transfer tasks only",
+  "selection_source": "14B single-card TRAIN source+3counterexample admission; catalog16TRAIN paired validation",
+  "selected_exact_successes": 6,
+  "selected_task_count": 8,
+  "system_prompt": "You are a data engineer. Complete the ELT task with the provided tools.\nRespond with exactly one JSON object {\"tool\": \"NAME\", \"args\": {...}} per turn.\nAvailable tools\ninspect with empty args returns the task, source schemas and target specification.\nconfigure_load with source_id and mode=\"replace\" configures a source-to-table load.\nrun_load with source_id extracts that configured source and loads its warehouse table.\nsql with statement executes one SQL statement in the private warehouse namespace.\nOnly SELECT, CREATE TABLE/VIEW AS SELECT, and INSERT are supported. Use unqualified names.\nsubmit with empty args finalizes your pipeline. The evaluator replays its loads and SQL\non a fresh warehouse and checks actual rows. No tools can read evaluator or answer files.\nUse execution feedback to correct mistakes. Do not stop until you call submit.\nImportant tool protocol details\nconfigure_load ONLY configures a source. It does NOT load any rows.\nFor EACH source, call configure_load and then run_load before using its table in SQL.\nAn example load action is {\"tool\":\"run_load\",\"args\":{\"source_id\":\"the exact source ID from inspect\"}}.\nThe sql tool accepts ONE statement. For a multi-stage transformation use one\nCREATE TABLE target AS WITH ... SELECT ... statement, or send separate sql tool turns.\nDo not put two statements separated by a semicolon in a single sql call.\nThe initial user message already contains the public task specification.\nFinish by calling submit after creating every requested target table.",
+  "system_prompt_sha256": "203513976064bdf2e51b3c8c7c500e666fa4f186b968cd591fe87e3037008004",
+  "provide_load_state": true,
+  "provide_source_profiles": true,
+  "repair_object_closure": true,
+  "max_duplicate_sql_rejections": 2,
+  "max_turns": 32,
+  "max_context_bytes": 262144,
+  "official_gold_used": false,
+  "final_audit_used": false,
+  "automatic_loads": false,
+  "SQL_rewrites": false,
+  "provide_table_catalog": true,
+  "source": "Generic public tool protocol validated on independent TRAIN tasks"
+}

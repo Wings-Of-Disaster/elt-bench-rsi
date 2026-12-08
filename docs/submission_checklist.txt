@@ -1,0 +1,31 @@
+Teacher-requested submission checklist
+
+Repository
+https://github.com/Wings-Of-Disaster/elt-bench-rsi
+
+1. Credential-free local integration
+Install with python -m pip install -e '.[test]'.
+Run python -m elt_rlvr.cli replay --fixture fixtures/orders.json --actions fixtures/orders_actions.json --output runs/local_integration.
+Evidence: results/submission_checkout_integration.json and results/test_environment_matrix.json.
+
+2. Credentialed rollout on an official ELT-Bench task
+Run bash scripts/bootstrap.sh and bash scripts/bootstrap_free_tinker.sh to prepare pinned dependencies.
+Prepare original BIRD trains SQLite with scripts/prepare_official_trains_inputs.py; pass its raw-root and source-receipt to scripts/run_official_trains_tinker_free.py.
+Follow the full command in the README, including private Tinker and MotherDuck credential-file paths. Keep official gold host-side.
+Evidence: results/official_trains_free_native_20261208/service_receipt.json and results/official_trains_free_semantic_review_20261208/service_receipt.json.
+Both recorded model runs scored 1.0 with 7/7 target columns and fresh replay verified.
+Source provenance: docs/official_source_provenance.txt.
+
+3. At least one actual Tinker optimization step with execution-derived rewards
+Run bash scripts/bootstrap_free_tinker.sh, then .venv-tinker-free/bin/python scripts/run_tinker_free_optimizer_step.py --execute --key-file /private/plain_key --output-root runs/free_optimizer_step.
+Evidence: results/tinker_free_step/receipt.json and results/tinker_free_step/root_verification.json.
+One real acknowledged update; four diagnostic rewards [1,0,0,0]. This diagnostic training run is separate from the official cloud rollout.
+
+4. Concise implementation design
+Design content: docs/submission_design.txt.
+Covers task/state, prompts/tools/termination, destination extension, correctness/reward, training, reward hacking, efficiency and measured RSI extension.
+Final submission requires a Google Doc link as well as the repository link.
+
+Detailed local-model study: docs/successor_stage_results.txt.
+Current machine-readable aggregate: results/current_results.json.
+Historical failures and matched controls remain in results/.

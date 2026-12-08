@@ -1,0 +1,14 @@
+{
+  "compared": "same-seed71 32step construction across independent GPU executions",
+  "initial_adapter_sha256_equal": true,
+  "teaching_bundles_sha256_equal": true,
+  "code_files_byte_identical": true,
+  "parameter_count": 3833856,
+  "max_absolute_difference": 0.0024668248370289803,
+  "RMS_difference": 0.00010535336014699025,
+  "relative_L2_difference": 0.0144941359488147,
+  "first_loss_both": 0.39522528753150254,
+  "first_gradient_norm_original": 0.6810038685798645,
+  "first_gradient_norm_retrain": 0.6809796690940857,
+  "release_checkpoint_cpu_and_gpu_reload_byte_identical": true
+}

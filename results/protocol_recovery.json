@@ -1,0 +1,25 @@
+{
+  "protocol": "guarded-v1",
+  "opt_in": true,
+  "new_optimizer_steps": 0,
+  "complete_suite_passed": 170,
+  "complete_suite_skipped": 0,
+  "final_focused_protocol_tests_passed": 13,
+  "two_focused_tests_added_after_full_suite": true,
+  "controlled_transport_repair": {
+    "strict_reward": 0,
+    "guarded_reward": 1,
+    "fresh_replay_verified": true
+  },
+  "real_model_train_comparison": "completed_three_eight_gpu_studies",
+  "official_data_used_for_training": false,
+  "official_base": {
+    "reward": 0.8857142857142857,
+    "calls": 8,
+    "raw_fraction": 1,
+    "exact_target_columns": 6,
+    "total_target_columns": 7,
+    "full_table_verified": false
+  },
+  "tinker_optimizer_steps": 0
+}

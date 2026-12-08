@@ -1,0 +1,634 @@
+[
+  {
+    "round": 0,
+    "candidate": 0,
+    "source_reward": 1.0,
+    "source_verified": true,
+    "completion_tokens": 158,
+    "retokenized_completion_tokens": null,
+    "fingerprints": {
+      "raw": "c8be4d3ea27884db240199d20b3c887d0760326c9436abfe45fe3e09bef2a75f",
+      "whitespace_normalized": "c8be4d3ea27884db240199d20b3c887d0760326c9436abfe45fe3e09bef2a75f",
+      "table_alias_normalized": "0dda8d38c7fe3b768b13285e21b1bf0d11aec1ffce00ebec3b960c35a5dc0dfe"
+    },
+    "admitted": false,
+    "contract": {
+      "source_task_sha256": "f6163975ce6648e282cae6136c04ef69de912f68109f754f7744eb0125c86beb",
+      "challenge_count": 3,
+      "passed": 2,
+      "admitted": false,
+      "challenges": [
+        {
+          "task_id": "protocol_transfer_null_predicates_train_1500001_independent",
+          "task_sha256": "7698331521db99f2e5b89af6a9edd1aef8100e9fa79d1882b79ead501fa42a4b",
+          "challenge_mode": "independent_values",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        },
+        {
+          "task_id": "protocol_transfer_null_predicates_train_1500001_shifted_identifiers",
+          "task_sha256": "5c8d2981c15930ff9e0a286f4eed2c0911e9d80a144b745c6459bd944d9d1e8d",
+          "challenge_mode": "shifted_identifiers",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        },
+        {
+          "task_id": "protocol_transfer_null_predicates_train_1500001_missing_history_or_empty_group",
+          "task_sha256": "9f2df9e626670e0d1c89ede4ab48d8102907e348a5ca2dec1b0d9a8ae562a400",
+          "challenge_mode": "missing_history_or_empty_group",
+          "fresh_replay_verified": false,
+          "execution_errors": [],
+          "training_witness": {
+            "entity_id": null,
+            "input_rows": [
+              {
+                "user_id": 1,
+                "group_id": 1,
+                "score": 19
+              },
+              {
+                "user_id": 2,
+                "group_id": 2,
+                "score": 26
+              },
+              {
+                "user_id": 3,
+                "group_id": 3,
+                "score": null
+              },
+              {
+                "user_id": 4,
+                "group_id": 1,
+                "score": 32
+              },
+              {
+                "user_id": 5,
+                "group_id": 2,
+                "score": 3
+              },
+              {
+                "user_id": 6,
+                "group_id": 3,
+                "score": null
+              },
+              {
+                "user_id": 7,
+                "group_id": 1,
+                "score": 29
+              },
+              {
+                "user_id": 8,
+                "group_id": 2,
+                "score": 38
+              },
+              {
+                "user_id": 9,
+                "group_id": 3,
+                "score": null
+              },
+              {
+                "user_id": 10,
+                "group_id": 1,
+                "score": 26
+              },
+              {
+                "user_id": 11,
+                "group_id": 2,
+                "score": 22
+              },
+              {
+                "user_id": 12,
+                "group_id": 3,
+                "score": null
+              },
+              {
+                "blocked_user_id": 3
+              },
+              {
+                "blocked_user_id": 6
+              },
+              {
+                "blocked_user_id": 9
+              },
+              {
+                "blocked_user_id": 12
+              },
+              {
+                "blocked_user_id": null
+              }
+            ],
+            "expected_rows": [
+              {
+                "group_id": 1,
+                "member_count": 4,
+                "total_score": 106
+              }
+            ],
+            "observed_rows": [
+              {
+                "group_id": 1,
+                "member_count": 4,
+                "total_score": 106.0
+              },
+              {
+                "group_id": 2,
+                "member_count": 4,
+                "total_score": 89.0
+              }
+            ],
+            "source_split": "train"
+          }
+        }
+      ]
+    },
+    "pipeline_sha256": "c8be4d3ea27884db240199d20b3c887d0760326c9436abfe45fe3e09bef2a75f",
+    "pipeline": [
+      {
+        "load": "flat_files.members"
+      },
+      {
+        "load": "custom_api.suppression_list"
+      },
+      {
+        "sql": "CREATE TABLE group_summary AS SELECT m.group_id, COUNT(*) AS member_count, SUM(COALESCE(m.score, 0)) AS total_score FROM members AS m LEFT JOIN suppression_list AS s ON m.user_id = s.blocked_user_id WHERE s.blocked_user_id IS NULL GROUP BY m.group_id"
+      }
+    ],
+    "teacher": "P1"
+  },
+  {
+    "round": 0,
+    "candidate": 1,
+    "source_reward": 1.0,
+    "source_verified": true,
+    "completion_tokens": 158,
+    "retokenized_completion_tokens": null,
+    "fingerprints": {
+      "raw": "c8fae03eac3fb6aac6f03617ca0163624d9bf4e3c5314ace2f58f38f43aa9fa6",
+      "whitespace_normalized": "c8fae03eac3fb6aac6f03617ca0163624d9bf4e3c5314ace2f58f38f43aa9fa6",
+      "table_alias_normalized": "0dda8d38c7fe3b768b13285e21b1bf0d11aec1ffce00ebec3b960c35a5dc0dfe"
+    },
+    "admitted": false,
+    "contract": {
+      "source_task_sha256": "f6163975ce6648e282cae6136c04ef69de912f68109f754f7744eb0125c86beb",
+      "challenge_count": 3,
+      "passed": 2,
+      "admitted": false,
+      "challenges": [
+        {
+          "task_id": "protocol_transfer_null_predicates_train_1500001_independent",
+          "task_sha256": "7698331521db99f2e5b89af6a9edd1aef8100e9fa79d1882b79ead501fa42a4b",
+          "challenge_mode": "independent_values",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        },
+        {
+          "task_id": "protocol_transfer_null_predicates_train_1500001_shifted_identifiers",
+          "task_sha256": "5c8d2981c15930ff9e0a286f4eed2c0911e9d80a144b745c6459bd944d9d1e8d",
+          "challenge_mode": "shifted_identifiers",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        },
+        {
+          "task_id": "protocol_transfer_null_predicates_train_1500001_missing_history_or_empty_group",
+          "task_sha256": "9f2df9e626670e0d1c89ede4ab48d8102907e348a5ca2dec1b0d9a8ae562a400",
+          "challenge_mode": "missing_history_or_empty_group",
+          "fresh_replay_verified": false,
+          "execution_errors": [],
+          "training_witness": {
+            "entity_id": null,
+            "input_rows": [
+              {
+                "user_id": 1,
+                "group_id": 1,
+                "score": 19
+              },
+              {
+                "user_id": 2,
+                "group_id": 2,
+                "score": 26
+              },
+              {
+                "user_id": 3,
+                "group_id": 3,
+                "score": null
+              },
+              {
+                "user_id": 4,
+                "group_id": 1,
+                "score": 32
+              },
+              {
+                "user_id": 5,
+                "group_id": 2,
+                "score": 3
+              },
+              {
+                "user_id": 6,
+                "group_id": 3,
+                "score": null
+              },
+              {
+                "user_id": 7,
+                "group_id": 1,
+                "score": 29
+              },
+              {
+                "user_id": 8,
+                "group_id": 2,
+                "score": 38
+              },
+              {
+                "user_id": 9,
+                "group_id": 3,
+                "score": null
+              },
+              {
+                "user_id": 10,
+                "group_id": 1,
+                "score": 26
+              },
+              {
+                "user_id": 11,
+                "group_id": 2,
+                "score": 22
+              },
+              {
+                "user_id": 12,
+                "group_id": 3,
+                "score": null
+              },
+              {
+                "blocked_user_id": 3
+              },
+              {
+                "blocked_user_id": 6
+              },
+              {
+                "blocked_user_id": 9
+              },
+              {
+                "blocked_user_id": 12
+              },
+              {
+                "blocked_user_id": null
+              }
+            ],
+            "expected_rows": [
+              {
+                "group_id": 1,
+                "member_count": 4,
+                "total_score": 106
+              }
+            ],
+            "observed_rows": [
+              {
+                "group_id": 1,
+                "member_count": 4,
+                "total_score": 106.0
+              },
+              {
+                "group_id": 2,
+                "member_count": 4,
+                "total_score": 89.0
+              }
+            ],
+            "source_split": "train"
+          }
+        }
+      ]
+    },
+    "pipeline_sha256": "c8fae03eac3fb6aac6f03617ca0163624d9bf4e3c5314ace2f58f38f43aa9fa6",
+    "pipeline": [
+      {
+        "load": "flat_files.members"
+      },
+      {
+        "load": "custom_api.suppression_list"
+      },
+      {
+        "sql": "CREATE TABLE group_summary AS SELECT m.group_id, COUNT(*) AS member_count, SUM(COALESCE(m.score, 0)) AS total_score FROM members AS m LEFT JOIN suppression_list AS sl ON m.user_id = sl.blocked_user_id WHERE sl.blocked_user_id IS NULL GROUP BY m.group_id"
+      }
+    ],
+    "teacher": "P1"
+  },
+  {
+    "round": 1,
+    "candidate": 0,
+    "source_reward": 1.0,
+    "source_verified": true,
+    "completion_tokens": 176,
+    "retokenized_completion_tokens": null,
+    "fingerprints": {
+      "raw": "9bf44c7f186848fa60d9b379289e067ea26074a6bddca09ae3cb610b697bb58d",
+      "whitespace_normalized": "9bf44c7f186848fa60d9b379289e067ea26074a6bddca09ae3cb610b697bb58d",
+      "table_alias_normalized": "28e42a408919179488cd2867c6c9cfa80cfee46171d947f06f0b6e2a7ce8d1d6"
+    },
+    "admitted": false,
+    "contract": {
+      "source_task_sha256": "f6163975ce6648e282cae6136c04ef69de912f68109f754f7744eb0125c86beb",
+      "challenge_count": 3,
+      "passed": 2,
+      "admitted": false,
+      "challenges": [
+        {
+          "task_id": "protocol_transfer_null_predicates_train_1500001_independent",
+          "task_sha256": "7698331521db99f2e5b89af6a9edd1aef8100e9fa79d1882b79ead501fa42a4b",
+          "challenge_mode": "independent_values",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        },
+        {
+          "task_id": "protocol_transfer_null_predicates_train_1500001_shifted_identifiers",
+          "task_sha256": "5c8d2981c15930ff9e0a286f4eed2c0911e9d80a144b745c6459bd944d9d1e8d",
+          "challenge_mode": "shifted_identifiers",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        },
+        {
+          "task_id": "protocol_transfer_null_predicates_train_1500001_missing_history_or_empty_group",
+          "task_sha256": "9f2df9e626670e0d1c89ede4ab48d8102907e348a5ca2dec1b0d9a8ae562a400",
+          "challenge_mode": "missing_history_or_empty_group",
+          "fresh_replay_verified": false,
+          "execution_errors": [],
+          "training_witness": {
+            "entity_id": null,
+            "input_rows": [
+              {
+                "user_id": 1,
+                "group_id": 1,
+                "score": 19
+              },
+              {
+                "user_id": 2,
+                "group_id": 2,
+                "score": 26
+              },
+              {
+                "user_id": 3,
+                "group_id": 3,
+                "score": null
+              },
+              {
+                "user_id": 4,
+                "group_id": 1,
+                "score": 32
+              },
+              {
+                "user_id": 5,
+                "group_id": 2,
+                "score": 3
+              },
+              {
+                "user_id": 6,
+                "group_id": 3,
+                "score": null
+              },
+              {
+                "user_id": 7,
+                "group_id": 1,
+                "score": 29
+              },
+              {
+                "user_id": 8,
+                "group_id": 2,
+                "score": 38
+              },
+              {
+                "user_id": 9,
+                "group_id": 3,
+                "score": null
+              },
+              {
+                "user_id": 10,
+                "group_id": 1,
+                "score": 26
+              },
+              {
+                "user_id": 11,
+                "group_id": 2,
+                "score": 22
+              },
+              {
+                "user_id": 12,
+                "group_id": 3,
+                "score": null
+              },
+              {
+                "blocked_user_id": 3
+              },
+              {
+                "blocked_user_id": 6
+              },
+              {
+                "blocked_user_id": 9
+              },
+              {
+                "blocked_user_id": 12
+              },
+              {
+                "blocked_user_id": null
+              }
+            ],
+            "expected_rows": [
+              {
+                "group_id": 1,
+                "member_count": 4,
+                "total_score": 106
+              }
+            ],
+            "observed_rows": [
+              {
+                "group_id": 1,
+                "member_count": 4,
+                "total_score": 106.0
+              },
+              {
+                "group_id": 2,
+                "member_count": 4,
+                "total_score": 89.0
+              }
+            ],
+            "source_split": "train"
+          }
+        }
+      ]
+    },
+    "pipeline_sha256": "9bf44c7f186848fa60d9b379289e067ea26074a6bddca09ae3cb610b697bb58d",
+    "pipeline": [
+      {
+        "load": "custom_api.suppression_list"
+      },
+      {
+        "load": "flat_files.members"
+      },
+      {
+        "sql": "CREATE TABLE group_summary AS SELECT m.group_id, COUNT(*) AS member_count, SUM(COALESCE(m.score, 0)) AS total_score FROM members AS m LEFT JOIN suppression_list AS sl ON m.user_id = sl.blocked_user_id WHERE sl.blocked_user_id IS NULL GROUP BY m.group_id"
+      }
+    ],
+    "teacher": "P1"
+  },
+  {
+    "round": 1,
+    "candidate": 1,
+    "source_reward": 1.0,
+    "source_verified": true,
+    "completion_tokens": 192,
+    "retokenized_completion_tokens": null,
+    "fingerprints": {
+      "raw": "9bf44c7f186848fa60d9b379289e067ea26074a6bddca09ae3cb610b697bb58d",
+      "whitespace_normalized": "9bf44c7f186848fa60d9b379289e067ea26074a6bddca09ae3cb610b697bb58d",
+      "table_alias_normalized": "28e42a408919179488cd2867c6c9cfa80cfee46171d947f06f0b6e2a7ce8d1d6"
+    },
+    "admitted": false,
+    "contract": {
+      "source_task_sha256": "f6163975ce6648e282cae6136c04ef69de912f68109f754f7744eb0125c86beb",
+      "challenge_count": 3,
+      "passed": 2,
+      "admitted": false,
+      "challenges": [
+        {
+          "task_id": "protocol_transfer_null_predicates_train_1500001_independent",
+          "task_sha256": "7698331521db99f2e5b89af6a9edd1aef8100e9fa79d1882b79ead501fa42a4b",
+          "challenge_mode": "independent_values",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        },
+        {
+          "task_id": "protocol_transfer_null_predicates_train_1500001_shifted_identifiers",
+          "task_sha256": "5c8d2981c15930ff9e0a286f4eed2c0911e9d80a144b745c6459bd944d9d1e8d",
+          "challenge_mode": "shifted_identifiers",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        },
+        {
+          "task_id": "protocol_transfer_null_predicates_train_1500001_missing_history_or_empty_group",
+          "task_sha256": "9f2df9e626670e0d1c89ede4ab48d8102907e348a5ca2dec1b0d9a8ae562a400",
+          "challenge_mode": "missing_history_or_empty_group",
+          "fresh_replay_verified": false,
+          "execution_errors": [],
+          "training_witness": {
+            "entity_id": null,
+            "input_rows": [
+              {
+                "user_id": 1,
+                "group_id": 1,
+                "score": 19
+              },
+              {
+                "user_id": 2,
+                "group_id": 2,
+                "score": 26
+              },
+              {
+                "user_id": 3,
+                "group_id": 3,
+                "score": null
+              },
+              {
+                "user_id": 4,
+                "group_id": 1,
+                "score": 32
+              },
+              {
+                "user_id": 5,
+                "group_id": 2,
+                "score": 3
+              },
+              {
+                "user_id": 6,
+                "group_id": 3,
+                "score": null
+              },
+              {
+                "user_id": 7,
+                "group_id": 1,
+                "score": 29
+              },
+              {
+                "user_id": 8,
+                "group_id": 2,
+                "score": 38
+              },
+              {
+                "user_id": 9,
+                "group_id": 3,
+                "score": null
+              },
+              {
+                "user_id": 10,
+                "group_id": 1,
+                "score": 26
+              },
+              {
+                "user_id": 11,
+                "group_id": 2,
+                "score": 22
+              },
+              {
+                "user_id": 12,
+                "group_id": 3,
+                "score": null
+              },
+              {
+                "blocked_user_id": 3
+              },
+              {
+                "blocked_user_id": 6
+              },
+              {
+                "blocked_user_id": 9
+              },
+              {
+                "blocked_user_id": 12
+              },
+              {
+                "blocked_user_id": null
+              }
+            ],
+            "expected_rows": [
+              {
+                "group_id": 1,
+                "member_count": 4,
+                "total_score": 106
+              }
+            ],
+            "observed_rows": [
+              {
+                "group_id": 1,
+                "member_count": 4,
+                "total_score": 106.0
+              },
+              {
+                "group_id": 2,
+                "member_count": 4,
+                "total_score": 89.0
+              }
+            ],
+            "source_split": "train"
+          }
+        }
+      ]
+    },
+    "pipeline_sha256": "9bf44c7f186848fa60d9b379289e067ea26074a6bddca09ae3cb610b697bb58d",
+    "pipeline": [
+      {
+        "load": "custom_api.suppression_list"
+      },
+      {
+        "load": "flat_files.members"
+      },
+      {
+        "sql": "CREATE TABLE group_summary AS SELECT m.group_id, COUNT(*) AS member_count, SUM(COALESCE(m.score, 0)) AS total_score FROM members AS m LEFT JOIN suppression_list AS sl ON m.user_id = sl.blocked_user_id WHERE sl.blocked_user_id IS NULL GROUP BY m.group_id"
+      }
+    ],
+    "teacher": "P1"
+  }
+]

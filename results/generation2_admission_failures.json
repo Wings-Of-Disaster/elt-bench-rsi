@@ -1,0 +1,44 @@
+{
+  "runs": [
+    {
+      "run": "/mnt/nas3/liuge/runs/uiuc_elt_rsi/uiuc-generation2-teacher-resume-20261207/artifacts/parallel_teacher",
+      "candidates": 32,
+      "admitted": 0,
+      "tokens": 9887,
+      "optimizer_steps": 0
+    },
+    {
+      "run": "/mnt/nas3/liuge/runs/uiuc_elt_rsi/uiuc-generation2-repair8x-20261207/artifacts/parallel_teacher",
+      "candidates": 16,
+      "admitted": 0,
+      "tokens": 4482,
+      "optimizer_steps": 0
+    },
+    {
+      "run": "/mnt/nas3/liuge/runs/uiuc_elt_rsi/uiuc-generation2-contract2x-20261207/artifacts/parallel_teacher",
+      "candidates": 4,
+      "admitted": 0,
+      "tokens": 800,
+      "optimizer_steps": 0
+    },
+    {
+      "run": "/mnt/nas3/liuge/runs/uiuc_elt_rsi/uiuc-generation2-failure2x-20261207/artifacts/parallel_teacher",
+      "candidates": 4,
+      "admitted": 0,
+      "tokens": 791,
+      "optimizer_steps": 0
+    },
+    {
+      "run": "/mnt/nas3/liuge/runs/uiuc_elt_rsi/uiuc-generation2-ownrepair2x-20261207/artifacts/parallel_teacher",
+      "candidates": 4,
+      "admitted": 0,
+      "tokens": 1041,
+      "optimizer_steps": 0
+    }
+  ],
+  "candidates": 60,
+  "admitted": 0,
+  "completion_tokens": 17001,
+  "optimizer_steps": 0,
+  "thinking_smoke_cost_separate": true
+}

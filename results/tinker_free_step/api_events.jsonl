@@ -1,0 +1,5 @@
+{"at": "2026-12-08T03:22:50.611598+00:00", "event": "forward_backward_submitted", "call_id": "45b2430468694a0d83e7d160a9bafd51"}
+{"at": "2026-12-08T03:22:50.617057+00:00", "event": "optim_step_call_started"}
+{"at": "2026-12-08T03:22:50.617594+00:00", "event": "optim_step_submitted", "call_id": "9e0d4c410d724a90bc9882a939095b61"}
+{"at": "2026-12-08T03:23:05.710964+00:00", "event": "forward_backward_acknowledged", "call_id": "45b2430468694a0d83e7d160a9bafd51", "response_type": "ForwardBackwardOutput", "metrics": {"e_max_violation:mean": 7.472878932952881, "e_frac_oversubscribed:mean": 0.3224284052848816, "e_frac_with_tokens:mean": 0.96728515625, "e_min_violation:mean": -0.9971809387207031, "loss:sum": -29.465906232595444, "clock_cycle:unique": 6038622.0, "e_max_violation:max": 15.000000953674316}}
+{"at": "2026-12-08T03:23:05.944039+00:00", "event": "optim_step_acknowledged", "call_id": "9e0d4c410d724a90bc9882a939095b61", "response_type": "OptimStepResponse", "metrics": {}}

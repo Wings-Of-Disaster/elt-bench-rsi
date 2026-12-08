@@ -1,0 +1,48 @@
+{
+  "checked_at": "2026-12-08T03:24:27.968646+00:00",
+  "requested_and_served_fixed_free_model": true,
+  "actual_optimizer_steps": 1,
+  "typed_forward_backward_and_optimizer_acknowledged": true,
+  "rollout_rewards": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "advantages": [
+    0.75,
+    -0.25,
+    -0.25,
+    -0.25
+  ],
+  "training_datums": 13,
+  "nonzero_advantage_tokens": 7094,
+  "independent_local_execution_rechecks": [
+    {
+      "trace": "local_orders_diagnostic-2e8b62d4f436423ba54306679d514b1c.json",
+      "reward": 0.0,
+      "fresh_replay_verified": false,
+      "actions": 17
+    },
+    {
+      "trace": "local_orders_diagnostic-9d270618efa443eeabd8f3122d25e698.json",
+      "reward": 0.0,
+      "fresh_replay_verified": false,
+      "actions": 17
+    },
+    {
+      "trace": "local_orders_diagnostic-a608a22ec0aa4e9a9c84091b332e6149.json",
+      "reward": 1.0,
+      "fresh_replay_verified": true,
+      "actions": 13
+    },
+    {
+      "trace": "local_orders_diagnostic-e3dccadba8104700b9f15a38a6be0ab4.json",
+      "reward": 0.0,
+      "fresh_replay_verified": false,
+      "actions": 17
+    }
+  ],
+  "receipt_sha256": "4c0287cd36e4af9a4573170073474c195c7a3116fe4b6eac7b74ca82d9894909",
+  "passed": true
+}

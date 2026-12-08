@@ -1,0 +1,31 @@
+{
+  "run_id": "step-ne5tv3cm",
+  "started_at": "2026-12-08T06:30:04.293389+00:00",
+  "requested_model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "evidence_mode": "tinker_network",
+  "renderer": "tml_v0",
+  "configured_max_steps": 1,
+  "num_substeps": 1,
+  "fixture_diagnostic": true,
+  "official_ELT_Bench_task": false,
+  "fixture_sha256": "d9da69c96c2272c73d2bf005776563d19f823e2fddfdbabd1ff3855c19b4221b",
+  "source_sha256": "2b6f1f32e9158166a8aaaa3a2ceacbd6047607bbec136600f5e26674939d1ecd",
+  "persistent_checkpoints_requested": 0,
+  "ephemeral_sampling_snapshots_requested": 1,
+  "max_rollout_groups": 3,
+  "group_size": 4,
+  "accepted": false,
+  "status": "zero_advantage_not_accepted",
+  "actual_optimizer_steps": 0,
+  "training_model_id": "c77b7dc9-d24b-5b77-be4b-4883198819ba:train:0",
+  "server_model_name": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "last_rollout_group": 2,
+  "execution_rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "finished_at": "2026-12-08T06:33:56.310398+00:00",
+  "api_acknowledgements": []
+}

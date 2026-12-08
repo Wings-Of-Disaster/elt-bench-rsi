@@ -1,0 +1,26 @@
+{
+  "tests": 180,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "seconds": 159.133,
+  "junit_sha256": "5a4ea9400a9fdd3f80b2157ee9ec54f50718f48b6601e7de96a3e6cdbe31a87c",
+  "paid_api_calls": 0,
+  "new_platform_jobs": 0,
+  "tinker_optimizer_steps": 0,
+  "source_full_suite": {
+    "tests": 180,
+    "passed": 180,
+    "skipped": 0
+  },
+  "clean_delivery_suite": {
+    "tests": 180,
+    "passed": 178,
+    "skipped_before_bootstrap_metadata": 2,
+    "official_metadata_recheck_passed": 3,
+    "unique_tests_verified": 180,
+    "remaining_unverified_tests": 0,
+    "metadata_revision": "3b068d5f15f64541d05fbc33a817e4b08c6bf173",
+    "notes": "The two official-metadata checks are skipped without bootstrap. Both pass after mounting the exact pinned metadata; third test in focused file also passes."
+  }
+}

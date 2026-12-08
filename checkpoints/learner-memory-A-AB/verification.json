@@ -1,0 +1,64 @@
+{
+  "checkpoint_verification": {
+    "safetensors_finite": true,
+    "trainable_parameters": 3833856,
+    "GPU_reload_from_export_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+    "matches_original_trained_parameters": true,
+    "replay_program_bundles_reproduced_exactly": true
+  },
+  "base": {
+    "exact_successes": 16,
+    "count": 64,
+    "mean_execution_reward": 0.5020833333333333,
+    "adapter_parameter_sha256": "892ccabcacacf9278c00801eec22d4132ce2063ba877eb6f47bdb629bb6d7db6",
+    "by_family": {
+      "version_status": {
+        "successes": 0,
+        "count": 16
+      },
+      "join_multiplicity": {
+        "successes": 0,
+        "count": 16
+      },
+      "asof_boundary": {
+        "successes": 0,
+        "count": 16
+      },
+      "null_predicates": {
+        "successes": 16,
+        "count": 16
+      }
+    },
+    "exact_success_rate": 0.25
+  },
+  "candidate": {
+    "exact_successes": 48,
+    "count": 64,
+    "mean_execution_reward": 0.9166666666666667,
+    "adapter_parameter_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+    "by_family": {
+      "version_status": {
+        "successes": 16,
+        "count": 16
+      },
+      "join_multiplicity": {
+        "successes": 0,
+        "count": 16
+      },
+      "asof_boundary": {
+        "successes": 16,
+        "count": 16
+      },
+      "null_predicates": {
+        "successes": 16,
+        "count": 16
+      }
+    },
+    "exact_success_rate": 0.75
+  },
+  "paired_exact_gain_pp": 50.0,
+  "training_optimizer_steps": 64,
+  "training_supervised_tokens": 65536,
+  "audit_split": "final_audit",
+  "independent_model_seeds": 1
+}

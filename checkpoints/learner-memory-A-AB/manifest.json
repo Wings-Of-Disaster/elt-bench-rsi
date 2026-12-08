@@ -1,0 +1,27 @@
+{
+  "frozen_from": "round6e TRAIN A32 then AB32; first A/AB branch selected before final_audit",
+  "optimizer_steps": 64,
+  "supervised_tokens": 65536,
+  "learning_rate": 0.0001,
+  "adapter_parameter_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+  "base_model": "Qwen3-8B",
+  "training_curriculum": "execution-verified model programs with TRAIN-only identifier rebinding",
+  "teacher_models": [
+    "Qwen3-8B"
+  ],
+  "final_audit_selection_used": false,
+  "files": [
+    {
+      "path": "adapter_config.json",
+      "bytes": 1041,
+      "sha256": "662cacdf2c62a270a89e9f9f7fba05e1d905d38655ee80ca2cfa60685a7ae254"
+    },
+    {
+      "path": "adapter_model.safetensors",
+      "bytes": 15354512,
+      "sha256": "f5d032fadab320aa622abc5cdf98aa05f975bdaf79f741519ac7522542cb7015"
+    }
+  ],
+  "base_checkpoint_sha256": "7b9847a1e1530259c3b60505e32f1c8aa99ca20bd26c8de4ac5ede00262cc347",
+  "bound_parameter_sha256": "7e0f341fb017bed56bd3ef106710d5728dc1b4c5730a18fb1c85911c423220e1"
+}

@@ -1,0 +1,22 @@
+{
+  "task": "trains",
+  "official": true,
+  "protocol": "guarded-catalog-v3",
+  "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "model_calls": 19,
+  "reward": 1.0,
+  "optimizer_steps": 0,
+  "format_repairs": 0,
+  "duplicate_sql_rejections": 0,
+  "stop_reason": "completed",
+  "final_execution_metrics": {
+    "grade/reward": 1.0,
+    "grade/raw_fraction": 1.0,
+    "grade/target_fraction": 1.0,
+    "grade/target_exact": 1.0,
+    "stop/completed": 1,
+    "time/tool_seconds": 3.5143946381285787
+  },
+  "turns": 19,
+  "fresh_replay_verified": true
+}

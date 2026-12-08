@@ -1,0 +1,26 @@
+{
+  "source_file_sha256": "b47bcbe9090ff7d3ff4ccfdace3b33132b89b5f783dab59a20ab2fc516bbd7c6",
+  "teacher": "Qwen3-8B",
+  "program_logic": "original model outputs; identifier-only rebinding",
+  "heldout_used": false,
+  "courses": [
+    {
+      "role": "A",
+      "bundle_sha256": "dac94cb10bfda34dc06be94436017b640a82572e3fbabcf10b4e1f1d77b95c0f",
+      "samples": 32,
+      "verified_train_instances": 8
+    },
+    {
+      "role": "O",
+      "bundle_sha256": "cf443618bf2b59c627a8699fed89e86b972f4ac8e545e078ff5857c1e60452a4",
+      "samples": 32,
+      "verified_train_instances": 8
+    },
+    {
+      "role": "B",
+      "bundle_sha256": "cdc3f08b7b2b63f2718d0668c281134b3dec5dcde69f66be87780fbee05a90b6",
+      "samples": 48,
+      "verified_train_instances": 8
+    }
+  ]
+}

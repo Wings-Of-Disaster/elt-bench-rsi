@@ -1,0 +1,86 @@
+{
+  "checked_at": "2026-12-07T17:42:34.748953+00:00",
+  "models": {
+    "P1": {
+      "candidates": 16,
+      "admitted": 3,
+      "completion_tokens": 2895,
+      "by_family": {
+        "asof_boundary": {
+          "candidates": 8,
+          "admitted": 3
+        },
+        "null_predicates": {
+          "candidates": 8,
+          "admitted": 0
+        }
+      },
+      "source_tasks": [
+        "protocol_transfer_asof_boundary_train_1500000",
+        "protocol_transfer_asof_boundary_train_1500100",
+        "protocol_transfer_null_predicates_train_1500001",
+        "protocol_transfer_null_predicates_train_1500101"
+      ],
+      "adapter_sha256": [
+        "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da"
+      ]
+    },
+    "P2old": {
+      "candidates": 16,
+      "admitted": 8,
+      "completion_tokens": 2864,
+      "by_family": {
+        "asof_boundary": {
+          "candidates": 8,
+          "admitted": 8
+        },
+        "null_predicates": {
+          "candidates": 8,
+          "admitted": 0
+        }
+      },
+      "source_tasks": [
+        "protocol_transfer_asof_boundary_train_1500000",
+        "protocol_transfer_asof_boundary_train_1500100",
+        "protocol_transfer_null_predicates_train_1500001",
+        "protocol_transfer_null_predicates_train_1500101"
+      ],
+      "adapter_sha256": [
+        "50ef0bf2da6d6d8eb8de5e5917cfbe41ad0fb8f09eebb5c27c42583b402eb611"
+      ]
+    },
+    "P2new": {
+      "candidates": 16,
+      "admitted": 8,
+      "completion_tokens": 3013,
+      "by_family": {
+        "asof_boundary": {
+          "candidates": 8,
+          "admitted": 8
+        },
+        "null_predicates": {
+          "candidates": 8,
+          "admitted": 0
+        }
+      },
+      "source_tasks": [
+        "protocol_transfer_asof_boundary_train_1500000",
+        "protocol_transfer_asof_boundary_train_1500100",
+        "protocol_transfer_null_predicates_train_1500001",
+        "protocol_transfer_null_predicates_train_1500101"
+      ],
+      "adapter_sha256": [
+        "9ed460530eb1cd9128e3713686ed15722a334a04104c6d6276e5baff8ab15e90"
+      ]
+    }
+  },
+  "same_generation_caps": {
+    "rounds": 2,
+    "candidates_per_round": 2,
+    "max_turns": 10,
+    "max_tokens": 768
+  },
+  "final_admission_feedback_to_model": false,
+  "optimizer_steps": 0,
+  "raw_run": "/mnt/nas3/liuge/runs/uiuc_elt_rsi/uiuc-successor-teacher-quality-20261207/artifacts/parallel_teacher"
+}

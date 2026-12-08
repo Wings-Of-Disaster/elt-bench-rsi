@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-12-08T06:42:08.669003+00:00",
+  "current_unique_tests": 233,
+  "verified_unique_tests": 233,
+  "missing": [],
+  "runs": [
+    {
+      "file": "test_runs/full_suite_semantic_repair_20261208.xml",
+      "environment": "isolated CPU Tinker environment",
+      "passed": 230,
+      "sha256": "13411c55af48bba18f8d3bc8512c1406be27b79d5b8e180de8177001335fe393"
+    },
+    {
+      "file": "test_runs/peft_repair_20261208.xml",
+      "environment": "original pinned local-model environment",
+      "passed": 1,
+      "sha256": "c8dd2218ea20a81e18ec1a464e34870f325564451b36198e700cb860e25ae928"
+    },
+    {
+      "file": "test_runs/final_repair_focused_20261208.xml",
+      "environment": "isolated CPU Tinker environment after final semantic fixes",
+      "passed": 44,
+      "sha256": "ff019cdab618b967e7e43308938d7c8ced23fec0e2647378dcf8e6d488d635ca"
+    }
+  ],
+  "production_guard_sha256": "e203051d33f3c8154cd549e71a0e4b636ab7fe06fd3f6105f92888dbb8907769",
+  "all_current_test_ids_have_passing_execution": true
+}

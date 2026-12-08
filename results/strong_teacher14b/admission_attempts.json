@@ -1,0 +1,172 @@
+[
+  {
+    "index": 0,
+    "family": "null_predicates",
+    "source_reward": 0.2,
+    "source_verified": false,
+    "stop": "completed",
+    "completion_tokens": 224,
+    "pipeline": [
+      {
+        "load": "flat_files.members"
+      },
+      {
+        "load": "custom_api.suppression_list"
+      },
+      {
+        "sql": "CREATE TABLE group_summary AS WITH filtered_members AS (SELECT m.user_id, m.group_id, m.score FROM members AS m WHERE NOT EXISTS(SELECT 1 FROM suppression_list AS s WHERE NOT s.blocked_user_id IS NULL AND m.user_id = CAST(s.blocked_user_id AS INT))) SELECT group_id, COUNT(*) AS member_count, SUM(COALESCE(score, 0)) AS total_score FROM filtered_members GROUP BY group_id"
+      }
+    ],
+    "contract": {
+      "admitted": false,
+      "passed": 0,
+      "challenge_count": 3
+    },
+    "fingerprints": {
+      "raw": "5a2b40c6a8dc14c23d68a0e6124a5d8bea78392f91adb039fd9b5ef0216ff35d",
+      "whitespace_normalized": "5a2b40c6a8dc14c23d68a0e6124a5d8bea78392f91adb039fd9b5ef0216ff35d",
+      "table_alias_normalized": "e60f26a62c8a03004a48c7b7d9cdb89e408f0d9dbececf051bb9eba705147257"
+    }
+  },
+  {
+    "index": 1,
+    "family": "null_predicates",
+    "source_reward": 0.2,
+    "source_verified": false,
+    "stop": "completed",
+    "completion_tokens": 222,
+    "pipeline": [
+      {
+        "load": "flat_files.members"
+      },
+      {
+        "load": "custom_api.suppression_list"
+      },
+      {
+        "sql": "CREATE TABLE group_summary AS WITH filtered_members AS (SELECT m.user_id, m.group_id, COALESCE(m.score, 0) AS score FROM members AS m WHERE NOT EXISTS(SELECT 1 FROM suppression_list AS s WHERE NOT s.blocked_user_id IS NULL AND m.user_id = s.blocked_user_id)) SELECT group_id, COUNT(*) AS member_count, SUM(score) AS total_score FROM filtered_members GROUP BY group_id"
+      }
+    ],
+    "contract": {
+      "admitted": false,
+      "passed": 0,
+      "challenge_count": 3
+    },
+    "fingerprints": {
+      "raw": "a3c4ef3aac4fe12592359505a5c8c44f5f714bf15128c3c37cb8eb6a2ebbed66",
+      "whitespace_normalized": "a3c4ef3aac4fe12592359505a5c8c44f5f714bf15128c3c37cb8eb6a2ebbed66",
+      "table_alias_normalized": "275216ab7dc98208878a463f709a7c8eb7800fc0c364df4451b2b329b0877a6b"
+    }
+  },
+  {
+    "index": 2,
+    "family": "asof_boundary",
+    "source_reward": 1.0,
+    "source_verified": true,
+    "stop": "completed",
+    "completion_tokens": 239,
+    "pipeline": [
+      {
+        "load": "flat_files.orders"
+      },
+      {
+        "load": "custom_api.price_history"
+      },
+      {
+        "sql": "CREATE TABLE order_values AS WITH order_price AS (SELECT o.order_id, o.product_id, o.ordered_day, o.quantity, ph.unit_price FROM orders AS o LEFT JOIN LATERAL (SELECT unit_price FROM price_history AS ph WHERE ph.product_id = o.product_id AND ph.effective_day <= o.ordered_day ORDER BY ph.effective_day DESC, ph.price_id DESC LIMIT 1) AS ph ON TRUE) SELECT order_id, COALESCE(unit_price * quantity, 0) AS total_price FROM order_price"
+      }
+    ],
+    "contract": {
+      "source_task_sha256": "b3a6f103a5f24e4ab9a1d2ce718f8e2ee67a8819f122be390310e6b16f69ca04",
+      "challenge_count": 3,
+      "passed": 3,
+      "admitted": true,
+      "challenges": [
+        {
+          "task_id": "protocol_transfer_asof_boundary_train_980101_independent",
+          "task_sha256": "0b57827c0c97b303f6e9540e11a9ad9ca0997b506a8f9f6ec462064eb628afac",
+          "challenge_mode": "independent_values",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        },
+        {
+          "task_id": "protocol_transfer_asof_boundary_train_980101_shifted_identifiers",
+          "task_sha256": "244294d5ba2ce48cc724372c1de7adc95d9eeea5205a9a25075ec048bf01ef8f",
+          "challenge_mode": "shifted_identifiers",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        },
+        {
+          "task_id": "protocol_transfer_asof_boundary_train_980101_missing_history_or_empty_group",
+          "task_sha256": "0a8f681b258af6a1963e471983eb8e2874705a2c7ffd86351158718a8179bb61",
+          "challenge_mode": "missing_history_or_empty_group",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        }
+      ]
+    },
+    "fingerprints": {
+      "raw": "16301865d8fcf7c27373a4f78a84a13b28fcad95ac660f88e8e695498c5b44d0",
+      "whitespace_normalized": "16301865d8fcf7c27373a4f78a84a13b28fcad95ac660f88e8e695498c5b44d0",
+      "table_alias_normalized": "9d2310256caa90514c4f2cf281dc1d1128cb1f36edef3b16a591c420b6c1f9a6"
+    }
+  },
+  {
+    "index": 3,
+    "family": "asof_boundary",
+    "source_reward": 1.0,
+    "source_verified": true,
+    "stop": "completed",
+    "completion_tokens": 240,
+    "pipeline": [
+      {
+        "load": "flat_files.orders"
+      },
+      {
+        "load": "custom_api.price_history"
+      },
+      {
+        "sql": "CREATE TABLE order_values AS WITH order_price AS (SELECT o.order_id, o.product_id, o.ordered_day, o.quantity, ph.unit_price FROM orders AS o LEFT JOIN LATERAL (SELECT unit_price FROM price_history AS ph WHERE ph.product_id = o.product_id AND ph.effective_day <= o.ordered_day ORDER BY ph.effective_day DESC, ph.price_id DESC LIMIT 1) AS ph ON TRUE) SELECT order_id, COALESCE((quantity * unit_price), 0) AS total_price FROM order_price"
+      }
+    ],
+    "contract": {
+      "source_task_sha256": "b3a6f103a5f24e4ab9a1d2ce718f8e2ee67a8819f122be390310e6b16f69ca04",
+      "challenge_count": 3,
+      "passed": 3,
+      "admitted": true,
+      "challenges": [
+        {
+          "task_id": "protocol_transfer_asof_boundary_train_980101_independent",
+          "task_sha256": "0b57827c0c97b303f6e9540e11a9ad9ca0997b506a8f9f6ec462064eb628afac",
+          "challenge_mode": "independent_values",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        },
+        {
+          "task_id": "protocol_transfer_asof_boundary_train_980101_shifted_identifiers",
+          "task_sha256": "244294d5ba2ce48cc724372c1de7adc95d9eeea5205a9a25075ec048bf01ef8f",
+          "challenge_mode": "shifted_identifiers",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        },
+        {
+          "task_id": "protocol_transfer_asof_boundary_train_980101_missing_history_or_empty_group",
+          "task_sha256": "0a8f681b258af6a1963e471983eb8e2874705a2c7ffd86351158718a8179bb61",
+          "challenge_mode": "missing_history_or_empty_group",
+          "fresh_replay_verified": true,
+          "execution_errors": [],
+          "training_witness": null
+        }
+      ]
+    },
+    "fingerprints": {
+      "raw": "035984bc0018bf7dd9a5ecb5b91c43b6f70e7fb8cecbb6ce7cfff9f32926c321",
+      "whitespace_normalized": "035984bc0018bf7dd9a5ecb5b91c43b6f70e7fb8cecbb6ce7cfff9f32926c321",
+      "table_alias_normalized": "d05d7f7477ac5b176346eeef9a296d8ceab8ece500379ca09d2b4273c9008e0e"
+    }
+  }
+]

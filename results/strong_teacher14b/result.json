@@ -1,0 +1,13 @@
+{
+  "status": "strong_teacher_admission_complete",
+  "model": "/mnt/nas3/chenqiyuan/models/Qwen/Qwen3-14B",
+  "external_teacher": true,
+  "candidates": 4,
+  "admitted": 2,
+  "optimizer_steps": 0,
+  "generated_completion_tokens": 925,
+  "elapsed_seconds": 283.3028661480057,
+  "official_data_used": false,
+  "final_audit_used": false,
+  "model_identity": "4af303cd10f39a61e869cf225768f2b297335dc4e32183d056bb8f387b622b6b"
+}

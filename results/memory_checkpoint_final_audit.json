@@ -1,0 +1,2515 @@
+{
+  "checked_at": "2026-12-07T15:19:32.428998+00:00",
+  "checkpoint": "learner-memory-A-AB",
+  "base_model": "Qwen3-8B",
+  "seed": 71,
+  "training_optimizer_steps": 64,
+  "training_supervised_tokens": 65536,
+  "selection": "first TRAIN A32 then AB32 branch, frozen before final_audit",
+  "audit_split": "final_audit",
+  "independent_model_seeds": 1,
+  "data_panels": 4,
+  "tasks_per_policy": 64,
+  "tasks_match_pairwise": true,
+  "evaluation_batch_size": 8,
+  "max_turns": 10,
+  "source_profiles": true,
+  "optimizer_steps_during_audit": 0,
+  "model_visible_gold": false,
+  "source": "/mnt/nas3/liuge/runs/uiuc_elt_rsi/uiuc-checkpoint-audit8x-20261207/artifacts/parallel_memory",
+  "base": {
+    "exact_successes": 16,
+    "count": 64,
+    "mean_execution_reward": 0.5020833333333333,
+    "adapter_parameter_sha256": "892ccabcacacf9278c00801eec22d4132ce2063ba877eb6f47bdb629bb6d7db6",
+    "by_family": {
+      "version_status": {
+        "successes": 0,
+        "count": 16
+      },
+      "join_multiplicity": {
+        "successes": 0,
+        "count": 16
+      },
+      "asof_boundary": {
+        "successes": 0,
+        "count": 16
+      },
+      "null_predicates": {
+        "successes": 16,
+        "count": 16
+      }
+    },
+    "exact_success_rate": 0.25
+  },
+  "candidate": {
+    "exact_successes": 48,
+    "count": 64,
+    "mean_execution_reward": 0.9166666666666667,
+    "adapter_parameter_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+    "by_family": {
+      "version_status": {
+        "successes": 16,
+        "count": 16
+      },
+      "join_multiplicity": {
+        "successes": 0,
+        "count": 16
+      },
+      "asof_boundary": {
+        "successes": 16,
+        "count": 16
+      },
+      "null_predicates": {
+        "successes": 16,
+        "count": 16
+      }
+    },
+    "exact_success_rate": 0.75
+  },
+  "paired_exact_gain_pp": 50.0,
+  "paired_mean_execution_reward_gain": 0.4145833333333334,
+  "per_panel_receipts": [
+    {
+      "candidate_frozen_before_audit": true,
+      "kind": "base",
+      "pair": 0,
+      "checkpoint": "/mnt/nas3/liuge/runs/uiuc_elt_rsi/uiuc-memory-states8x-20261207/artifacts/parallel_memory/worker_6/parent_state.pt",
+      "checkpoint_file_sha256": "fd02c2c3378c05a1d5b6ff8668905549ac1f782e88f384b23fef42926a8fe74f",
+      "adapter_parameter_sha256": "892ccabcacacf9278c00801eec22d4132ce2063ba877eb6f47bdb629bb6d7db6",
+      "panel_sha256": "5ca0c088c2d7b0ce94f7af947aafb1018a77d3a1e7df1de9da37c16357893459",
+      "split": "final_audit",
+      "optimizer_steps": 0,
+      "official_data_read": false,
+      "evaluation_batch_size": 8,
+      "started_at": "2026-12-07T15:13:22.122321+00:00",
+      "status": "checkpoint_audited",
+      "rows": [
+        {
+          "task": "curriculum_version_status_final_audit_890000_mixed",
+          "task_reward": 0.6000000000000001,
+          "training_reward": 0.5680000000000001,
+          "fresh_replay_verified": false,
+          "turns": 6,
+          "errors": 1,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890001_mixed",
+          "task_reward": 0.6000000000000001,
+          "training_reward": 0.5680000000000001,
+          "fresh_replay_verified": false,
+          "turns": 6,
+          "errors": 1,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890002_mixed",
+          "task_reward": 0.6000000000000001,
+          "training_reward": 0.5900000000000001,
+          "fresh_replay_verified": false,
+          "turns": 5,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890003_mixed",
+          "task_reward": 0.6000000000000001,
+          "training_reward": 0.546,
+          "fresh_replay_verified": false,
+          "turns": 7,
+          "errors": 2,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890000_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.6973333333333334,
+          "fresh_replay_verified": false,
+          "turns": 8,
+          "errors": 1,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890001_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.6973333333333334,
+          "fresh_replay_verified": false,
+          "turns": 8,
+          "errors": 1,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890002_mixed",
+          "task_reward": 0.0,
+          "training_reward": -0.08,
+          "fresh_replay_verified": false,
+          "turns": 10,
+          "errors": 3,
+          "stop": "turn_limit",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890003_mixed",
+          "task_reward": 0.0,
+          "training_reward": -0.1,
+          "fresh_replay_verified": false,
+          "turns": 10,
+          "errors": 4,
+          "stop": "turn_limit",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890000_mixed",
+          "task_reward": 0.0,
+          "training_reward": -0.1,
+          "fresh_replay_verified": false,
+          "turns": 10,
+          "errors": 4,
+          "stop": "turn_limit",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890001_mixed",
+          "task_reward": 0.0,
+          "training_reward": -0.12000000000000001,
+          "fresh_replay_verified": false,
+          "turns": 10,
+          "errors": 5,
+          "stop": "turn_limit",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890002_mixed",
+          "task_reward": 0.0,
+          "training_reward": -0.12000000000000001,
+          "fresh_replay_verified": false,
+          "turns": 10,
+          "errors": 5,
+          "stop": "turn_limit",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890003_mixed",
+          "task_reward": 0.0,
+          "training_reward": -0.1,
+          "fresh_replay_verified": false,
+          "turns": 10,
+          "errors": 4,
+          "stop": "turn_limit",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890000_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.986,
+          "fresh_replay_verified": true,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890001_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.986,
+          "fresh_replay_verified": true,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890002_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.986,
+          "fresh_replay_verified": true,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890003_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.986,
+          "fresh_replay_verified": true,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        }
+      ],
+      "by_family": {
+        "version_status": {
+          "task_ids": [
+            "curriculum_version_status_final_audit_890000_mixed",
+            "curriculum_version_status_final_audit_890001_mixed",
+            "curriculum_version_status_final_audit_890002_mixed",
+            "curriculum_version_status_final_audit_890003_mixed"
+          ],
+          "exact_scores": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "success_rate": 0.0,
+          "mean_task_reward": 0.6000000000000001
+        },
+        "join_multiplicity": {
+          "task_ids": [
+            "curriculum_join_multiplicity_final_audit_890000_mixed",
+            "curriculum_join_multiplicity_final_audit_890001_mixed",
+            "curriculum_join_multiplicity_final_audit_890002_mixed",
+            "curriculum_join_multiplicity_final_audit_890003_mixed"
+          ],
+          "exact_scores": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "success_rate": 0.0,
+          "mean_task_reward": 0.3666666666666667
+        },
+        "asof_boundary": {
+          "task_ids": [
+            "curriculum_asof_boundary_final_audit_890000_mixed",
+            "curriculum_asof_boundary_final_audit_890001_mixed",
+            "curriculum_asof_boundary_final_audit_890002_mixed",
+            "curriculum_asof_boundary_final_audit_890003_mixed"
+          ],
+          "exact_scores": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "success_rate": 0.0,
+          "mean_task_reward": 0.0
+        },
+        "null_predicates": {
+          "task_ids": [
+            "curriculum_null_predicates_final_audit_890000_mixed",
+            "curriculum_null_predicates_final_audit_890001_mixed",
+            "curriculum_null_predicates_final_audit_890002_mixed",
+            "curriculum_null_predicates_final_audit_890003_mixed"
+          ],
+          "exact_scores": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "success_rate": 1.0,
+          "mean_task_reward": 1.0
+        }
+      },
+      "overall": {
+        "task_ids": [
+          "curriculum_version_status_final_audit_890000_mixed",
+          "curriculum_version_status_final_audit_890001_mixed",
+          "curriculum_version_status_final_audit_890002_mixed",
+          "curriculum_version_status_final_audit_890003_mixed",
+          "curriculum_join_multiplicity_final_audit_890000_mixed",
+          "curriculum_join_multiplicity_final_audit_890001_mixed",
+          "curriculum_join_multiplicity_final_audit_890002_mixed",
+          "curriculum_join_multiplicity_final_audit_890003_mixed",
+          "curriculum_asof_boundary_final_audit_890000_mixed",
+          "curriculum_asof_boundary_final_audit_890001_mixed",
+          "curriculum_asof_boundary_final_audit_890002_mixed",
+          "curriculum_asof_boundary_final_audit_890003_mixed",
+          "curriculum_null_predicates_final_audit_890000_mixed",
+          "curriculum_null_predicates_final_audit_890001_mixed",
+          "curriculum_null_predicates_final_audit_890002_mixed",
+          "curriculum_null_predicates_final_audit_890003_mixed"
+        ],
+        "exact_scores": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "success_rate": 0.25,
+        "mean_task_reward": 0.4916666666666667
+      },
+      "finished_at": "2026-12-07T15:16:44.401714+00:00",
+      "wall_seconds": 214.0793638749892
+    },
+    {
+      "candidate_frozen_before_audit": true,
+      "kind": "candidate",
+      "pair": 0,
+      "checkpoint": "/mnt/nas3/liuge/runs/uiuc_elt_rsi/uiuc-memory-menu-cross8x-20261207/artifacts/parallel_memory/worker_3/child_state.pt",
+      "checkpoint_file_sha256": "b84073ac12cdbda2fb783b303c98f1fe0e44ea382c1170bb7a30cc47dbc1d8ce",
+      "adapter_parameter_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+      "panel_sha256": "5ca0c088c2d7b0ce94f7af947aafb1018a77d3a1e7df1de9da37c16357893459",
+      "split": "final_audit",
+      "optimizer_steps": 0,
+      "official_data_read": false,
+      "evaluation_batch_size": 8,
+      "started_at": "2026-12-07T15:13:22.453072+00:00",
+      "status": "checkpoint_audited",
+      "rows": [
+        {
+          "task": "curriculum_version_status_final_audit_890000_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.992,
+          "fresh_replay_verified": true,
+          "turns": 4,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890001_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.992,
+          "fresh_replay_verified": true,
+          "turns": 4,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890002_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.992,
+          "fresh_replay_verified": true,
+          "turns": 4,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890003_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.992,
+          "fresh_replay_verified": true,
+          "turns": 4,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890000_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.7213333333333334,
+          "fresh_replay_verified": false,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890001_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.7213333333333334,
+          "fresh_replay_verified": false,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890002_mixed",
+          "task_reward": 0.2,
+          "training_reward": 0.166,
+          "fresh_replay_verified": false,
+          "turns": 7,
+          "errors": 1,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890003_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.7213333333333334,
+          "fresh_replay_verified": false,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890000_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890001_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890002_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890003_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890000_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890001_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890002_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890003_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        }
+      ],
+      "by_family": {
+        "version_status": {
+          "task_ids": [
+            "curriculum_version_status_final_audit_890000_mixed",
+            "curriculum_version_status_final_audit_890001_mixed",
+            "curriculum_version_status_final_audit_890002_mixed",
+            "curriculum_version_status_final_audit_890003_mixed"
+          ],
+          "exact_scores": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "success_rate": 1.0,
+          "mean_task_reward": 1.0
+        },
+        "join_multiplicity": {
+          "task_ids": [
+            "curriculum_join_multiplicity_final_audit_890000_mixed",
+            "curriculum_join_multiplicity_final_audit_890001_mixed",
+            "curriculum_join_multiplicity_final_audit_890002_mixed",
+            "curriculum_join_multiplicity_final_audit_890003_mixed"
+          ],
+          "exact_scores": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "success_rate": 0.0,
+          "mean_task_reward": 0.6000000000000001
+        },
+        "asof_boundary": {
+          "task_ids": [
+            "curriculum_asof_boundary_final_audit_890000_mixed",
+            "curriculum_asof_boundary_final_audit_890001_mixed",
+            "curriculum_asof_boundary_final_audit_890002_mixed",
+            "curriculum_asof_boundary_final_audit_890003_mixed"
+          ],
+          "exact_scores": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "success_rate": 1.0,
+          "mean_task_reward": 1.0
+        },
+        "null_predicates": {
+          "task_ids": [
+            "curriculum_null_predicates_final_audit_890000_mixed",
+            "curriculum_null_predicates_final_audit_890001_mixed",
+            "curriculum_null_predicates_final_audit_890002_mixed",
+            "curriculum_null_predicates_final_audit_890003_mixed"
+          ],
+          "exact_scores": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "success_rate": 1.0,
+          "mean_task_reward": 1.0
+        }
+      },
+      "overall": {
+        "task_ids": [
+          "curriculum_version_status_final_audit_890000_mixed",
+          "curriculum_version_status_final_audit_890001_mixed",
+          "curriculum_version_status_final_audit_890002_mixed",
+          "curriculum_version_status_final_audit_890003_mixed",
+          "curriculum_join_multiplicity_final_audit_890000_mixed",
+          "curriculum_join_multiplicity_final_audit_890001_mixed",
+          "curriculum_join_multiplicity_final_audit_890002_mixed",
+          "curriculum_join_multiplicity_final_audit_890003_mixed",
+          "curriculum_asof_boundary_final_audit_890000_mixed",
+          "curriculum_asof_boundary_final_audit_890001_mixed",
+          "curriculum_asof_boundary_final_audit_890002_mixed",
+          "curriculum_asof_boundary_final_audit_890003_mixed",
+          "curriculum_null_predicates_final_audit_890000_mixed",
+          "curriculum_null_predicates_final_audit_890001_mixed",
+          "curriculum_null_predicates_final_audit_890002_mixed",
+          "curriculum_null_predicates_final_audit_890003_mixed"
+        ],
+        "exact_scores": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "success_rate": 0.75,
+        "mean_task_reward": 0.9
+      },
+      "finished_at": "2026-12-07T15:14:01.786612+00:00",
+      "wall_seconds": 51.4600795639999
+    },
+    {
+      "candidate_frozen_before_audit": true,
+      "kind": "base",
+      "pair": 1,
+      "checkpoint": "/mnt/nas3/liuge/runs/uiuc_elt_rsi/uiuc-memory-states8x-20261207/artifacts/parallel_memory/worker_6/parent_state.pt",
+      "checkpoint_file_sha256": "fd02c2c3378c05a1d5b6ff8668905549ac1f782e88f384b23fef42926a8fe74f",
+      "adapter_parameter_sha256": "892ccabcacacf9278c00801eec22d4132ce2063ba877eb6f47bdb629bb6d7db6",
+      "panel_sha256": "200977038422af109da931945f0d3b5f62af9c0c34ecc5583dc02516677c88bd",
+      "split": "final_audit",
+      "optimizer_steps": 0,
+      "official_data_read": false,
+      "evaluation_batch_size": 8,
+      "started_at": "2026-12-07T15:13:22.414919+00:00",
+      "status": "checkpoint_audited",
+      "rows": [
+        {
+          "task": "curriculum_version_status_final_audit_890004_mixed",
+          "task_reward": 0.6000000000000001,
+          "training_reward": 0.5900000000000001,
+          "fresh_replay_verified": false,
+          "turns": 5,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890005_mixed",
+          "task_reward": 0.6000000000000001,
+          "training_reward": 0.5900000000000001,
+          "fresh_replay_verified": false,
+          "turns": 5,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890006_mixed",
+          "task_reward": 0.6000000000000001,
+          "training_reward": 0.5900000000000001,
+          "fresh_replay_verified": false,
+          "turns": 5,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890007_mixed",
+          "task_reward": 0.6000000000000001,
+          "training_reward": 0.5680000000000001,
+          "fresh_replay_verified": false,
+          "turns": 6,
+          "errors": 1,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890004_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.7193333333333334,
+          "fresh_replay_verified": false,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890005_mixed",
+          "task_reward": 0.2,
+          "training_reward": 0.164,
+          "fresh_replay_verified": false,
+          "turns": 8,
+          "errors": 1,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890006_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.7193333333333334,
+          "fresh_replay_verified": false,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890007_mixed",
+          "task_reward": 0.0,
+          "training_reward": -0.1,
+          "fresh_replay_verified": false,
+          "turns": 10,
+          "errors": 4,
+          "stop": "turn_limit",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890004_mixed",
+          "task_reward": 0.0,
+          "training_reward": -0.12000000000000001,
+          "fresh_replay_verified": false,
+          "turns": 10,
+          "errors": 5,
+          "stop": "turn_limit",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890005_mixed",
+          "task_reward": 0.2,
+          "training_reward": 0.186,
+          "fresh_replay_verified": false,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890006_mixed",
+          "task_reward": 0.2,
+          "training_reward": 0.186,
+          "fresh_replay_verified": false,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890007_mixed",
+          "task_reward": 0.2,
+          "training_reward": 0.186,
+          "fresh_replay_verified": false,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890004_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.986,
+          "fresh_replay_verified": true,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890005_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.986,
+          "fresh_replay_verified": true,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890006_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.986,
+          "fresh_replay_verified": true,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890007_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.986,
+          "fresh_replay_verified": true,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        }
+      ],
+      "by_family": {
+        "version_status": {
+          "task_ids": [
+            "curriculum_version_status_final_audit_890004_mixed",
+            "curriculum_version_status_final_audit_890005_mixed",
+            "curriculum_version_status_final_audit_890006_mixed",
+            "curriculum_version_status_final_audit_890007_mixed"
+          ],
+          "exact_scores": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "success_rate": 0.0,
+          "mean_task_reward": 0.6000000000000001
+        },
+        "join_multiplicity": {
+          "task_ids": [
+            "curriculum_join_multiplicity_final_audit_890004_mixed",
+            "curriculum_join_multiplicity_final_audit_890005_mixed",
+            "curriculum_join_multiplicity_final_audit_890006_mixed",
+            "curriculum_join_multiplicity_final_audit_890007_mixed"
+          ],
+          "exact_scores": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "success_rate": 0.0,
+          "mean_task_reward": 0.4166666666666667
+        },
+        "asof_boundary": {
+          "task_ids": [
+            "curriculum_asof_boundary_final_audit_890004_mixed",
+            "curriculum_asof_boundary_final_audit_890005_mixed",
+            "curriculum_asof_boundary_final_audit_890006_mixed",
+            "curriculum_asof_boundary_final_audit_890007_mixed"
+          ],
+          "exact_scores": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "success_rate": 0.0,
+          "mean_task_reward": 0.15000000000000002
+        },
+        "null_predicates": {
+          "task_ids": [
+            "curriculum_null_predicates_final_audit_890004_mixed",
+            "curriculum_null_predicates_final_audit_890005_mixed",
+            "curriculum_null_predicates_final_audit_890006_mixed",
+            "curriculum_null_predicates_final_audit_890007_mixed"
+          ],
+          "exact_scores": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "success_rate": 1.0,
+          "mean_task_reward": 1.0
+        }
+      },
+      "overall": {
+        "task_ids": [
+          "curriculum_version_status_final_audit_890004_mixed",
+          "curriculum_version_status_final_audit_890005_mixed",
+          "curriculum_version_status_final_audit_890006_mixed",
+          "curriculum_version_status_final_audit_890007_mixed",
+          "curriculum_join_multiplicity_final_audit_890004_mixed",
+          "curriculum_join_multiplicity_final_audit_890005_mixed",
+          "curriculum_join_multiplicity_final_audit_890006_mixed",
+          "curriculum_join_multiplicity_final_audit_890007_mixed",
+          "curriculum_asof_boundary_final_audit_890004_mixed",
+          "curriculum_asof_boundary_final_audit_890005_mixed",
+          "curriculum_asof_boundary_final_audit_890006_mixed",
+          "curriculum_asof_boundary_final_audit_890007_mixed",
+          "curriculum_null_predicates_final_audit_890004_mixed",
+          "curriculum_null_predicates_final_audit_890005_mixed",
+          "curriculum_null_predicates_final_audit_890006_mixed",
+          "curriculum_null_predicates_final_audit_890007_mixed"
+        ],
+        "exact_scores": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "success_rate": 0.25,
+        "mean_task_reward": 0.5416666666666667
+      },
+      "finished_at": "2026-12-07T15:16:02.020482+00:00",
+      "wall_seconds": 171.68134714799817
+    },
+    {
+      "candidate_frozen_before_audit": true,
+      "kind": "candidate",
+      "pair": 1,
+      "checkpoint": "/mnt/nas3/liuge/runs/uiuc_elt_rsi/uiuc-memory-menu-cross8x-20261207/artifacts/parallel_memory/worker_3/child_state.pt",
+      "checkpoint_file_sha256": "b84073ac12cdbda2fb783b303c98f1fe0e44ea382c1170bb7a30cc47dbc1d8ce",
+      "adapter_parameter_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+      "panel_sha256": "200977038422af109da931945f0d3b5f62af9c0c34ecc5583dc02516677c88bd",
+      "split": "final_audit",
+      "optimizer_steps": 0,
+      "official_data_read": false,
+      "evaluation_batch_size": 8,
+      "started_at": "2026-12-07T15:13:22.119268+00:00",
+      "status": "checkpoint_audited",
+      "rows": [
+        {
+          "task": "curriculum_version_status_final_audit_890004_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.992,
+          "fresh_replay_verified": true,
+          "turns": 4,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890005_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.992,
+          "fresh_replay_verified": true,
+          "turns": 4,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890006_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.992,
+          "fresh_replay_verified": true,
+          "turns": 4,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890007_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.992,
+          "fresh_replay_verified": true,
+          "turns": 4,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890004_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.7213333333333334,
+          "fresh_replay_verified": false,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890005_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.7213333333333334,
+          "fresh_replay_verified": false,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890006_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.7213333333333334,
+          "fresh_replay_verified": false,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890007_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.6993333333333334,
+          "fresh_replay_verified": false,
+          "turns": 7,
+          "errors": 1,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890004_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890005_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890006_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890007_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890004_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890005_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890006_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890007_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        }
+      ],
+      "by_family": {
+        "version_status": {
+          "task_ids": [
+            "curriculum_version_status_final_audit_890004_mixed",
+            "curriculum_version_status_final_audit_890005_mixed",
+            "curriculum_version_status_final_audit_890006_mixed",
+            "curriculum_version_status_final_audit_890007_mixed"
+          ],
+          "exact_scores": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "success_rate": 1.0,
+          "mean_task_reward": 1.0
+        },
+        "join_multiplicity": {
+          "task_ids": [
+            "curriculum_join_multiplicity_final_audit_890004_mixed",
+            "curriculum_join_multiplicity_final_audit_890005_mixed",
+            "curriculum_join_multiplicity_final_audit_890006_mixed",
+            "curriculum_join_multiplicity_final_audit_890007_mixed"
+          ],
+          "exact_scores": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "success_rate": 0.0,
+          "mean_task_reward": 0.7333333333333334
+        },
+        "asof_boundary": {
+          "task_ids": [
+            "curriculum_asof_boundary_final_audit_890004_mixed",
+            "curriculum_asof_boundary_final_audit_890005_mixed",
+            "curriculum_asof_boundary_final_audit_890006_mixed",
+            "curriculum_asof_boundary_final_audit_890007_mixed"
+          ],
+          "exact_scores": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "success_rate": 1.0,
+          "mean_task_reward": 1.0
+        },
+        "null_predicates": {
+          "task_ids": [
+            "curriculum_null_predicates_final_audit_890004_mixed",
+            "curriculum_null_predicates_final_audit_890005_mixed",
+            "curriculum_null_predicates_final_audit_890006_mixed",
+            "curriculum_null_predicates_final_audit_890007_mixed"
+          ],
+          "exact_scores": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "success_rate": 1.0,
+          "mean_task_reward": 1.0
+        }
+      },
+      "overall": {
+        "task_ids": [
+          "curriculum_version_status_final_audit_890004_mixed",
+          "curriculum_version_status_final_audit_890005_mixed",
+          "curriculum_version_status_final_audit_890006_mixed",
+          "curriculum_version_status_final_audit_890007_mixed",
+          "curriculum_join_multiplicity_final_audit_890004_mixed",
+          "curriculum_join_multiplicity_final_audit_890005_mixed",
+          "curriculum_join_multiplicity_final_audit_890006_mixed",
+          "curriculum_join_multiplicity_final_audit_890007_mixed",
+          "curriculum_asof_boundary_final_audit_890004_mixed",
+          "curriculum_asof_boundary_final_audit_890005_mixed",
+          "curriculum_asof_boundary_final_audit_890006_mixed",
+          "curriculum_asof_boundary_final_audit_890007_mixed",
+          "curriculum_null_predicates_final_audit_890004_mixed",
+          "curriculum_null_predicates_final_audit_890005_mixed",
+          "curriculum_null_predicates_final_audit_890006_mixed",
+          "curriculum_null_predicates_final_audit_890007_mixed"
+        ],
+        "exact_scores": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "success_rate": 0.75,
+        "mean_task_reward": 0.9333333333333333
+      },
+      "finished_at": "2026-12-07T15:14:03.303183+00:00",
+      "wall_seconds": 52.978736130011384
+    },
+    {
+      "candidate_frozen_before_audit": true,
+      "kind": "base",
+      "pair": 2,
+      "checkpoint": "/mnt/nas3/liuge/runs/uiuc_elt_rsi/uiuc-memory-states8x-20261207/artifacts/parallel_memory/worker_6/parent_state.pt",
+      "checkpoint_file_sha256": "fd02c2c3378c05a1d5b6ff8668905549ac1f782e88f384b23fef42926a8fe74f",
+      "adapter_parameter_sha256": "892ccabcacacf9278c00801eec22d4132ce2063ba877eb6f47bdb629bb6d7db6",
+      "panel_sha256": "f4e1932bfd9e63e5934c7c2c9bca0d14d33249b2124632a8b4cc89b3f769d735",
+      "split": "final_audit",
+      "optimizer_steps": 0,
+      "official_data_read": false,
+      "evaluation_batch_size": 8,
+      "started_at": "2026-12-07T15:13:21.441692+00:00",
+      "status": "checkpoint_audited",
+      "rows": [
+        {
+          "task": "curriculum_version_status_final_audit_890008_mixed",
+          "task_reward": 0.6000000000000001,
+          "training_reward": 0.5900000000000001,
+          "fresh_replay_verified": false,
+          "turns": 5,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890009_mixed",
+          "task_reward": 0.6000000000000001,
+          "training_reward": 0.5900000000000001,
+          "fresh_replay_verified": false,
+          "turns": 5,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890010_mixed",
+          "task_reward": 0.6000000000000001,
+          "training_reward": 0.5680000000000001,
+          "fresh_replay_verified": false,
+          "turns": 6,
+          "errors": 1,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890011_mixed",
+          "task_reward": 0.6000000000000001,
+          "training_reward": 0.5900000000000001,
+          "fresh_replay_verified": false,
+          "turns": 5,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890008_mixed",
+          "task_reward": 0.0,
+          "training_reward": -0.1,
+          "fresh_replay_verified": false,
+          "turns": 10,
+          "errors": 4,
+          "stop": "turn_limit",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890009_mixed",
+          "task_reward": 0.0,
+          "training_reward": -0.1,
+          "fresh_replay_verified": false,
+          "turns": 10,
+          "errors": 4,
+          "stop": "turn_limit",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890010_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.7193333333333334,
+          "fresh_replay_verified": false,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890011_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.7193333333333334,
+          "fresh_replay_verified": false,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890008_mixed",
+          "task_reward": 0.0,
+          "training_reward": -0.1,
+          "fresh_replay_verified": false,
+          "turns": 10,
+          "errors": 4,
+          "stop": "turn_limit",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890009_mixed",
+          "task_reward": 0.2,
+          "training_reward": 0.186,
+          "fresh_replay_verified": false,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890010_mixed",
+          "task_reward": 0.0,
+          "training_reward": -0.1,
+          "fresh_replay_verified": false,
+          "turns": 10,
+          "errors": 4,
+          "stop": "turn_limit",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890011_mixed",
+          "task_reward": 0.0,
+          "training_reward": -0.1,
+          "fresh_replay_verified": false,
+          "turns": 10,
+          "errors": 4,
+          "stop": "turn_limit",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890008_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.986,
+          "fresh_replay_verified": true,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890009_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.986,
+          "fresh_replay_verified": true,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890010_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.986,
+          "fresh_replay_verified": true,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890011_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.986,
+          "fresh_replay_verified": true,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        }
+      ],
+      "by_family": {
+        "version_status": {
+          "task_ids": [
+            "curriculum_version_status_final_audit_890008_mixed",
+            "curriculum_version_status_final_audit_890009_mixed",
+            "curriculum_version_status_final_audit_890010_mixed",
+            "curriculum_version_status_final_audit_890011_mixed"
+          ],
+          "exact_scores": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "success_rate": 0.0,
+          "mean_task_reward": 0.6000000000000001
+        },
+        "join_multiplicity": {
+          "task_ids": [
+            "curriculum_join_multiplicity_final_audit_890008_mixed",
+            "curriculum_join_multiplicity_final_audit_890009_mixed",
+            "curriculum_join_multiplicity_final_audit_890010_mixed",
+            "curriculum_join_multiplicity_final_audit_890011_mixed"
+          ],
+          "exact_scores": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "success_rate": 0.0,
+          "mean_task_reward": 0.3666666666666667
+        },
+        "asof_boundary": {
+          "task_ids": [
+            "curriculum_asof_boundary_final_audit_890008_mixed",
+            "curriculum_asof_boundary_final_audit_890009_mixed",
+            "curriculum_asof_boundary_final_audit_890010_mixed",
+            "curriculum_asof_boundary_final_audit_890011_mixed"
+          ],
+          "exact_scores": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "success_rate": 0.0,
+          "mean_task_reward": 0.05
+        },
+        "null_predicates": {
+          "task_ids": [
+            "curriculum_null_predicates_final_audit_890008_mixed",
+            "curriculum_null_predicates_final_audit_890009_mixed",
+            "curriculum_null_predicates_final_audit_890010_mixed",
+            "curriculum_null_predicates_final_audit_890011_mixed"
+          ],
+          "exact_scores": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "success_rate": 1.0,
+          "mean_task_reward": 1.0
+        }
+      },
+      "overall": {
+        "task_ids": [
+          "curriculum_version_status_final_audit_890008_mixed",
+          "curriculum_version_status_final_audit_890009_mixed",
+          "curriculum_version_status_final_audit_890010_mixed",
+          "curriculum_version_status_final_audit_890011_mixed",
+          "curriculum_join_multiplicity_final_audit_890008_mixed",
+          "curriculum_join_multiplicity_final_audit_890009_mixed",
+          "curriculum_join_multiplicity_final_audit_890010_mixed",
+          "curriculum_join_multiplicity_final_audit_890011_mixed",
+          "curriculum_asof_boundary_final_audit_890008_mixed",
+          "curriculum_asof_boundary_final_audit_890009_mixed",
+          "curriculum_asof_boundary_final_audit_890010_mixed",
+          "curriculum_asof_boundary_final_audit_890011_mixed",
+          "curriculum_null_predicates_final_audit_890008_mixed",
+          "curriculum_null_predicates_final_audit_890009_mixed",
+          "curriculum_null_predicates_final_audit_890010_mixed",
+          "curriculum_null_predicates_final_audit_890011_mixed"
+        ],
+        "exact_scores": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "success_rate": 0.25,
+        "mean_task_reward": 0.5041666666666667
+      },
+      "finished_at": "2026-12-07T15:14:59.190527+00:00",
+      "wall_seconds": 108.8371199760004
+    },
+    {
+      "candidate_frozen_before_audit": true,
+      "kind": "candidate",
+      "pair": 2,
+      "checkpoint": "/mnt/nas3/liuge/runs/uiuc_elt_rsi/uiuc-memory-menu-cross8x-20261207/artifacts/parallel_memory/worker_3/child_state.pt",
+      "checkpoint_file_sha256": "b84073ac12cdbda2fb783b303c98f1fe0e44ea382c1170bb7a30cc47dbc1d8ce",
+      "adapter_parameter_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+      "panel_sha256": "f4e1932bfd9e63e5934c7c2c9bca0d14d33249b2124632a8b4cc89b3f769d735",
+      "split": "final_audit",
+      "optimizer_steps": 0,
+      "official_data_read": false,
+      "evaluation_batch_size": 8,
+      "started_at": "2026-12-07T15:13:21.447321+00:00",
+      "status": "checkpoint_audited",
+      "rows": [
+        {
+          "task": "curriculum_version_status_final_audit_890008_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.992,
+          "fresh_replay_verified": true,
+          "turns": 4,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890009_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.992,
+          "fresh_replay_verified": true,
+          "turns": 4,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890010_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.992,
+          "fresh_replay_verified": true,
+          "turns": 4,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890011_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.992,
+          "fresh_replay_verified": true,
+          "turns": 4,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890008_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.7213333333333334,
+          "fresh_replay_verified": false,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890009_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.7213333333333334,
+          "fresh_replay_verified": false,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890010_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.7213333333333334,
+          "fresh_replay_verified": false,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890011_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.7213333333333334,
+          "fresh_replay_verified": false,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890008_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890009_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890010_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890011_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890008_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890009_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890010_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890011_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        }
+      ],
+      "by_family": {
+        "version_status": {
+          "task_ids": [
+            "curriculum_version_status_final_audit_890008_mixed",
+            "curriculum_version_status_final_audit_890009_mixed",
+            "curriculum_version_status_final_audit_890010_mixed",
+            "curriculum_version_status_final_audit_890011_mixed"
+          ],
+          "exact_scores": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "success_rate": 1.0,
+          "mean_task_reward": 1.0
+        },
+        "join_multiplicity": {
+          "task_ids": [
+            "curriculum_join_multiplicity_final_audit_890008_mixed",
+            "curriculum_join_multiplicity_final_audit_890009_mixed",
+            "curriculum_join_multiplicity_final_audit_890010_mixed",
+            "curriculum_join_multiplicity_final_audit_890011_mixed"
+          ],
+          "exact_scores": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "success_rate": 0.0,
+          "mean_task_reward": 0.7333333333333334
+        },
+        "asof_boundary": {
+          "task_ids": [
+            "curriculum_asof_boundary_final_audit_890008_mixed",
+            "curriculum_asof_boundary_final_audit_890009_mixed",
+            "curriculum_asof_boundary_final_audit_890010_mixed",
+            "curriculum_asof_boundary_final_audit_890011_mixed"
+          ],
+          "exact_scores": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "success_rate": 1.0,
+          "mean_task_reward": 1.0
+        },
+        "null_predicates": {
+          "task_ids": [
+            "curriculum_null_predicates_final_audit_890008_mixed",
+            "curriculum_null_predicates_final_audit_890009_mixed",
+            "curriculum_null_predicates_final_audit_890010_mixed",
+            "curriculum_null_predicates_final_audit_890011_mixed"
+          ],
+          "exact_scores": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "success_rate": 1.0,
+          "mean_task_reward": 1.0
+        }
+      },
+      "overall": {
+        "task_ids": [
+          "curriculum_version_status_final_audit_890008_mixed",
+          "curriculum_version_status_final_audit_890009_mixed",
+          "curriculum_version_status_final_audit_890010_mixed",
+          "curriculum_version_status_final_audit_890011_mixed",
+          "curriculum_join_multiplicity_final_audit_890008_mixed",
+          "curriculum_join_multiplicity_final_audit_890009_mixed",
+          "curriculum_join_multiplicity_final_audit_890010_mixed",
+          "curriculum_join_multiplicity_final_audit_890011_mixed",
+          "curriculum_asof_boundary_final_audit_890008_mixed",
+          "curriculum_asof_boundary_final_audit_890009_mixed",
+          "curriculum_asof_boundary_final_audit_890010_mixed",
+          "curriculum_asof_boundary_final_audit_890011_mixed",
+          "curriculum_null_predicates_final_audit_890008_mixed",
+          "curriculum_null_predicates_final_audit_890009_mixed",
+          "curriculum_null_predicates_final_audit_890010_mixed",
+          "curriculum_null_predicates_final_audit_890011_mixed"
+        ],
+        "exact_scores": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "success_rate": 0.75,
+        "mean_task_reward": 0.9333333333333333
+      },
+      "finished_at": "2026-12-07T15:13:58.881500+00:00",
+      "wall_seconds": 48.43145849800203
+    },
+    {
+      "candidate_frozen_before_audit": true,
+      "kind": "base",
+      "pair": 3,
+      "checkpoint": "/mnt/nas3/liuge/runs/uiuc_elt_rsi/uiuc-memory-states8x-20261207/artifacts/parallel_memory/worker_6/parent_state.pt",
+      "checkpoint_file_sha256": "fd02c2c3378c05a1d5b6ff8668905549ac1f782e88f384b23fef42926a8fe74f",
+      "adapter_parameter_sha256": "892ccabcacacf9278c00801eec22d4132ce2063ba877eb6f47bdb629bb6d7db6",
+      "panel_sha256": "553619346e6d1a19a0d5dbf049349c3b1ded67dd8c65c6e134e450ab7c8f34e6",
+      "split": "final_audit",
+      "optimizer_steps": 0,
+      "official_data_read": false,
+      "evaluation_batch_size": 8,
+      "started_at": "2026-12-07T15:13:21.324698+00:00",
+      "status": "checkpoint_audited",
+      "rows": [
+        {
+          "task": "curriculum_version_status_final_audit_890012_mixed",
+          "task_reward": 0.6000000000000001,
+          "training_reward": 0.5900000000000001,
+          "fresh_replay_verified": false,
+          "turns": 5,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890013_mixed",
+          "task_reward": 0.6000000000000001,
+          "training_reward": 0.5900000000000001,
+          "fresh_replay_verified": false,
+          "turns": 5,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890014_mixed",
+          "task_reward": 0.6000000000000001,
+          "training_reward": 0.5680000000000001,
+          "fresh_replay_verified": false,
+          "turns": 6,
+          "errors": 1,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890015_mixed",
+          "task_reward": 0.6000000000000001,
+          "training_reward": 0.5900000000000001,
+          "fresh_replay_verified": false,
+          "turns": 5,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890012_mixed",
+          "task_reward": 0.2,
+          "training_reward": 0.164,
+          "fresh_replay_verified": false,
+          "turns": 8,
+          "errors": 1,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890013_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.6973333333333334,
+          "fresh_replay_verified": false,
+          "turns": 8,
+          "errors": 1,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890014_mixed",
+          "task_reward": 0.0,
+          "training_reward": -0.1,
+          "fresh_replay_verified": false,
+          "turns": 10,
+          "errors": 4,
+          "stop": "turn_limit",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890015_mixed",
+          "task_reward": 0.0,
+          "training_reward": -0.1,
+          "fresh_replay_verified": false,
+          "turns": 10,
+          "errors": 4,
+          "stop": "turn_limit",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890012_mixed",
+          "task_reward": 0.2,
+          "training_reward": 0.186,
+          "fresh_replay_verified": false,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890013_mixed",
+          "task_reward": 0.0,
+          "training_reward": -0.1,
+          "fresh_replay_verified": false,
+          "turns": 10,
+          "errors": 4,
+          "stop": "turn_limit",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890014_mixed",
+          "task_reward": 0.0,
+          "training_reward": -0.1,
+          "fresh_replay_verified": false,
+          "turns": 10,
+          "errors": 4,
+          "stop": "turn_limit",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890015_mixed",
+          "task_reward": 0.0,
+          "training_reward": -0.1,
+          "fresh_replay_verified": false,
+          "turns": 10,
+          "errors": 4,
+          "stop": "turn_limit",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890012_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.986,
+          "fresh_replay_verified": true,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890013_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.986,
+          "fresh_replay_verified": true,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890014_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.986,
+          "fresh_replay_verified": true,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890015_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.986,
+          "fresh_replay_verified": true,
+          "turns": 7,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        }
+      ],
+      "by_family": {
+        "version_status": {
+          "task_ids": [
+            "curriculum_version_status_final_audit_890012_mixed",
+            "curriculum_version_status_final_audit_890013_mixed",
+            "curriculum_version_status_final_audit_890014_mixed",
+            "curriculum_version_status_final_audit_890015_mixed"
+          ],
+          "exact_scores": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "success_rate": 0.0,
+          "mean_task_reward": 0.6000000000000001
+        },
+        "join_multiplicity": {
+          "task_ids": [
+            "curriculum_join_multiplicity_final_audit_890012_mixed",
+            "curriculum_join_multiplicity_final_audit_890013_mixed",
+            "curriculum_join_multiplicity_final_audit_890014_mixed",
+            "curriculum_join_multiplicity_final_audit_890015_mixed"
+          ],
+          "exact_scores": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "success_rate": 0.0,
+          "mean_task_reward": 0.23333333333333334
+        },
+        "asof_boundary": {
+          "task_ids": [
+            "curriculum_asof_boundary_final_audit_890012_mixed",
+            "curriculum_asof_boundary_final_audit_890013_mixed",
+            "curriculum_asof_boundary_final_audit_890014_mixed",
+            "curriculum_asof_boundary_final_audit_890015_mixed"
+          ],
+          "exact_scores": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "success_rate": 0.0,
+          "mean_task_reward": 0.05
+        },
+        "null_predicates": {
+          "task_ids": [
+            "curriculum_null_predicates_final_audit_890012_mixed",
+            "curriculum_null_predicates_final_audit_890013_mixed",
+            "curriculum_null_predicates_final_audit_890014_mixed",
+            "curriculum_null_predicates_final_audit_890015_mixed"
+          ],
+          "exact_scores": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "success_rate": 1.0,
+          "mean_task_reward": 1.0
+        }
+      },
+      "overall": {
+        "task_ids": [
+          "curriculum_version_status_final_audit_890012_mixed",
+          "curriculum_version_status_final_audit_890013_mixed",
+          "curriculum_version_status_final_audit_890014_mixed",
+          "curriculum_version_status_final_audit_890015_mixed",
+          "curriculum_join_multiplicity_final_audit_890012_mixed",
+          "curriculum_join_multiplicity_final_audit_890013_mixed",
+          "curriculum_join_multiplicity_final_audit_890014_mixed",
+          "curriculum_join_multiplicity_final_audit_890015_mixed",
+          "curriculum_asof_boundary_final_audit_890012_mixed",
+          "curriculum_asof_boundary_final_audit_890013_mixed",
+          "curriculum_asof_boundary_final_audit_890014_mixed",
+          "curriculum_asof_boundary_final_audit_890015_mixed",
+          "curriculum_null_predicates_final_audit_890012_mixed",
+          "curriculum_null_predicates_final_audit_890013_mixed",
+          "curriculum_null_predicates_final_audit_890014_mixed",
+          "curriculum_null_predicates_final_audit_890015_mixed"
+        ],
+        "exact_scores": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "success_rate": 0.25,
+        "mean_task_reward": 0.4708333333333334
+      },
+      "finished_at": "2026-12-07T15:14:43.380963+00:00",
+      "wall_seconds": 92.94600069499575
+    },
+    {
+      "candidate_frozen_before_audit": true,
+      "kind": "candidate",
+      "pair": 3,
+      "checkpoint": "/mnt/nas3/liuge/runs/uiuc_elt_rsi/uiuc-memory-menu-cross8x-20261207/artifacts/parallel_memory/worker_3/child_state.pt",
+      "checkpoint_file_sha256": "b84073ac12cdbda2fb783b303c98f1fe0e44ea382c1170bb7a30cc47dbc1d8ce",
+      "adapter_parameter_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+      "panel_sha256": "553619346e6d1a19a0d5dbf049349c3b1ded67dd8c65c6e134e450ab7c8f34e6",
+      "split": "final_audit",
+      "optimizer_steps": 0,
+      "official_data_read": false,
+      "evaluation_batch_size": 8,
+      "started_at": "2026-12-07T15:13:21.285581+00:00",
+      "status": "checkpoint_audited",
+      "rows": [
+        {
+          "task": "curriculum_version_status_final_audit_890012_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.992,
+          "fresh_replay_verified": true,
+          "turns": 4,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890013_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.992,
+          "fresh_replay_verified": true,
+          "turns": 4,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890014_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.992,
+          "fresh_replay_verified": true,
+          "turns": 4,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_version_status_final_audit_890015_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.992,
+          "fresh_replay_verified": true,
+          "turns": 4,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890012_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.6773333333333333,
+          "fresh_replay_verified": false,
+          "turns": 8,
+          "errors": 2,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890013_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.7213333333333334,
+          "fresh_replay_verified": false,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890014_mixed",
+          "task_reward": 0.7333333333333334,
+          "training_reward": 0.7213333333333334,
+          "fresh_replay_verified": false,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_join_multiplicity_final_audit_890015_mixed",
+          "task_reward": 0.2,
+          "training_reward": 0.188,
+          "fresh_replay_verified": false,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890012_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890013_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890014_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_asof_boundary_final_audit_890015_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890012_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890013_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890014_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        },
+        {
+          "task": "curriculum_null_predicates_final_audit_890015_mixed",
+          "task_reward": 1.0,
+          "training_reward": 0.988,
+          "fresh_replay_verified": true,
+          "turns": 6,
+          "errors": 0,
+          "stop": "completed",
+          "memory_revision": 0,
+          "memory_lessons": 0
+        }
+      ],
+      "by_family": {
+        "version_status": {
+          "task_ids": [
+            "curriculum_version_status_final_audit_890012_mixed",
+            "curriculum_version_status_final_audit_890013_mixed",
+            "curriculum_version_status_final_audit_890014_mixed",
+            "curriculum_version_status_final_audit_890015_mixed"
+          ],
+          "exact_scores": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "success_rate": 1.0,
+          "mean_task_reward": 1.0
+        },
+        "join_multiplicity": {
+          "task_ids": [
+            "curriculum_join_multiplicity_final_audit_890012_mixed",
+            "curriculum_join_multiplicity_final_audit_890013_mixed",
+            "curriculum_join_multiplicity_final_audit_890014_mixed",
+            "curriculum_join_multiplicity_final_audit_890015_mixed"
+          ],
+          "exact_scores": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "success_rate": 0.0,
+          "mean_task_reward": 0.6000000000000001
+        },
+        "asof_boundary": {
+          "task_ids": [
+            "curriculum_asof_boundary_final_audit_890012_mixed",
+            "curriculum_asof_boundary_final_audit_890013_mixed",
+            "curriculum_asof_boundary_final_audit_890014_mixed",
+            "curriculum_asof_boundary_final_audit_890015_mixed"
+          ],
+          "exact_scores": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "success_rate": 1.0,
+          "mean_task_reward": 1.0
+        },
+        "null_predicates": {
+          "task_ids": [
+            "curriculum_null_predicates_final_audit_890012_mixed",
+            "curriculum_null_predicates_final_audit_890013_mixed",
+            "curriculum_null_predicates_final_audit_890014_mixed",
+            "curriculum_null_predicates_final_audit_890015_mixed"
+          ],
+          "exact_scores": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "success_rate": 1.0,
+          "mean_task_reward": 1.0
+        }
+      },
+      "overall": {
+        "task_ids": [
+          "curriculum_version_status_final_audit_890012_mixed",
+          "curriculum_version_status_final_audit_890013_mixed",
+          "curriculum_version_status_final_audit_890014_mixed",
+          "curriculum_version_status_final_audit_890015_mixed",
+          "curriculum_join_multiplicity_final_audit_890012_mixed",
+          "curriculum_join_multiplicity_final_audit_890013_mixed",
+          "curriculum_join_multiplicity_final_audit_890014_mixed",
+          "curriculum_join_multiplicity_final_audit_890015_mixed",
+          "curriculum_asof_boundary_final_audit_890012_mixed",
+          "curriculum_asof_boundary_final_audit_890013_mixed",
+          "curriculum_asof_boundary_final_audit_890014_mixed",
+          "curriculum_asof_boundary_final_audit_890015_mixed",
+          "curriculum_null_predicates_final_audit_890012_mixed",
+          "curriculum_null_predicates_final_audit_890013_mixed",
+          "curriculum_null_predicates_final_audit_890014_mixed",
+          "curriculum_null_predicates_final_audit_890015_mixed"
+        ],
+        "exact_scores": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "success_rate": 0.75,
+        "mean_task_reward": 0.9
+      },
+      "finished_at": "2026-12-07T15:14:04.854664+00:00",
+      "wall_seconds": 54.49855366299744
+    }
+  ],
+  "checkpoint_verification": {
+    "safetensors_finite": true,
+    "trainable_parameters": 3833856,
+    "GPU_reload_from_export_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+    "matches_original_trained_parameters": true,
+    "replay_program_bundles_reproduced_exactly": true
+  },
+  "official_candidate_rollout": {
+    "task": "trains",
+    "official": true,
+    "protocol": "guarded-v1",
+    "model": "Qwen3-8B/learner-memory-A-AB",
+    "model_calls": 8,
+    "reward": 0.0,
+    "optimizer_steps": 0,
+    "format_repairs": 0,
+    "duplicate_sql_rejections": 2,
+    "stop_reason": "repeated_failed_sql_limit",
+    "turns": 8,
+    "fresh_replay_verified": false,
+    "backend": "local-huggingface",
+    "source_receipt": "/root/.local/state/phd-applications/uiuc_official_inputs_20261207/official_trains_raw_input_receipt.json",
+    "source_row_counts": {
+      "cars": 63,
+      "train": 20
+    },
+    "source_transport": "task-owned local API and CSV from official BIRD raw SQLite",
+    "adapter": "/root/Repo/elt_bench_rlvr/checkpoints/learner-memory-A-AB",
+    "official_task_definition_unchanged": true,
+    "grounded_prompt": false,
+    "thinking": false
+  },
+  "tinker_optimizer_steps": 0
+}

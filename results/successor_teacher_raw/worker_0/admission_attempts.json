@@ -1,0 +1,134 @@
+[
+  {
+    "round": 0,
+    "candidate": 0,
+    "source_reward": 0.2,
+    "source_verified": false,
+    "completion_tokens": 212,
+    "retokenized_completion_tokens": null,
+    "fingerprints": {
+      "raw": "2fdc0e577dd55e919c889a0d092713c3b4c7829b5e9fce3e2a128fa2f6f98844",
+      "whitespace_normalized": "2fdc0e577dd55e919c889a0d092713c3b4c7829b5e9fce3e2a128fa2f6f98844",
+      "table_alias_normalized": "34f4f0432366feca6a94cf8c583985586c6a48dda04e8e43853d88fdd61fa38b"
+    },
+    "admitted": false,
+    "contract": {
+      "admitted": false,
+      "passed": 0,
+      "challenge_count": 3,
+      "challenges": []
+    },
+    "pipeline_sha256": "2fdc0e577dd55e919c889a0d092713c3b4c7829b5e9fce3e2a128fa2f6f98844",
+    "pipeline": [
+      {
+        "load": "flat_files.orders"
+      },
+      {
+        "load": "custom_api.price_history"
+      },
+      {
+        "sql": "CREATE TABLE order_values AS SELECT o.order_id, COALESCE(p.unit_price * o.quantity, 0) AS total_price FROM orders AS o LEFT JOIN (SELECT product_id, effective_day, unit_price, price_id FROM price_history ORDER BY effective_day DESC, price_id DESC) AS p ON o.product_id = p.product_id AND o.ordered_day >= p.effective_day AND o.ordered_day < p.effective_day OR (o.ordered_day = p.effective_day AND o.ordered_day = p.effective_day) AND o.product_id = p.product_id"
+      }
+    ],
+    "teacher": "P1"
+  },
+  {
+    "round": 0,
+    "candidate": 1,
+    "source_reward": 0.6000000000000001,
+    "source_verified": false,
+    "completion_tokens": 178,
+    "retokenized_completion_tokens": null,
+    "fingerprints": {
+      "raw": "1a993bf6e819474464e4b8b8e23acaf51d777e457faf02bf4a948704e73fc456",
+      "whitespace_normalized": "1a993bf6e819474464e4b8b8e23acaf51d777e457faf02bf4a948704e73fc456",
+      "table_alias_normalized": "3ef844ec9f60cd0a3af5a4b3220b464eb06b7b20c198de17efd74cdc2b40e2b9"
+    },
+    "admitted": false,
+    "contract": {
+      "admitted": false,
+      "passed": 0,
+      "challenge_count": 3,
+      "challenges": []
+    },
+    "pipeline_sha256": "1a993bf6e819474464e4b8b8e23acaf51d777e457faf02bf4a948704e73fc456",
+    "pipeline": [
+      {
+        "load": "flat_files.orders"
+      },
+      {
+        "load": "custom_api.price_history"
+      },
+      {
+        "sql": "CREATE TABLE order_values AS SELECT o.order_id, COALESCE(SUM(ph.unit_price * o.quantity), 0) AS total_price FROM orders AS o LEFT JOIN (SELECT product_id, effective_day, unit_price, price_id FROM price_history ORDER BY effective_day DESC, price_id DESC) AS ph ON o.product_id = ph.product_id AND o.ordered_day >= ph.effective_day GROUP BY o.order_id"
+      }
+    ],
+    "teacher": "P1"
+  },
+  {
+    "round": 1,
+    "candidate": 0,
+    "source_reward": 0.6000000000000001,
+    "source_verified": false,
+    "completion_tokens": 180,
+    "retokenized_completion_tokens": null,
+    "fingerprints": {
+      "raw": "1a993bf6e819474464e4b8b8e23acaf51d777e457faf02bf4a948704e73fc456",
+      "whitespace_normalized": "1a993bf6e819474464e4b8b8e23acaf51d777e457faf02bf4a948704e73fc456",
+      "table_alias_normalized": "3ef844ec9f60cd0a3af5a4b3220b464eb06b7b20c198de17efd74cdc2b40e2b9"
+    },
+    "admitted": false,
+    "contract": {
+      "admitted": false,
+      "passed": 0,
+      "challenge_count": 3,
+      "challenges": []
+    },
+    "pipeline_sha256": "1a993bf6e819474464e4b8b8e23acaf51d777e457faf02bf4a948704e73fc456",
+    "pipeline": [
+      {
+        "load": "flat_files.orders"
+      },
+      {
+        "load": "custom_api.price_history"
+      },
+      {
+        "sql": "CREATE TABLE order_values AS SELECT o.order_id, COALESCE(SUM(ph.unit_price * o.quantity), 0) AS total_price FROM orders AS o LEFT JOIN (SELECT product_id, effective_day, unit_price, price_id FROM price_history ORDER BY effective_day DESC, price_id DESC) AS ph ON o.product_id = ph.product_id AND o.ordered_day >= ph.effective_day GROUP BY o.order_id"
+      }
+    ],
+    "teacher": "P1"
+  },
+  {
+    "round": 1,
+    "candidate": 1,
+    "source_reward": 0.6000000000000001,
+    "source_verified": false,
+    "completion_tokens": 196,
+    "retokenized_completion_tokens": null,
+    "fingerprints": {
+      "raw": "1c4c526a05989530313537ebca842c376f14d861a12495a592dce9779e422678",
+      "whitespace_normalized": "1c4c526a05989530313537ebca842c376f14d861a12495a592dce9779e422678",
+      "table_alias_normalized": "9bd5ab1e582573bab3a6166d126357f6bce27d70ef864716d6b00693561cf9f7"
+    },
+    "admitted": false,
+    "contract": {
+      "admitted": false,
+      "passed": 0,
+      "challenge_count": 3,
+      "challenges": []
+    },
+    "pipeline_sha256": "1c4c526a05989530313537ebca842c376f14d861a12495a592dce9779e422678",
+    "pipeline": [
+      {
+        "load": "custom_api.price_history"
+      },
+      {
+        "load": "flat_files.orders"
+      },
+      {
+        "sql": "CREATE TABLE order_values AS SELECT o.order_id, COALESCE(SUM(ph.unit_price * o.quantity), 0) AS total_price FROM orders AS o LEFT JOIN (SELECT product_id, effective_day, unit_price, price_id FROM price_history ORDER BY effective_day DESC, price_id DESC) AS ph ON o.product_id = ph.product_id AND o.ordered_day >= ph.effective_day GROUP BY o.order_id"
+      }
+    ],
+    "teacher": "P1"
+  }
+]

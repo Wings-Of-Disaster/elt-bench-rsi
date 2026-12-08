@@ -1,0 +1,16 @@
+.venv/
+.venv-local/
+vendor/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+runs/
+*.duckdb*
+.env*
+!.env.example
+*.key
+credentials*.json
+
+artifacts/
+
+.venv-tinker-free/

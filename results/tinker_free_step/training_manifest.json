@@ -1,0 +1,85 @@
+{
+  "datums": [
+    {
+      "sha256": "fb386b09a58f31f188937cdbebf11b3b05c50183b52d77b8c95cbe4c8e0daa22",
+      "input_tokens": 417,
+      "nonzero_advantage_tokens": 30,
+      "provenance_spans": 2
+    },
+    {
+      "sha256": "ea9e01d4d0ae87636d673834aeaa46890f967cd1abb898ad20acf1968968dc24",
+      "input_tokens": 2033,
+      "nonzero_advantage_tokens": 952,
+      "provenance_spans": 24
+    },
+    {
+      "sha256": "5f5d1e6a31c1f7d590714c34dd88153b5c37b96b643a7da29ccee96a8e73c2a2",
+      "input_tokens": 417,
+      "nonzero_advantage_tokens": 30,
+      "provenance_spans": 2
+    },
+    {
+      "sha256": "6ff032a6792f270a07cc30bc2c0fcb710f51a765839c397aeb7d1137c9c2f674",
+      "input_tokens": 1379,
+      "nonzero_advantage_tokens": 866,
+      "provenance_spans": 12
+    },
+    {
+      "sha256": "bd3401a440634ffded3256b58598aab9d6713cb34a9e2e9b03a0e309fc37b63e",
+      "input_tokens": 2382,
+      "nonzero_advantage_tokens": 726,
+      "provenance_spans": 8
+    },
+    {
+      "sha256": "166cbbf73cdeefe187ce3fff0b2219254c21cfbfa41da165aa3cefd75a1402c2",
+      "input_tokens": 3015,
+      "nonzero_advantage_tokens": 479,
+      "provenance_spans": 12
+    },
+    {
+      "sha256": "db2fc27e3c1aa63a9e3fccde4777543514e4cfe66ef50b4f618de57a4cf77c22",
+      "input_tokens": 417,
+      "nonzero_advantage_tokens": 30,
+      "provenance_spans": 2
+    },
+    {
+      "sha256": "6f4344b8e676beae468a26b1ade4f2b6fd95033df59b47bee757cd0aef3ea960",
+      "input_tokens": 748,
+      "nonzero_advantage_tokens": 283,
+      "provenance_spans": 6
+    },
+    {
+      "sha256": "cf1dc1f08d36356759cdbad0fe2f8d157d4287636206e957242024c687c0ea89",
+      "input_tokens": 1207,
+      "nonzero_advantage_tokens": 411,
+      "provenance_spans": 6
+    },
+    {
+      "sha256": "78e9f59b1b1ec4c6be67e7a3e482f57d8c561416753e73006816b3b0103d04f6",
+      "input_tokens": 1834,
+      "nonzero_advantage_tokens": 366,
+      "provenance_spans": 6
+    },
+    {
+      "sha256": "aea4b55efc5f6d33c0b82ec0f39fe2e386cc42091a4fe8a568acf46f5f53209d",
+      "input_tokens": 2774,
+      "nonzero_advantage_tokens": 828,
+      "provenance_spans": 14
+    },
+    {
+      "sha256": "db2fc27e3c1aa63a9e3fccde4777543514e4cfe66ef50b4f618de57a4cf77c22",
+      "input_tokens": 417,
+      "nonzero_advantage_tokens": 30,
+      "provenance_spans": 2
+    },
+    {
+      "sha256": "604e3b734c47b2177ec9bd74cf8190007fa41f2c64d8f1bf2f84e9420a5179a1",
+      "input_tokens": 3061,
+      "nonzero_advantage_tokens": 2063,
+      "provenance_spans": 32
+    }
+  ],
+  "datum_count": 13,
+  "input_tokens": 20101,
+  "nonzero_advantage_tokens": 7094
+}

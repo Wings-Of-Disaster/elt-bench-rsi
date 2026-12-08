@@ -1,0 +1,57 @@
+{
+  "run": "/mnt/nas3/liuge/runs/uiuc_elt_rsi/uiuc-strongteacher14bstaged-20261207/artifacts/teacher",
+  "result": {
+    "status": "strong_teacher_admission_complete",
+    "model": "/mnt/nas3/chenqiyuan/models/Qwen/Qwen3-14B",
+    "external_teacher": true,
+    "candidates": 4,
+    "admitted": 2,
+    "optimizer_steps": 0,
+    "generated_completion_tokens": 925,
+    "elapsed_seconds": 283.3028661480057,
+    "official_data_used": false,
+    "final_audit_used": false,
+    "model_identity": "4af303cd10f39a61e869cf225768f2b297335dc4e32183d056bb8f387b622b6b"
+  },
+  "timing": [
+    {
+      "at": "2026-12-07T16:54:46.198523+00:00",
+      "wall_seconds": 0.19642411899985746,
+      "event": "local_stage_start",
+      "bytes": 29552613776,
+      "path": "/tmp/uiuc-strongteacher14b-q13fzaak"
+    },
+    {
+      "at": "2026-12-07T16:58:57.298007+00:00",
+      "wall_seconds": 251.29590489598922,
+      "event": "local_stage_complete",
+      "path": "/tmp/uiuc-strongteacher14b-q13fzaak"
+    },
+    {
+      "at": "2026-12-07T16:59:03.279714+00:00",
+      "wall_seconds": 257.2776137200126,
+      "event": "model_load_start"
+    },
+    {
+      "at": "2026-12-07T16:59:08.220795+00:00",
+      "wall_seconds": 262.218707802007,
+      "event": "model_loaded"
+    },
+    {
+      "at": "2026-12-07T16:59:29.312297+00:00",
+      "wall_seconds": 283.31020503898617,
+      "event": "strong_teacher_complete",
+      "status": "strong_teacher_admission_complete",
+      "model": "/mnt/nas3/chenqiyuan/models/Qwen/Qwen3-14B",
+      "external_teacher": true,
+      "candidates": 4,
+      "admitted": 2,
+      "optimizer_steps": 0,
+      "generated_completion_tokens": 925,
+      "elapsed_seconds": 283.3028661480057,
+      "official_data_used": false,
+      "final_audit_used": false,
+      "model_identity": "4af303cd10f39a61e869cf225768f2b297335dc4e32183d056bb8f387b622b6b"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "grader_and_task_loader_unchanged": true,
+  "files": [
+    {
+      "path": "src/elt_rlvr/grading.py",
+      "sha256": "6b82b4f94255e25e5f3f0a7aaa536f8628e2a74d82fa2b2bd344c0e74b644e77",
+      "matches_previous_delivery": true
+    },
+    {
+      "path": "src/elt_rlvr/task.py",
+      "sha256": "101e794a03e9de32aeba70a359d5e3a7126f62e01da11b7261619279e60b12ba",
+      "matches_previous_delivery": true
+    },
+    {
+      "path": "src/elt_rlvr/warehouse.py",
+      "sha256": "4b098852c8f385e0b826724b0666c77d1a805a43f6aa785d7926188cec4641dc",
+      "matches_previous_delivery": true
+    },
+    {
+      "path": "src/elt_rlvr/motherduck_warehouse.py",
+      "sha256": "0de4d28afb09f602c306b62a4f409ba65d2f633fdea58ab00ec47e6eb549e53b",
+      "matches_previous_delivery": true
+    }
+  ],
+  "expected_target_rows_not_sent_to_model": true,
+  "generated_sql_not_manually_patched": true
+}

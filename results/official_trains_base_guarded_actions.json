@@ -1,0 +1,48 @@
+[
+  {
+    "tool": "inspect",
+    "args": {}
+  },
+  {
+    "tool": "configure_load",
+    "args": {
+      "source_id": "flat_files.train",
+      "mode": "replace"
+    }
+  },
+  {
+    "tool": "run_load",
+    "args": {
+      "source_id": "flat_files.train"
+    }
+  },
+  {
+    "tool": "configure_load",
+    "args": {
+      "source_id": "custom_api.cars",
+      "mode": "replace"
+    }
+  },
+  {
+    "tool": "run_load",
+    "args": {
+      "source_id": "custom_api.cars"
+    }
+  },
+  {
+    "tool": "sql",
+    "args": {
+      "statement": "CREATE TABLE trains AS SELECT t.id AS train_id, t.direction, \n    CASE WHEN t.direction = 'east' THEN \n        (SELECT COUNT(*) FROM custom_api.cars WHERE train_id = t.id) < 4 \n    ELSE 0 END AS run_east_and_has_less_than_4_cars,\n    CASE WHEN (SELECT COUNT(*) FROM custom_api.cars WHERE train_id = t.id AND len = 'long') > 2 THEN 1 ELSE 0 END AS has_more_than_2_long_cars,\n    CASE WHEN (SELECT COUNT(*) FROM custom_api.cars WHERE train_id = t.id AND position = 3 AND sides = 'double') > 0 THEN 1 ELSE 0 END AS has_double_sided_cars_in_3rd_position,\n    CASE WHEN (SELECT COUNT(*) FROM custom_api.cars WHERE train_id = t.id AND shape = 'rectangle' AND position = 1) > 0 THEN 1 ELSE 0 END AS has_rectangular_shaped_head_cars,\n    COALESCE((SELECT COUNT(*) FROM custom_api.cars WHERE train_id = t.id AND roof = 'open'), 0) AS number_of_open_roof_car\nFROM flat_files.train t;"
+    }
+  },
+  {
+    "tool": "sql",
+    "args": {
+      "statement": "CREATE TABLE trains AS SELECT t.id AS train_id, t.direction, \n    CASE WHEN t.direction = 'east' THEN \n        (SELECT COUNT(*) FROM cars WHERE train_id = t.id) < 4 \n    ELSE 0 END AS run_east_and_has_less_than_4_cars,\n    CASE WHEN (SELECT COUNT(*) FROM cars WHERE train_id = t.id AND len = 'long') > 2 THEN 1 ELSE 0 END AS has_more_than_2_long_cars,\n    CASE WHEN (SELECT COUNT(*) FROM cars WHERE train_id = t.id AND position = 3 AND sides = 'double') > 0 THEN 1 ELSE 0 END AS has_double_sided_cars_in_3rd_position,\n    CASE WHEN (SELECT COUNT(*) FROM cars WHERE train_id = t.id AND shape = 'rectangle' AND position = 1) > 0 THEN 1 ELSE 0 END AS has_rectangular_shaped_head_cars,\n    COALESCE((SELECT COUNT(*) FROM cars WHERE train_id = t.id AND roof = 'open'), 0) AS number_of_open_roof_car\nFROM train t;"
+    }
+  },
+  {
+    "tool": "submit",
+    "args": {}
+  }
+]

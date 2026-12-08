@@ -1,0 +1,252 @@
+{
+  "task": "local_orders_diagnostic",
+  "official": false,
+  "destination": "duckdb",
+  "pipeline": [
+    {
+      "load": "fixture.customers"
+    },
+    {
+      "load": "fixture.orders"
+    },
+    {
+      "sql": "CREATE TABLE customer_totals AS SELECT c.customer_id, c.customer_name, COALESCE(SUM(o.amount), 0) AS total_amount FROM customers AS c LEFT JOIN orders AS o ON o.customer_id = c.customer_id GROUP BY c.customer_id, c.customer_name"
+    }
+  ],
+  "trace": [
+    {
+      "step": 1,
+      "action": {
+        "tool": "inspect",
+        "args": {}
+      },
+      "observation": {
+        "task": "local_orders_diagnostic",
+        "instruction": "Load both sources. Create customer_totals with customer_id, customer_name and total_amount for every customer, using 0 for customers without orders. Order amount is SUM(amount), not order count.",
+        "sources": {
+          "fixture.customers": {
+            "table": "customers",
+            "kind": "fixture",
+            "columns": [
+              "customer_id",
+              "customer_name"
+            ]
+          },
+          "fixture.orders": {
+            "table": "orders",
+            "kind": "fixture",
+            "columns": [
+              "order_id",
+              "customer_id",
+              "amount"
+            ]
+          }
+        },
+        "targets": [
+          "customer_totals"
+        ]
+      },
+      "reward": 0.0,
+      "done": false,
+      "seconds": 1.8941238522529602e-05
+    },
+    {
+      "step": 2,
+      "action": {
+        "tool": "invalid",
+        "args": {}
+      },
+      "observation": {
+        "error": "Unknown tool or invalid arguments"
+      },
+      "reward": 0.0,
+      "done": false,
+      "seconds": 0.00023044832050800323
+    },
+    {
+      "step": 3,
+      "action": {
+        "tool": "configure_load",
+        "args": {
+          "mode": "replace",
+          "source_id": "fixture.customers"
+        }
+      },
+      "observation": {
+        "configured": "fixture.customers"
+      },
+      "reward": 0.0,
+      "done": false,
+      "seconds": 1.51805579662323e-05
+    },
+    {
+      "step": 4,
+      "action": {
+        "tool": "configure_load",
+        "args": {
+          "mode": "replace",
+          "source_id": "fixture.orders"
+        }
+      },
+      "observation": {
+        "configured": "fixture.orders"
+      },
+      "reward": 0.0,
+      "done": false,
+      "seconds": 1.4178454875946045e-05
+    },
+    {
+      "step": 5,
+      "action": {
+        "tool": "invalid",
+        "args": {}
+      },
+      "observation": {
+        "error": "Unknown tool or invalid arguments"
+      },
+      "reward": 0.0,
+      "done": false,
+      "seconds": 0.00023731030523777008
+    },
+    {
+      "step": 6,
+      "action": {
+        "tool": "run_load",
+        "args": {
+          "source_id": "fixture.customers"
+        }
+      },
+      "observation": {
+        "loaded": "fixture.customers",
+        "rows": 3,
+        "columns": [
+          "customer_id",
+          "customer_name"
+        ]
+      },
+      "reward": 0.0,
+      "done": false,
+      "seconds": 0.00530892051756382
+    },
+    {
+      "step": 7,
+      "action": {
+        "tool": "run_load",
+        "args": {
+          "source_id": "fixture.orders"
+        }
+      },
+      "observation": {
+        "loaded": "fixture.orders",
+        "rows": 3,
+        "columns": [
+          "order_id",
+          "customer_id",
+          "amount"
+        ]
+      },
+      "reward": 0.0,
+      "done": false,
+      "seconds": 0.004286190494894981
+    },
+    {
+      "step": 8,
+      "action": {
+        "tool": "sql",
+        "args": {
+          "statement": "CREATE TABLE customer_totals AS SELECT c.customer_id, c.customer_name, COALESCE(SUM(o.amount), 0) AS total_amount FROM customers c LEFT JOIN orders o ON o.customer_id = c.customer_id GROUP BY c.customer_id, c.customer_name"
+        }
+      },
+      "observation": {
+        "rows": [
+          {
+            "Count": 3
+          }
+        ],
+        "row_limit": 100
+      },
+      "reward": 0.0,
+      "done": false,
+      "seconds": 0.008690612390637398
+    },
+    {
+      "step": 9,
+      "action": {
+        "tool": "sql",
+        "args": {
+          "statement": "SELECT * FROM customer_totals"
+        }
+      },
+      "observation": {
+        "rows": [
+          {
+            "customer_id": 1,
+            "customer_name": "Ada",
+            "total_amount": 20.0
+          },
+          {
+            "customer_id": 2,
+            "customer_name": "Grace",
+            "total_amount": 9.0
+          },
+          {
+            "customer_id": 3,
+            "customer_name": "Lin",
+            "total_amount": 0.0
+          }
+        ],
+        "row_limit": 100
+      },
+      "reward": 0.0,
+      "done": false,
+      "seconds": 0.0025419527664780617
+    },
+    {
+      "step": 10,
+      "action": {
+        "tool": "sql",
+        "args": {
+          "statement": "SELECT * FROM orders"
+        }
+      },
+      "observation": {
+        "rows": [
+          {
+            "order_id": 11,
+            "customer_id": 1,
+            "amount": 12.5
+          },
+          {
+            "order_id": 12,
+            "customer_id": 1,
+            "amount": 7.5
+          },
+          {
+            "order_id": 13,
+            "customer_id": 2,
+            "amount": 9.0
+          }
+        ],
+        "row_limit": 100
+      },
+      "reward": 0.0,
+      "done": false,
+      "seconds": 0.0024290960282087326
+    },
+    {
+      "step": 11,
+      "action": {
+        "tool": "submit",
+        "args": {}
+      },
+      "observation": {
+        "submitted": true,
+        "reward": 1.0
+      },
+      "reward": 1.0,
+      "done": true,
+      "seconds": 1.2585271745920181
+    }
+  ],
+  "fresh_replay_verified": true
+}

@@ -1,0 +1,128 @@
+{
+  "updated_at": "2026-12-07T13:29:36.974175+00:00",
+  "round4d_complete_seeds": 7,
+  "round4d_original_failed_seed": 139,
+  "round4d_learner_steps": 1120,
+  "round4d_researcher_steps": 168,
+  "round4f_additional_learner_steps": 0,
+  "round4f_researcher_steps": 168,
+  "learner_gain_pp_by_method": {
+    "raw_initial": 8.341440612565824,
+    "raw_trained": 9.581130433202313,
+    "calibration_only": 9.402901785714286,
+    "calibrated_trained": 11.19518821069505
+  },
+  "training_selected_fixed_menu_gain_pp": 11.160714285714286,
+  "calibrated_trained_minus_fixed_pp": 0.03447392498076418,
+  "state_pairs_with_common_optimum": 6,
+  "state_pairs": 7,
+  "official_base_guarded": {
+    "reward": 0.8857142857142857,
+    "model_calls": 8,
+    "target_columns_exact": 6,
+    "target_columns_total": 7,
+    "cloud_fresh_replay_executed": true,
+    "full_target_verified": false,
+    "optimizer_steps": 0
+  },
+  "full_tests_passed": 170,
+  "tinker_optimizer_steps": 0,
+  "new_platform_jobs": 0,
+  "payments": 0,
+  "protocol_probes": {
+    "adapter": {
+      "wall_seconds": 66.05074001499452,
+      "conditions": {
+        "format_only": {
+          "tasks": 8,
+          "exact_successes": 6,
+          "mean_reward": 0.9333333333333333,
+          "model_calls": 63
+        },
+        "guarded": {
+          "tasks": 8,
+          "exact_successes": 8,
+          "mean_reward": 1.0,
+          "model_calls": 57
+        },
+        "profile_only": {
+          "tasks": 8,
+          "exact_successes": 8,
+          "mean_reward": 1.0,
+          "model_calls": 57
+        },
+        "strict": {
+          "tasks": 8,
+          "exact_successes": 6,
+          "mean_reward": 0.9333333333333333,
+          "model_calls": 63
+        }
+      },
+      "all_workers_exit_zero": true,
+      "optimizer_steps": 0
+    },
+    "base": {
+      "wall_seconds": 86.38780415800284,
+      "conditions": {
+        "format_only": {
+          "tasks": 8,
+          "exact_successes": 8,
+          "mean_reward": 1.0,
+          "model_calls": 72
+        },
+        "guarded": {
+          "tasks": 8,
+          "exact_successes": 7,
+          "mean_reward": 0.9666666666666667,
+          "model_calls": 69
+        },
+        "profile_only": {
+          "tasks": 8,
+          "exact_successes": 7,
+          "mean_reward": 0.9666666666666667,
+          "model_calls": 73
+        },
+        "strict": {
+          "tasks": 8,
+          "exact_successes": 8,
+          "mean_reward": 1.0,
+          "model_calls": 72
+        }
+      },
+      "all_workers_exit_zero": true,
+      "optimizer_steps": 0
+    },
+    "multifamily": {
+      "wall_seconds": 116.6558322130004,
+      "conditions": {
+        "base_profile_only": {
+          "tasks": 8,
+          "exact_successes": 1,
+          "mean_reward": 0.4833333333333334,
+          "model_calls": 62
+        },
+        "base_strict": {
+          "tasks": 8,
+          "exact_successes": 1,
+          "mean_reward": 0.45833333333333337,
+          "model_calls": 69
+        },
+        "profile_only": {
+          "tasks": 8,
+          "exact_successes": 2,
+          "mean_reward": 0.5583333333333333,
+          "model_calls": 59
+        },
+        "strict": {
+          "tasks": 8,
+          "exact_successes": 1,
+          "mean_reward": 0.35833333333333334,
+          "model_calls": 71
+        }
+      },
+      "all_workers_exit_zero": true,
+      "optimizer_steps": 0
+    }
+  },
+  "scope": "Synthetic training-only protocol diagnostics; independent fresh learner-state comparisons use research_dev. Official task never enters teaching."
+}

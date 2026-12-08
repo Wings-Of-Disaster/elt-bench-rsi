@@ -1,0 +1,152 @@
+{
+  "finished_at": "2026-12-07T15:29:59.395296+00:00",
+  "checked_at": "2026-12-07T15:31:19.960359+00:00",
+  "scheme": "A32; reset optimizer;A16+B16",
+  "planned_repetitions": 8,
+  "completed_repetitions": 8,
+  "failures": [],
+  "unit": "LoRA initialization seed with fixed pretrained Qwen3-8B and fixed64 data tasks",
+  "seeds": [
+    71,
+    83,
+    97,
+    109,
+    113,
+    127,
+    139,
+    151
+  ],
+  "optimizer_steps_completed": 512,
+  "supervised_tokens_completed": 524288,
+  "teacher_model_generations_in_repeat": 0,
+  "program_memories": "same model-generated, execution-verified A/B bundles",
+  "tasks_per_repetition": 64,
+  "fresh_model_selection_on_audit": false,
+  "published_checkpoint_unchanged": "original seed71 A32->AB32,023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+  "mean_exact_success_rate": 0.724609375,
+  "sample_standard_deviation": 0.02199821801833373,
+  "minimum": 0.6875,
+  "maximum": 0.75,
+  "researcher_optimizer_steps": 0,
+  "tinker_optimizer_steps": 0,
+  "same_seed_repeat": {
+    "compared": "same-seed71 32step construction across independent GPU executions",
+    "initial_adapter_sha256_equal": true,
+    "teaching_bundles_sha256_equal": true,
+    "code_files_byte_identical": true,
+    "parameter_count": 3833856,
+    "max_absolute_difference": 0.0024668248370289803,
+    "RMS_difference": 0.00010535336014699025,
+    "relative_L2_difference": 0.0144941359488147,
+    "first_loss_both": 0.39522528753150254,
+    "first_gradient_norm_original": 0.6810038685798645,
+    "first_gradient_norm_retrain": 0.6809796690940857,
+    "release_checkpoint_cpu_and_gpu_reload_byte_identical": true
+  },
+  "per_seed": [
+    {
+      "seed": 71,
+      "exact_successes": 46,
+      "count": 64,
+      "mean_execution_reward": 0.9,
+      "adapter_parameter_sha256": "1a29c2905d59a2f2ce9d67dab33abc084d91856680945887dbc371bc3c7e6d6f",
+      "family_successes": {
+        "version_status": 16,
+        "join_multiplicity": 0,
+        "asof_boundary": 16,
+        "null_predicates": 14
+      }
+    },
+    {
+      "seed": 83,
+      "exact_successes": 48,
+      "count": 64,
+      "mean_execution_reward": 0.9333333333333333,
+      "adapter_parameter_sha256": "833f9c7b99a90883a094348152cc7504781866d405073235df681c96e4589e55",
+      "family_successes": {
+        "version_status": 16,
+        "join_multiplicity": 0,
+        "asof_boundary": 16,
+        "null_predicates": 16
+      }
+    },
+    {
+      "seed": 97,
+      "exact_successes": 45,
+      "count": 64,
+      "mean_execution_reward": 0.8927083333333333,
+      "adapter_parameter_sha256": "f18c46a3a38d43115874930a0b873b41ae7d5c4826ea43f1586199b9e2f3714b",
+      "family_successes": {
+        "version_status": 16,
+        "join_multiplicity": 0,
+        "asof_boundary": 16,
+        "null_predicates": 13
+      }
+    },
+    {
+      "seed": 109,
+      "exact_successes": 48,
+      "count": 64,
+      "mean_execution_reward": 0.9333333333333333,
+      "adapter_parameter_sha256": "930558498e96c9aa955d3e8554c1c2ef3f214c988d666a0021bb3b39aebe0c0d",
+      "family_successes": {
+        "version_status": 16,
+        "join_multiplicity": 0,
+        "asof_boundary": 16,
+        "null_predicates": 16
+      }
+    },
+    {
+      "seed": 113,
+      "exact_successes": 47,
+      "count": 64,
+      "mean_execution_reward": 0.9010416666666666,
+      "adapter_parameter_sha256": "f326f693b21be3b703d6983426313872877896959c8b35e2a2e9824c82d14997",
+      "family_successes": {
+        "version_status": 16,
+        "join_multiplicity": 0,
+        "asof_boundary": 16,
+        "null_predicates": 15
+      }
+    },
+    {
+      "seed": 127,
+      "exact_successes": 47,
+      "count": 64,
+      "mean_execution_reward": 0.9208333333333334,
+      "adapter_parameter_sha256": "ccf078acc5247ef930273940e08f1c8c6dbdee62b99542b1463e36b616f13bf0",
+      "family_successes": {
+        "version_status": 16,
+        "join_multiplicity": 0,
+        "asof_boundary": 16,
+        "null_predicates": 15
+      }
+    },
+    {
+      "seed": 139,
+      "exact_successes": 46,
+      "count": 64,
+      "mean_execution_reward": 0.9,
+      "adapter_parameter_sha256": "0c63f83fc5402ed36ba77cfe5ff134bb6372b0280c7e2e07a506965eb389ea30",
+      "family_successes": {
+        "version_status": 16,
+        "join_multiplicity": 0,
+        "asof_boundary": 16,
+        "null_predicates": 14
+      }
+    },
+    {
+      "seed": 151,
+      "exact_successes": 44,
+      "count": 64,
+      "mean_execution_reward": 0.8833333333333333,
+      "adapter_parameter_sha256": "142112c6baf158cbd9cefce559da99d16b1ce4093b5547d198fd1a452426701e",
+      "family_successes": {
+        "version_status": 16,
+        "join_multiplicity": 0,
+        "asof_boundary": 16,
+        "null_predicates": 12
+      }
+    }
+  ]
+}

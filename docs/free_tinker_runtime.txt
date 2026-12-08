@@ -1,0 +1,11 @@
+Tested client stack
+Torch 2.11.0+cpu
+Tinker SDK 0.40.1
+Tinker Cookbook a8e719a50f21290d02e6e53899128ee37d1d2364
+TML renderers 0.5.0
+Transformers 5.2.0
+
+The native TML framing imports successfully in this CPU environment.
+Eight standalone optimizer-runner tests execute real framing and DuckDB rewards with an explicitly mocked service client.
+Service execution receipts remain separate from these local tests.
+Use scripts/bootstrap_free_tinker.sh for an isolated CPU environment.

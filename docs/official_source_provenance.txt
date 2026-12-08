@@ -1,0 +1,23 @@
+Official ELT trains source provenance
+
+ELT-Bench authors describe collecting BIRD databases and converting their original SQLite sources in Sections 2.1 and 2.4.
+Author paper https://yuxuan18.github.io/assets/pub/eltbench.pdf
+BIRD publisher https://bird-bench.github.io/
+Original train archive https://bird-bench.oss-cn-beijing.aliyuncs.com/train.zip
+Archive bytes 8919543554
+Archive SHA256 66e9e3115b59559554013aa3b124156249f30437a6b4e4f96de3d2dfb5ae8cbc
+Nested member train/train_databases.zip
+SQLite member train_databases/trains/trains.sqlite
+SQLite SHA256 5ff21e3769ac341aec4b58d8c3e2fc5215688958cc2c0a82132223eeb124d724
+Outer and inner ZIP member CRCs validated. SQLite integrity_check ok; foreign key violations zero.
+
+Export unchanged input values with scripts/export_bird_trains.py. It verifies the SQLite source digest first. SQLite cars maps to custom_api.cars; SQLite trains maps to flat_files.train. Only the latter table name changes. No gold is used to construct these sources.
+cars.csv 63 rows, 10 columns, SHA256 d36ba10381d12eef1079d830f391f28c38158c0376c6a8d317c1102efcbfc3f8
+train.csv 20 rows, 2 columns, SHA256 f3ed8d5d62147ae2f51accd86f4d960602deb5e5c0acb8313b084eceacb0ecf9
+The exported CSVs roundtrip exactly to SQLite values and types.
+
+These are faithful exports of the official upstream BIRD source. They are not byte-identical downloads of the ELT-Bench Google Drive CSVs. The recorded cloud run hosted the raw cars through the task-owned HTTP API and train through task-owned CSV HTTP, retaining the official transformation specification and host-only evaluator.
+
+The earlier local base guarded model made 8 tool calls, submitted its own SQL pipeline, and received reward 0.8857142857 from a fresh MotherDuck replay. Six of seven target columns matched completely. Full target verification was false. No optimizer update occurred in this cloud rollout.
+
+Two later fixed-free-model MotherDuck rollouts scored reward1.0 and7/7 target columns with fresh replay verified. Original source hashes and grader files were unchanged. See results/official_trains_free_native_20261208/grading_and_inputs_unchanged.json and the semantic-review run receipt.

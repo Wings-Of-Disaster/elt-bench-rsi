@@ -1,0 +1,25 @@
+{
+  "task": "trains",
+  "official": true,
+  "protocol": "guarded-v1",
+  "model": "Qwen3-8B/learner-memory-A-AB",
+  "model_calls": 8,
+  "reward": 0.0,
+  "optimizer_steps": 0,
+  "format_repairs": 0,
+  "duplicate_sql_rejections": 2,
+  "stop_reason": "repeated_failed_sql_limit",
+  "turns": 8,
+  "fresh_replay_verified": false,
+  "backend": "local-huggingface",
+  "source_receipt": "/root/.local/state/phd-applications/uiuc_official_inputs_20261207/official_trains_raw_input_receipt.json",
+  "source_row_counts": {
+    "cars": 63,
+    "train": 20
+  },
+  "source_transport": "task-owned local API and CSV from official BIRD raw SQLite",
+  "adapter": "/root/Repo/elt_bench_rlvr/checkpoints/learner-memory-A-AB",
+  "official_task_definition_unchanged": true,
+  "grounded_prompt": false,
+  "thinking": false
+}

@@ -1,0 +1,392 @@
+{
+  "kind": "P0",
+  "shard": 1,
+  "full_panel_sha256": "b140519ba05fc6de0010641083e38f8a21439d34a83d9a544cf80a7c3ae22b57",
+  "shard_sha256": "960645ea5f93503ebf027470becb167a1686f3dfbf0c39c1fcb3f4cd8dc244b9",
+  "adapter_sha256": null,
+  "base_adapter_disabled": true,
+  "optimizer_steps": 0,
+  "split": "final_audit",
+  "audit_round": 2,
+  "checkpoint_selected_on_TRAIN_only": true,
+  "source_profiles": true,
+  "table_catalog": true,
+  "load_state": true,
+  "batch_size": 8,
+  "status": "audit_v2_complete",
+  "successes": 4,
+  "count": 32,
+  "by_family": {
+    "version_status": {
+      "successes": 0,
+      "count": 8
+    },
+    "join_multiplicity": {
+      "successes": 0,
+      "count": 8
+    },
+    "asof_boundary": {
+      "successes": 0,
+      "count": 8
+    },
+    "null_predicates": {
+      "successes": 4,
+      "count": 8
+    }
+  },
+  "rows": [
+    {
+      "task": "audit_v2_curriculum_version_status_final_audit_2100001_mixed",
+      "task_reward": 0.6000000000000001,
+      "training_reward": 0.5900000000000001,
+      "fresh_replay_verified": false,
+      "turns": 5,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_curriculum_version_status_final_audit_2100003_mixed",
+      "task_reward": 0.6000000000000001,
+      "training_reward": 0.5900000000000001,
+      "fresh_replay_verified": false,
+      "turns": 5,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_curriculum_version_status_final_audit_2100005_mixed",
+      "task_reward": 0.6000000000000001,
+      "training_reward": 0.5900000000000001,
+      "fresh_replay_verified": false,
+      "turns": 5,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_curriculum_version_status_final_audit_2100007_mixed",
+      "task_reward": 0.6000000000000001,
+      "training_reward": 0.5900000000000001,
+      "fresh_replay_verified": false,
+      "turns": 5,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_curriculum_version_status_final_audit_2100009_mixed",
+      "task_reward": 0.6000000000000001,
+      "training_reward": 0.5900000000000001,
+      "fresh_replay_verified": false,
+      "turns": 5,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_curriculum_version_status_final_audit_2100011_mixed",
+      "task_reward": 0.6000000000000001,
+      "training_reward": 0.5900000000000001,
+      "fresh_replay_verified": false,
+      "turns": 5,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_curriculum_version_status_final_audit_2100013_mixed",
+      "task_reward": 0.6000000000000001,
+      "training_reward": 0.5900000000000001,
+      "fresh_replay_verified": false,
+      "turns": 5,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_curriculum_version_status_final_audit_2100015_mixed",
+      "task_reward": 0.6000000000000001,
+      "training_reward": 0.5900000000000001,
+      "fresh_replay_verified": false,
+      "turns": 5,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_join_multiplicity_final_audit_2100101",
+      "task_reward": 0.7333333333333334,
+      "training_reward": 0.7193333333333334,
+      "fresh_replay_verified": false,
+      "turns": 7,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_join_multiplicity_final_audit_2100103",
+      "task_reward": 0.7333333333333334,
+      "training_reward": 0.7193333333333334,
+      "fresh_replay_verified": false,
+      "turns": 7,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_join_multiplicity_final_audit_2100105",
+      "task_reward": 0.7333333333333334,
+      "training_reward": 0.7193333333333334,
+      "fresh_replay_verified": false,
+      "turns": 7,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_join_multiplicity_final_audit_2100107",
+      "task_reward": 0.7333333333333334,
+      "training_reward": 0.7193333333333334,
+      "fresh_replay_verified": false,
+      "turns": 7,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_join_multiplicity_final_audit_2100109",
+      "task_reward": 0.7333333333333334,
+      "training_reward": 0.7193333333333334,
+      "fresh_replay_verified": false,
+      "turns": 7,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_join_multiplicity_final_audit_2100111",
+      "task_reward": 0.7333333333333334,
+      "training_reward": 0.7193333333333334,
+      "fresh_replay_verified": false,
+      "turns": 7,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_join_multiplicity_final_audit_2100113",
+      "task_reward": 0.7333333333333334,
+      "training_reward": 0.7193333333333334,
+      "fresh_replay_verified": false,
+      "turns": 7,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_join_multiplicity_final_audit_2100115",
+      "task_reward": 0.7333333333333334,
+      "training_reward": 0.7193333333333334,
+      "fresh_replay_verified": false,
+      "turns": 7,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_asof_boundary_final_audit_2100201",
+      "task_reward": 0.2,
+      "training_reward": 0.12000000000000002,
+      "fresh_replay_verified": false,
+      "turns": 10,
+      "errors": 3,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_asof_boundary_final_audit_2100203",
+      "task_reward": 0.6000000000000001,
+      "training_reward": 0.5860000000000001,
+      "fresh_replay_verified": false,
+      "turns": 7,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_asof_boundary_final_audit_2100205",
+      "task_reward": 0.2,
+      "training_reward": 0.12000000000000002,
+      "fresh_replay_verified": false,
+      "turns": 10,
+      "errors": 3,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_asof_boundary_final_audit_2100207",
+      "task_reward": 0.6000000000000001,
+      "training_reward": 0.5860000000000001,
+      "fresh_replay_verified": false,
+      "turns": 7,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_asof_boundary_final_audit_2100209",
+      "task_reward": 0.2,
+      "training_reward": 0.12000000000000002,
+      "fresh_replay_verified": false,
+      "turns": 10,
+      "errors": 3,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_asof_boundary_final_audit_2100211",
+      "task_reward": 0.6000000000000001,
+      "training_reward": 0.5860000000000001,
+      "fresh_replay_verified": false,
+      "turns": 7,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_asof_boundary_final_audit_2100213",
+      "task_reward": 0.2,
+      "training_reward": 0.12000000000000002,
+      "fresh_replay_verified": false,
+      "turns": 10,
+      "errors": 3,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_asof_boundary_final_audit_2100215",
+      "task_reward": 0.6000000000000001,
+      "training_reward": 0.5860000000000001,
+      "fresh_replay_verified": false,
+      "turns": 7,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_null_predicates_final_audit_2100301",
+      "task_reward": 1.0,
+      "training_reward": 0.942,
+      "fresh_replay_verified": true,
+      "turns": 9,
+      "errors": 2,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_null_predicates_final_audit_2100303",
+      "task_reward": 0.2,
+      "training_reward": 0.186,
+      "fresh_replay_verified": false,
+      "turns": 7,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_null_predicates_final_audit_2100305",
+      "task_reward": 1.0,
+      "training_reward": 0.942,
+      "fresh_replay_verified": true,
+      "turns": 9,
+      "errors": 2,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_null_predicates_final_audit_2100307",
+      "task_reward": 0.2,
+      "training_reward": 0.186,
+      "fresh_replay_verified": false,
+      "turns": 7,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_null_predicates_final_audit_2100309",
+      "task_reward": 1.0,
+      "training_reward": 0.942,
+      "fresh_replay_verified": true,
+      "turns": 9,
+      "errors": 2,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_null_predicates_final_audit_2100311",
+      "task_reward": 0.2,
+      "training_reward": 0.186,
+      "fresh_replay_verified": false,
+      "turns": 7,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_null_predicates_final_audit_2100313",
+      "task_reward": 1.0,
+      "training_reward": 0.942,
+      "fresh_replay_verified": true,
+      "turns": 9,
+      "errors": 2,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    },
+    {
+      "task": "audit_v2_protocol_transfer_null_predicates_final_audit_2100315",
+      "task_reward": 0.2,
+      "training_reward": 0.186,
+      "fresh_replay_verified": false,
+      "turns": 7,
+      "errors": 0,
+      "stop": "completed",
+      "memory_revision": 0,
+      "memory_lessons": 0
+    }
+  ],
+  "finished_at": "2026-12-07T17:28:27.619353+00:00"
+}

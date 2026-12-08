@@ -1,0 +1,52 @@
+{
+  "started_at": "2026-12-08T06:32:35.983779+00:00",
+  "status": "completed",
+  "requested_model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "official_task": true,
+  "task": "trains",
+  "destination": "motherduck",
+  "diagnostic_after_observed_failure": true,
+  "optimizer_steps": 0,
+  "semantic_review": true,
+  "persistent_checkpoints_requested": 0,
+  "source_hashes_verified": true,
+  "new_platform_jobs": 0,
+  "cloud_cleanup_completed": true,
+  "server_model_name": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+  "training_model_id": "aadd27a6-3619-5574-924d-5c9c0a10da56:train:0",
+  "summary": {
+    "task": "trains",
+    "official": true,
+    "protocol": "guarded-semantic-v4",
+    "model": "thinkingmachines/Inkling-2-Mini:peft:65536:free",
+    "model_calls": 30,
+    "reward": 1.0,
+    "optimizer_steps": 0,
+    "format_repairs": 0,
+    "duplicate_sql_rejections": 0,
+    "stop_reason": "completed",
+    "final_execution_metrics": {
+      "grade/reward": 1.0,
+      "grade/raw_fraction": 1.0,
+      "grade/target_fraction": 1.0,
+      "grade/target_exact": 1.0,
+      "stop/completed": 1,
+      "time/tool_seconds": 4.432468962855637
+    },
+    "turns": 25,
+    "fresh_replay_verified": true,
+    "semantic_review": {
+      "enabled": true,
+      "requirements": 7,
+      "plans": 1,
+      "passed_probes": 7,
+      "confirmed": true,
+      "held_submits": 0,
+      "invalidations": 0,
+      "evidence_scope": "model-authored public-spec discrepancy queries"
+    }
+  },
+  "native_tool_transport_normalizations": 1,
+  "official_task_definition_unchanged": true,
+  "finished_at": "2026-12-08T06:37:42.180585+00:00"
+}

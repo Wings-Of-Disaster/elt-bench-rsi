@@ -1,0 +1,30 @@
+ELT-Bench RLVR with Verified Experience Replay
+Junming Liu
+Repository: https://github.com/Wings-Of-Disaster/elt-bench-rsi
+
+Task and environment
+The implementation trains an agent to inspect an ELT specification, configure sources, extract and load data, implement SQL transformations, use execution feedback and submit a replayable pipeline. Each rollout owns a stateful warehouse. Five tools expose inspect, configure_load, run_load, sql and submit. Configuring a source does not load it. Successful loads and mutations are recorded in execution order. Submission terminates the episode; exhausting the turn, time or context budget without submission returns zero reward.
+
+Destination adapters and sources
+The environment calls a warehouse interface with load, execute, fetch and close operations. DuckDB provides credential-free execution; MotherDuck provides the tested cloud destination. A Snowflake adapter is also implemented. Adding a destination changes its adapter rather than the task or reward logic. Native clients support flat files, paginated HTTP, PostgreSQL, MongoDB and S3-compatible storage. They replace Airbyte orchestration while preserving extraction/loading actions and warehouse outcomes.
+
+Verifiable reward and training
+At submission, the host creates a second fresh warehouse and replays the recorded pipeline. Reward is 0.2 times source-loading fidelity plus 0.8 times target-column correctness. Target comparison reuses the pinned official ELT-Bench evaluator; loading fidelity uses an independent multiset comparison. Full success requires complete source and target correctness. Expected rows and grading code remain host-side.
+
+The RL recipe reuses Tinker Cookbook environment, dataset, rendering, rollout and training interfaces. Grouped rollouts produce execution rewards for on-policy stable_reinforce updates. The recorded real Tinker update uses four diagnostic ELT rollouts with rewards [1, 0, 0, 0], and has successful forward/backward and optimizer acknowledgements.
+
+Verified experience and RSI extension
+A separate local teacher-learner experiment generates executable training programs, admits them only after independent TRAIN counterexamples pass, and trains a successor on the verified experience. Candidate updates are checked for learner improvement and old-skill retention. Alternating new experience with old-skill rehearsal addresses the forgetting observed during new-skill-only training. On one frozen 64-task audit, the parent solved 34 tasks, matched-budget old-experience training solved 41, and new experience with rehearsal solved 43. The successors each admitted 8/16 newly generated training programs versus the parent's 3/16. These measurements are separate from the free-model official rollout.
+
+Reward hacking and semantic checks
+SQL is AST-restricted to approved operations in the episode namespace. External readers, arbitrary URLs, qualified tables, multiple statements and credential access are blocked. Source snapshots are copied; mutable output state is isolated. Final grading always uses fresh replay. Training and audit instances are separated.
+
+Optional semantic review asks the model to propose public-spec discrepancy queries, execute them and cite passing query evidence before confirmation. Table mutations invalidate earlier evidence. This supplements the host evaluator. Remaining risks include hard-coded outputs on fixed inputs and incomplete model-authored checks; independent training counterexamples and held-out source variants test these behaviors.
+
+Efficiency
+Extracted immutable frames are reused for replay, targets are graded once at submission, independent rollouts use separate namespaces, and blocking warehouse operations run outside the async event loop. Local training workers reuse loaded models and batch independent evaluations. Traces retain tool and model costs. Equal-reward groups skip ineffective zero-advantage optimization.
+
+Recorded validation and reproduction
+Credential-free integration passes, and all 233 current tests have passing records across the documented dependency environments. The original official trains specification and evaluator were executed on MotherDuck twice with the fixed free Inkling 2 Mini model. Both runs achieved reward 1.0, seven of seven target columns correct and successful fresh replay. Independent checking matched 140/140 cells and count-threshold boundaries. Inputs were unchanged exports of original BIRD tables; source transport and hashes are documented in docs/official_source_provenance.txt.
+
+The repository includes the real one-step Tinker receipt, official rollout traces, tests, checkpoint, pinned bootstrap scripts and reproduction commands. Start with docs/submission_checklist.txt. The official full-score inference runs and local RSI learning results have separate receipts.

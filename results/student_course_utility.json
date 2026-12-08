@@ -1,0 +1,640 @@
+{
+  "checked_at": "2026-12-07T17:42:34.800995+00:00",
+  "unbalanced": [
+    {
+      "arm": "old",
+      "parent_adapter_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+      "candidate_adapter_sha256": "06ce5d7842357d0f281ef1a2b551238ba9dcf693e23d8baee7dd403b7823b536",
+      "course_instances_sha256": "38b3bc97cda30e2bc2d9138a067f9cfb401877efd02c4ba0736e8435d3868a6d",
+      "probe_sha256": "2ee18e1053c059bd6e5871bbc73a52960967e8e6bb3eed4100feeb7f5fa2dba7",
+      "before": {
+        "overall": 10,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 6,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "after": {
+        "overall": 21,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 17,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "optimizer_steps": 16,
+      "supervised_tokens": 16384
+    },
+    {
+      "arm": "new",
+      "parent_adapter_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+      "candidate_adapter_sha256": "c52b312ca87131158df4b730106db28419d3a90f5c59f9c00b2566177d009ad2",
+      "course_instances_sha256": "38b3bc97cda30e2bc2d9138a067f9cfb401877efd02c4ba0736e8435d3868a6d",
+      "probe_sha256": "2ee18e1053c059bd6e5871bbc73a52960967e8e6bb3eed4100feeb7f5fa2dba7",
+      "before": {
+        "overall": 10,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 6,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "after": {
+        "overall": 20,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 0,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 18,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "optimizer_steps": 16,
+      "supervised_tokens": 16384
+    }
+  ],
+  "mixed_pilot": [
+    {
+      "arm": "old",
+      "parent_adapter_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+      "candidate_adapter_sha256": "50ef0bf2da6d6d8eb8de5e5917cfbe41ad0fb8f09eebb5c27c42583b402eb611",
+      "course_instances_sha256": "38b3bc97cda30e2bc2d9138a067f9cfb401877efd02c4ba0736e8435d3868a6d",
+      "probe_sha256": "2ee18e1053c059bd6e5871bbc73a52960967e8e6bb3eed4100feeb7f5fa2dba7",
+      "before": {
+        "overall": 10,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 6,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "after": {
+        "overall": 21,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 17,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "optimizer_steps": 16,
+      "supervised_tokens": 16384
+    },
+    {
+      "arm": "new",
+      "parent_adapter_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+      "candidate_adapter_sha256": "9ed460530eb1cd9128e3713686ed15722a334a04104c6d6276e5baff8ab15e90",
+      "course_instances_sha256": "38b3bc97cda30e2bc2d9138a067f9cfb401877efd02c4ba0736e8435d3868a6d",
+      "probe_sha256": "2ee18e1053c059bd6e5871bbc73a52960967e8e6bb3eed4100feeb7f5fa2dba7",
+      "before": {
+        "overall": 10,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 6,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "after": {
+        "overall": 22,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 18,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "optimizer_steps": 16,
+      "supervised_tokens": 16384
+    }
+  ],
+  "four_TRAIN_course_sets": [
+    {
+      "arm": "old",
+      "course_seed": 1300000,
+      "parent_adapter_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+      "course_instances_sha256": "38b3bc97cda30e2bc2d9138a067f9cfb401877efd02c4ba0736e8435d3868a6d",
+      "before": {
+        "overall": 10,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 6,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "after": {
+        "overall": 21,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 17,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "optimizer_steps": 16,
+      "supervised_tokens": 16384
+    },
+    {
+      "arm": "new",
+      "course_seed": 1300000,
+      "parent_adapter_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+      "course_instances_sha256": "38b3bc97cda30e2bc2d9138a067f9cfb401877efd02c4ba0736e8435d3868a6d",
+      "before": {
+        "overall": 10,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 6,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "after": {
+        "overall": 22,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 18,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "optimizer_steps": 16,
+      "supervised_tokens": 16384
+    },
+    {
+      "arm": "old",
+      "course_seed": 1300100,
+      "parent_adapter_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+      "course_instances_sha256": "878f921d9d62b6983232ac874bf364625270501f39e73f78ef50f06bebf0baf3",
+      "before": {
+        "overall": 10,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 6,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "after": {
+        "overall": 21,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 17,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "optimizer_steps": 16,
+      "supervised_tokens": 16384
+    },
+    {
+      "arm": "new",
+      "course_seed": 1300100,
+      "parent_adapter_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+      "course_instances_sha256": "878f921d9d62b6983232ac874bf364625270501f39e73f78ef50f06bebf0baf3",
+      "before": {
+        "overall": 10,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 6,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "after": {
+        "overall": 22,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 18,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "optimizer_steps": 16,
+      "supervised_tokens": 16384
+    },
+    {
+      "arm": "old",
+      "course_seed": 1300200,
+      "parent_adapter_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+      "course_instances_sha256": "1244bf33268f00bf9a2931d73954ca581d41b29d753582c27054a599a76862e5",
+      "before": {
+        "overall": 10,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 6,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "after": {
+        "overall": 21,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 17,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "optimizer_steps": 16,
+      "supervised_tokens": 16384
+    },
+    {
+      "arm": "new",
+      "course_seed": 1300200,
+      "parent_adapter_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+      "course_instances_sha256": "1244bf33268f00bf9a2931d73954ca581d41b29d753582c27054a599a76862e5",
+      "before": {
+        "overall": 10,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 6,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "after": {
+        "overall": 22,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 18,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "optimizer_steps": 16,
+      "supervised_tokens": 16384
+    },
+    {
+      "arm": "old",
+      "course_seed": 1300300,
+      "parent_adapter_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+      "course_instances_sha256": "785957afd684dd23732c3647b06e6da1771f2bfc3d6cf6fe76b86ec648a1ef7f",
+      "before": {
+        "overall": 10,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 6,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "after": {
+        "overall": 21,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 17,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "optimizer_steps": 16,
+      "supervised_tokens": 16384
+    },
+    {
+      "arm": "new",
+      "course_seed": 1300300,
+      "parent_adapter_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+      "course_instances_sha256": "785957afd684dd23732c3647b06e6da1771f2bfc3d6cf6fe76b86ec648a1ef7f",
+      "before": {
+        "overall": 10,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 6,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "after": {
+        "overall": 22,
+        "count": 24,
+        "families": {
+          "version_status": {
+            "success": 2,
+            "count": 2
+          },
+          "join_multiplicity": {
+            "success": 0,
+            "count": 2
+          },
+          "asof_boundary": {
+            "success": 18,
+            "count": 18
+          },
+          "null_predicates": {
+            "success": 2,
+            "count": 2
+          }
+        }
+      },
+      "optimizer_steps": 16,
+      "supervised_tokens": 16384
+    }
+  ],
+  "additional_replication_optimizer_steps": 128,
+  "uncertainty_unit": "TRAIN course instance sets;common frozen parent,not independent initial models",
+  "selected_checkpoint": "first mixed pilot before replications"
+}

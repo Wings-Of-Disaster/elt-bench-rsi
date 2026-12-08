@@ -1,0 +1,9 @@
+{
+  "adapter_reload_verified": true,
+  "trainable_parameters": 3833856,
+  "bound_parameter_sha256": "7e0f341fb017bed56bd3ef106710d5728dc1b4c5730a18fb1c85911c423220e1",
+  "gpu_used": false,
+  "model_inference_performed": false,
+  "base_bytes_rehashed": false,
+  "base_binding": "Operator-provided digest from original training manifest"
+}

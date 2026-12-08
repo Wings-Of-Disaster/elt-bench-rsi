@@ -1,0 +1,162 @@
+{
+  "task": "local_orders_diagnostic",
+  "official": false,
+  "destination": "duckdb",
+  "pipeline": [
+    {
+      "load": "fixture.customers"
+    },
+    {
+      "load": "fixture.orders"
+    },
+    {
+      "sql": "CREATE TABLE customer_totals AS SELECT c.customer_id, c.customer_name, COALESCE(SUM(o.amount), 0) AS total_amount FROM customers AS c LEFT JOIN orders AS o USING (customer_id) GROUP BY c.customer_id, c.customer_name"
+    }
+  ],
+  "trace": [
+    {
+      "step": 1,
+      "action": {
+        "tool": "inspect",
+        "args": {}
+      },
+      "observation": {
+        "task": "local_orders_diagnostic",
+        "instruction": "Load both sources. Create customer_totals with customer_id, customer_name and total_amount for every customer, using 0 for customers without orders. Order amount is SUM(amount), not order count.",
+        "sources": {
+          "fixture.customers": {
+            "table": "customers",
+            "kind": "fixture",
+            "columns": [
+              "customer_id",
+              "customer_name"
+            ]
+          },
+          "fixture.orders": {
+            "table": "orders",
+            "kind": "fixture",
+            "columns": [
+              "order_id",
+              "customer_id",
+              "amount"
+            ]
+          }
+        },
+        "targets": [
+          "customer_totals"
+        ]
+      },
+      "reward": 0.0,
+      "done": false,
+      "seconds": 2.3008324205875397e-05
+    },
+    {
+      "step": 2,
+      "action": {
+        "tool": "configure_load",
+        "args": {
+          "source_id": "fixture.customers",
+          "mode": "replace"
+        }
+      },
+      "observation": {
+        "configured": "fixture.customers"
+      },
+      "reward": 0.0,
+      "done": false,
+      "seconds": 5.155801773071289e-06
+    },
+    {
+      "step": 3,
+      "action": {
+        "tool": "run_load",
+        "args": {
+          "source_id": "fixture.customers"
+        }
+      },
+      "observation": {
+        "loaded": "fixture.customers",
+        "rows": 3,
+        "columns": [
+          "customer_id",
+          "customer_name"
+        ]
+      },
+      "reward": 0.0,
+      "done": false,
+      "seconds": 0.0036445539444684982
+    },
+    {
+      "step": 4,
+      "action": {
+        "tool": "configure_load",
+        "args": {
+          "source_id": "fixture.orders",
+          "mode": "replace"
+        }
+      },
+      "observation": {
+        "configured": "fixture.orders"
+      },
+      "reward": 0.0,
+      "done": false,
+      "seconds": 9.424053132534027e-06
+    },
+    {
+      "step": 5,
+      "action": {
+        "tool": "run_load",
+        "args": {
+          "source_id": "fixture.orders"
+        }
+      },
+      "observation": {
+        "loaded": "fixture.orders",
+        "rows": 3,
+        "columns": [
+          "order_id",
+          "customer_id",
+          "amount"
+        ]
+      },
+      "reward": 0.0,
+      "done": false,
+      "seconds": 0.002100870944559574
+    },
+    {
+      "step": 6,
+      "action": {
+        "tool": "sql",
+        "args": {
+          "statement": "CREATE TABLE customer_totals AS SELECT c.customer_id, c.customer_name, COALESCE(SUM(o.amount), 0) AS total_amount FROM customers c LEFT JOIN orders o USING (customer_id) GROUP BY c.customer_id, c.customer_name"
+        }
+      },
+      "observation": {
+        "rows": [
+          {
+            "Count": 3
+          }
+        ],
+        "row_limit": 100
+      },
+      "reward": 0.0,
+      "done": false,
+      "seconds": 0.03214252181351185
+    },
+    {
+      "step": 7,
+      "action": {
+        "tool": "submit",
+        "args": {}
+      },
+      "observation": {
+        "submitted": true,
+        "reward": 1.0
+      },
+      "reward": 1.0,
+      "done": true,
+      "seconds": 0.5271940203383565
+    }
+  ],
+  "fresh_replay_verified": true
+}

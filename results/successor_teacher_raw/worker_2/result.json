@@ -1,0 +1,29 @@
+{
+  "status": "generation2_teacher_complete",
+  "adapter_sha256": "9ed460530eb1cd9128e3713686ed15722a334a04104c6d6276e5baff8ab15e90",
+  "unexposed_final_admission_bank": 1800000,
+  "hidden_contract_feedback_provided": false,
+  "teacher": "P2new",
+  "family": "asof_boundary",
+  "candidates": 4,
+  "admitted": 4,
+  "unique_admitted_programs": 2,
+  "unique_whitespace_normalized_programs": 2,
+  "unique_table_alias_normalized_programs": 2,
+  "structural_counts_are_algorithm_novelty_measure": false,
+  "resumed_round0": false,
+  "generated_completion_tokens": 794,
+  "admissions_per_1000_completion_tokens": 5.037783375314861,
+  "fixed_generation_budget": {
+    "rounds": 2,
+    "candidates_per_round": 2,
+    "max_turns": 10,
+    "max_completion_tokens_per_turn": 768
+  },
+  "optimizer_steps": 0,
+  "official_data_used": false,
+  "split": "train",
+  "source_task": "protocol_transfer_asof_boundary_train_1500000",
+  "first_admitted_bundle": "/mnt/nas3/liuge/runs/uiuc_elt_rsi/uiuc-successor-teacher-quality-20261207/artifacts/parallel_teacher/worker_2/first_admitted_bundle.json",
+  "finished_at": "2026-12-07T17:20:31.651034+00:00"
+}

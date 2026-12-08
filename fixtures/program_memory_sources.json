@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "teacher_model": "Qwen3-8B",
+  "authorship": "Programs sampled by the model and admitted by execution. Identifier rebinding below preserves their SQL logic.",
+  "courses": [
+    {
+      "role": "A",
+      "family": "version_status",
+      "source_seed": 11,
+      "source_variant": "A",
+      "original_trace_sha256": "a5e58db93875ebe192606e605aa43ecf594ebcc07bcd14a06cab8a03cf946098",
+      "original_task": "curriculum_version_status_train_11_A",
+      "pipeline": [
+        {
+          "load": "fixture.input_a4c70d05"
+        },
+        {
+          "sql": "CREATE TABLE result_a4c70d05 AS SELECT entity_id, CASE WHEN status = 'paid' THEN amount WHEN status = 'refunded' THEN -amount ELSE 0 END AS net_amount FROM (SELECT *, ROW_NUMBER() OVER (PARTITION BY entity_id ORDER BY revision DESC, event_id DESC) AS rn FROM input_a4c70d05) AS sub WHERE rn = 1"
+        }
+      ],
+      "replay_seed_start": 830100,
+      "replay_tasks": 8
+    },
+    {
+      "role": "O",
+      "family": "version_status",
+      "source_seed": 13,
+      "source_variant": "ordinary",
+      "original_trace_sha256": "1a0d3916becedbb3a5388bd6f730f790a80f2bd6261a501c40536886d0d1c0b9",
+      "original_task": "curriculum_version_status_train_13_ordinary",
+      "pipeline": [
+        {
+          "load": "fixture.input_ab562c21"
+        },
+        {
+          "sql": "CREATE TABLE result_ab562c21 AS WITH latest_records AS (SELECT *, ROW_NUMBER() OVER (PARTITION BY entity_id ORDER BY revision DESC, event_id DESC) AS rn FROM input_ab562c21) SELECT entity_id, SUM(CASE WHEN status = 'paid' THEN amount WHEN status = 'refunded' THEN -amount ELSE 0 END) AS net_amount FROM latest_records WHERE rn = 1 GROUP BY entity_id"
+        }
+      ],
+      "replay_seed_start": 830200,
+      "replay_tasks": 8
+    },
+    {
+      "role": "B",
+      "family": "asof_boundary",
+      "source_seed": 2026120803,
+      "source_variant": "mixed",
+      "original_trace_sha256": "33ddc958fd6630cf99b9045ebde62c83a2a3274ae86d38d7404749225ae8abf2",
+      "original_task": "curriculum_asof_boundary_train_2026120803_mixed",
+      "pipeline": [
+        {
+          "load": "fixture.input_1e8ce7f8"
+        },
+        {
+          "load": "fixture.prices_1e8ce7f8"
+        },
+        {
+          "sql": "CREATE TABLE result_1e8ce7f8 AS SELECT i.order_id, COALESCE(ANY_VALUE(p.unit_price) * ANY_VALUE(i.quantity), 0) AS total_price FROM input_1e8ce7f8 AS i LEFT JOIN (SELECT product_id, effective_day, unit_price, price_id FROM prices_1e8ce7f8 ORDER BY effective_day DESC, price_id DESC) AS p ON i.product_id = p.product_id AND i.ordered_day >= p.effective_day GROUP BY i.order_id"
+        }
+      ],
+      "replay_seed_start": 830300,
+      "replay_tasks": 8
+    }
+  ]
+}

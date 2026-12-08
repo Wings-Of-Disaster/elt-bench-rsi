@@ -1,0 +1,16 @@
+{
+  "selected_checkpoint": "first mixed16step pilot selected usingTRAIN before8course-set replication/audit_v2",
+  "source": "/mnt/nas3/liuge/runs/uiuc_elt_rsi/uiuc-generation2-rehearsal2x-20261207/artifacts/parallel_student/worker_1/adapter",
+  "exported": "/root/Repo/elt_bench_rlvr/checkpoints/learner-memory-P2-strongteacher-rehearsal",
+  "weight_file_sha256": "46d86b928ebd1ea679266501e6944da63cf1a95562c3eb842a717f8610f4f12c",
+  "adapter_parameter_sha256": "9ed460530eb1cd9128e3713686ed15722a334a04104c6d6276e5baff8ab15e90",
+  "tensor_count": 144,
+  "parameter_count": 3833856,
+  "all_finite": true,
+  "CPU_parameter_digest_matches_original_GPU": true,
+  "additional_optimizer_steps": 16,
+  "additional_supervised_tokens": 16384,
+  "version_tokens": 8192,
+  "asof_tokens": 8192,
+  "parent": "learner-memory-A-AB"
+}

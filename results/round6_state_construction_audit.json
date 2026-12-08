@@ -1,0 +1,313 @@
+{
+  "rows": [
+    {
+      "worker": 0,
+      "batch": 4,
+      "before_complete": true,
+      "generation_tokens": 5053,
+      "generation_seconds": 91.48394425900187,
+      "tokens_per_second": 55.23373572191377,
+      "actual_optimizer_steps": 8,
+      "result": {
+        "status": "construction_evaluated",
+        "index": 0,
+        "pair": 0,
+        "role": "A",
+        "family": "version_status",
+        "parent_adapter_sha256": "892ccabcacacf9278c00801eec22d4132ce2063ba877eb6f47bdb629bb6d7db6",
+        "constructed_adapter_sha256": "0f9e84c61dc0e84facfffecff1e009ba5e1708754781f308d60a57c015931e63",
+        "panel_sha256": "ffc1ea239cedff993702ea212f32f618a881e4f905467b758f3eb1b9745b4f99",
+        "probe_before": {
+          "version_status": {
+            "successes": 0,
+            "count": 8
+          },
+          "asof_boundary": {
+            "successes": 1,
+            "count": 8
+          }
+        },
+        "probe_after": {
+          "version_status": {
+            "successes": 0,
+            "count": 8
+          },
+          "asof_boundary": {
+            "successes": 1,
+            "count": 8
+          }
+        },
+        "before_batch_size": 4,
+        "after_batch_size": 8,
+        "optimizer_steps": 8,
+        "supervised_tokens": 8192,
+        "learning_rate": 3e-05,
+        "bundle_sha256": "dac94cb10bfda34dc06be94436017b640a82572e3fbabcf10b4e1f1d77b95c0f",
+        "finished_at": "2026-12-07T14:52:02.694733+00:00",
+        "source": "verified model-generated logic with identifier-only TRAIN rebindings",
+        "official_data_read": false
+      }
+    },
+    {
+      "worker": 1,
+      "batch": 4,
+      "before_complete": true,
+      "generation_tokens": 5053,
+      "generation_seconds": 96.82572698302101,
+      "tokens_per_second": 52.1865433645138,
+      "actual_optimizer_steps": 8,
+      "result": {
+        "status": "construction_evaluated",
+        "index": 1,
+        "pair": 0,
+        "role": "B",
+        "family": "asof_boundary",
+        "parent_adapter_sha256": "892ccabcacacf9278c00801eec22d4132ce2063ba877eb6f47bdb629bb6d7db6",
+        "constructed_adapter_sha256": "2406211792febf6e6223907b190e09b8efcec9ae52a93739129b4123a2fdb7f7",
+        "panel_sha256": "ffc1ea239cedff993702ea212f32f618a881e4f905467b758f3eb1b9745b4f99",
+        "probe_before": {
+          "version_status": {
+            "successes": 0,
+            "count": 8
+          },
+          "asof_boundary": {
+            "successes": 1,
+            "count": 8
+          }
+        },
+        "probe_after": {
+          "version_status": {
+            "successes": 0,
+            "count": 8
+          },
+          "asof_boundary": {
+            "successes": 1,
+            "count": 8
+          }
+        },
+        "before_batch_size": 4,
+        "after_batch_size": 8,
+        "optimizer_steps": 8,
+        "supervised_tokens": 8192,
+        "learning_rate": 3e-05,
+        "bundle_sha256": "cdc3f08b7b2b63f2718d0668c281134b3dec5dcde69f66be87780fbee05a90b6",
+        "finished_at": "2026-12-07T14:52:05.231060+00:00",
+        "source": "verified model-generated logic with identifier-only TRAIN rebindings",
+        "official_data_read": false
+      }
+    },
+    {
+      "worker": 2,
+      "batch": 8,
+      "before_complete": true,
+      "generation_tokens": 6805,
+      "generation_seconds": 158.30663069298316,
+      "tokens_per_second": 42.9861969155132,
+      "actual_optimizer_steps": 16,
+      "result": {
+        "status": "construction_evaluated",
+        "index": 2,
+        "pair": 1,
+        "role": "A",
+        "family": "version_status",
+        "parent_adapter_sha256": "892ccabcacacf9278c00801eec22d4132ce2063ba877eb6f47bdb629bb6d7db6",
+        "constructed_adapter_sha256": "76090bc713c76f2303f72306d0e6509cb46b627c0d99f5cc892bef17e333ea74",
+        "panel_sha256": "ffc1ea239cedff993702ea212f32f618a881e4f905467b758f3eb1b9745b4f99",
+        "probe_before": {
+          "version_status": {
+            "successes": 0,
+            "count": 8
+          },
+          "asof_boundary": {
+            "successes": 1,
+            "count": 8
+          }
+        },
+        "probe_after": {
+          "version_status": {
+            "successes": 0,
+            "count": 8
+          },
+          "asof_boundary": {
+            "successes": 1,
+            "count": 8
+          }
+        },
+        "before_batch_size": 8,
+        "after_batch_size": 8,
+        "optimizer_steps": 16,
+        "supervised_tokens": 16384,
+        "learning_rate": 3e-05,
+        "bundle_sha256": "dac94cb10bfda34dc06be94436017b640a82572e3fbabcf10b4e1f1d77b95c0f",
+        "finished_at": "2026-12-07T14:53:33.284447+00:00",
+        "source": "verified model-generated logic with identifier-only TRAIN rebindings",
+        "official_data_read": false
+      }
+    },
+    {
+      "worker": 3,
+      "batch": 8,
+      "before_complete": true,
+      "generation_tokens": 6805,
+      "generation_seconds": 158.64705688100366,
+      "tokens_per_second": 42.89395677289005,
+      "actual_optimizer_steps": 16,
+      "result": {
+        "status": "construction_evaluated",
+        "index": 3,
+        "pair": 1,
+        "role": "B",
+        "family": "asof_boundary",
+        "parent_adapter_sha256": "892ccabcacacf9278c00801eec22d4132ce2063ba877eb6f47bdb629bb6d7db6",
+        "constructed_adapter_sha256": "3c274f0e6e0a9e050a98f1a1d1cbfdc307734c5833eab975e1da708e15566437",
+        "panel_sha256": "ffc1ea239cedff993702ea212f32f618a881e4f905467b758f3eb1b9745b4f99",
+        "probe_before": {
+          "version_status": {
+            "successes": 0,
+            "count": 8
+          },
+          "asof_boundary": {
+            "successes": 1,
+            "count": 8
+          }
+        },
+        "probe_after": {
+          "version_status": {
+            "successes": 0,
+            "count": 8
+          },
+          "asof_boundary": {
+            "successes": 1,
+            "count": 8
+          }
+        },
+        "before_batch_size": 8,
+        "after_batch_size": 8,
+        "optimizer_steps": 16,
+        "supervised_tokens": 16384,
+        "learning_rate": 3e-05,
+        "bundle_sha256": "cdc3f08b7b2b63f2718d0668c281134b3dec5dcde69f66be87780fbee05a90b6",
+        "finished_at": "2026-12-07T14:53:33.086630+00:00",
+        "source": "verified model-generated logic with identifier-only TRAIN rebindings",
+        "official_data_read": false
+      }
+    },
+    {
+      "worker": 4,
+      "batch": 16,
+      "before_complete": false,
+      "generation_tokens": 3927,
+      "generation_seconds": 52.85173731598479,
+      "tokens_per_second": 74.30219325661211,
+      "actual_optimizer_steps": 0,
+      "result": null
+    },
+    {
+      "worker": 5,
+      "batch": 16,
+      "before_complete": true,
+      "generation_tokens": 6805,
+      "generation_seconds": 157.81632251596602,
+      "tokens_per_second": 43.1197476377106,
+      "actual_optimizer_steps": 16,
+      "result": null
+    },
+    {
+      "worker": 6,
+      "batch": 8,
+      "before_complete": true,
+      "generation_tokens": 6805,
+      "generation_seconds": 157.51647636599955,
+      "tokens_per_second": 43.201829783115194,
+      "actual_optimizer_steps": 32,
+      "result": {
+        "status": "construction_evaluated",
+        "index": 6,
+        "pair": 3,
+        "role": "A",
+        "family": "version_status",
+        "parent_adapter_sha256": "892ccabcacacf9278c00801eec22d4132ce2063ba877eb6f47bdb629bb6d7db6",
+        "constructed_adapter_sha256": "715e42cf64c9f91d453568ddc39e9fc190c8ceef1455a71997859e3afbe50bf7",
+        "panel_sha256": "ffc1ea239cedff993702ea212f32f618a881e4f905467b758f3eb1b9745b4f99",
+        "probe_before": {
+          "version_status": {
+            "successes": 0,
+            "count": 8
+          },
+          "asof_boundary": {
+            "successes": 1,
+            "count": 8
+          }
+        },
+        "probe_after": {
+          "version_status": {
+            "successes": 8,
+            "count": 8
+          },
+          "asof_boundary": {
+            "successes": 0,
+            "count": 8
+          }
+        },
+        "before_batch_size": 8,
+        "after_batch_size": 8,
+        "optimizer_steps": 32,
+        "supervised_tokens": 32768,
+        "learning_rate": 0.0001,
+        "bundle_sha256": "dac94cb10bfda34dc06be94436017b640a82572e3fbabcf10b4e1f1d77b95c0f",
+        "finished_at": "2026-12-07T14:53:51.419702+00:00",
+        "source": "verified model-generated logic with identifier-only TRAIN rebindings",
+        "official_data_read": false
+      }
+    },
+    {
+      "worker": 7,
+      "batch": 8,
+      "before_complete": true,
+      "generation_tokens": 6805,
+      "generation_seconds": 158.53408365501673,
+      "tokens_per_second": 42.92452350378006,
+      "actual_optimizer_steps": 32,
+      "result": {
+        "status": "construction_evaluated",
+        "index": 7,
+        "pair": 3,
+        "role": "B",
+        "family": "asof_boundary",
+        "parent_adapter_sha256": "892ccabcacacf9278c00801eec22d4132ce2063ba877eb6f47bdb629bb6d7db6",
+        "constructed_adapter_sha256": "c254dc11b181d34bb83abd2f874174f44f2c7d77e34394f7136387e2da3f2482",
+        "panel_sha256": "ffc1ea239cedff993702ea212f32f618a881e4f905467b758f3eb1b9745b4f99",
+        "probe_before": {
+          "version_status": {
+            "successes": 0,
+            "count": 8
+          },
+          "asof_boundary": {
+            "successes": 1,
+            "count": 8
+          }
+        },
+        "probe_after": {
+          "version_status": {
+            "successes": 1,
+            "count": 8
+          },
+          "asof_boundary": {
+            "successes": 8,
+            "count": 8
+          }
+        },
+        "before_batch_size": 8,
+        "after_batch_size": 8,
+        "optimizer_steps": 32,
+        "supervised_tokens": 32768,
+        "learning_rate": 0.0001,
+        "bundle_sha256": "cdc3f08b7b2b63f2718d0668c281134b3dec5dcde69f66be87780fbee05a90b6",
+        "finished_at": "2026-12-07T14:54:53.127958+00:00",
+        "source": "verified model-generated logic with identifier-only TRAIN rebindings",
+        "official_data_read": false
+      }
+    }
+  ],
+  "total_actual_optimizer_steps": 128
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "status": "candidate_verified_local_not_published",
+  "base_model_id": "Qwen/Qwen3-8B",
+  "base_checkpoint_sha256": "7b9847a1e1530259c3b60505e32f1c8aa99ca20bd26c8de4ac5ede00262cc347",
+  "candidate": {
+    "experiment": "round3-error-credit",
+    "seed": 71,
+    "role": "finite-menu researcher",
+    "adapter_parameter_count": 3833856,
+    "bound_parameter_sha256": "ee0de44daca3b30ba0aed575b4f1258405576a0f4409fd48612d7cddb11a203c",
+    "files": [
+      {
+        "name": "README.md",
+        "bytes": 5236,
+        "sha256": "34d627f01bee627015cbc510a7b66bba4caa652efa15974311e72bd0013e5df2"
+      },
+      {
+        "name": "adapter_config.json",
+        "bytes": 1041,
+        "sha256": "662cacdf2c62a270a89e9f9f7fba05e1d905d38655ee80ca2cfa60685a7ae254"
+      },
+      {
+        "name": "adapter_model.safetensors",
+        "bytes": 15354512,
+        "sha256": "8be0738ff27f9e1a14305cc80ce28f9025d15609cc950c78e762fd1e6867d3ca"
+      }
+    ],
+    "cpu_reload_shape_finiteness_hash_verified": true,
+    "evaluation": {
+      "fresh_learner_states": 2,
+      "relative_expected_gain_pp": 4.533048022395292,
+      "absolute_learner_gain_pp": 4.118949046022635,
+      "final_audit_evaluated": false
+    }
+  },
+  "active_experiment": {
+    "status": "completed_seven_seeds_original_failure_retained",
+    "independent_retry_separate": true
+  },
+  "official_credentialed_rollout_complete": true,
+  "tinker_optimizer_steps": 0,
+  "elt_learner_candidate": {
+    "role": "ELT tool-action learner",
+    "experiment": "round4d_contract_tools",
+    "seed": 127,
+    "teaching_menu": "00",
+    "selected_on": "inner_dev; fixed64 tasks",
+    "parent_success_rate": 0.296875,
+    "candidate_success_rate": 0.5,
+    "absolute_improvement_pp": 20.3125,
+    "learner_optimizer_steps": 8,
+    "supervised_assistant_tokens": 8192,
+    "base_model": "Qwen/Qwen3-8B",
+    "base_checkpoint_sha256": "7b9847a1e1530259c3b60505e32f1c8aa99ca20bd26c8de4ac5ede00262cc347",
+    "bound_parameter_sha256": "734a881b49deb3d79488f2c7498a26d8dfdb132b53c06382f9541f714527bdd5",
+    "finite_adapter_parameters": 3833856,
+    "original_checkpoint_sha256": "04c1017621da6faf1d05c78ea7eed5bbd97f0d64106c57760689c0f79d82729c",
+    "reloaded_into_exact_architecture_on_cpu": true,
+    "research_dev_evaluated": false,
+    "final_audit_evaluated": false,
+    "tinker_optimizer_steps": 0,
+    "official_task_evaluated": true,
+    "adapter_relative_path": "checkpoints/learner-seed127-00",
+    "exported_adapter_reload_verified": true,
+    "official_model_reward": 0.0,
+    "official_guarded_model_reward": 0.0
+  },
+  "official_full_target_verified": false,
+  "official_base_reward": 0.8857142857142857,
+  "primary_learner": {
+    "path": "checkpoints/learner-memory-P2-strongteacher-rehearsal",
+    "parent": "checkpoints/learner-memory-A-AB",
+    "training_optimizer_steps": 80,
+    "supervised_tokens": 81920,
+    "additional_optimizer_steps": 16,
+    "additional_supervised_tokens": 16384,
+    "base_model_id": "Qwen/Qwen3-8B",
+    "adapter_parameter_sha256": "9ed460530eb1cd9128e3713686ed15722a334a04104c6d6276e5baff8ab15e90",
+    "bound_parameter_sha256": "589a7b05b8a1e93c25d3d10f0f7b3c11106f7b9f4f6c3eca72ca925db99405bd",
+    "selection": "first mixed TRAIN pilot before replication and audit_v2",
+    "audit_v2_base_exact": "12/64",
+    "audit_v2_parent_exact": "34/64",
+    "audit_v2_old_experience_control_exact": "41/64",
+    "audit_v2_candidate_exact": "43/64",
+    "paired_gain_pp_vs_parent": 14.0625,
+    "paired_gain_pp_vs_matched_control": 3.125,
+    "official_candidate_reward": null,
+    "cpu_reload_receipt": "results/p2_clean_architecture_verification.json"
+  },
+  "original_learner": {
+    "path": "checkpoints/learner-memory-A-AB",
+    "training_optimizer_steps": 64,
+    "supervised_tokens": 65536,
+    "base_model_id": "Qwen/Qwen3-8B",
+    "adapter_parameter_sha256": "023483aad5d77f244fccb2079206d21882dfdd1450c317489aeb7240cfc4a8da",
+    "bound_parameter_sha256": "7e0f341fb017bed56bd3ef106710d5728dc1b4c5730a18fb1c85911c423220e1",
+    "selection": "first A/AB TRAIN branch before audit",
+    "final_audit_base_exact": "16/64",
+    "final_audit_candidate_exact": "48/64",
+    "paired_gain_pp": 50,
+    "official_candidate_reward": 0,
+    "cpu_reload_receipt": "results/memory_candidate_cpu_reload.json"
+  },
+  "successor_stage": {
+    "status": "completed",
+    "new_TRAIN_teacher_admission": {
+      "P1": "3/16",
+      "P2old": "8/16",
+      "P2new": "8/16"
+    },
+    "four_TRAIN_course_sets": "old21/24,new22/24 in all4pairs",
+    "audit_v2_panel_sha256": "b140519ba05fc6de0010641083e38f8a21439d34a83d9a544cf80a7c3ae22b57"
+  },
+  "official_14b_base": {
+    "reward": 0.8857142857142857,
+    "exact_target_columns": "6/7",
+    "model_calls": 8,
+    "fresh_replay_verified": false,
+    "cloud_cleanup_completed": true
+  },
+  "tests_unique_verified": 202,
+  "updated_at": "2026-12-07T17:49:37.509729+00:00"
+}

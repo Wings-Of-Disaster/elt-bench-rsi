@@ -1,0 +1,16 @@
+{
+  "status": "prepared_no_model_or_cloud_calls",
+  "task": "trains",
+  "source_receipt": "/root/Repo/elt_bench_rlvr/artifacts/reproducible_trains_export_20261207/source_receipt.json",
+  "source_row_counts": {
+    "cars": 63,
+    "trains": 20
+  },
+  "targets": [
+    "trains"
+  ],
+  "source_transport_only_replaced": true,
+  "credential_reads": 0,
+  "model_calls": 0,
+  "cloud_calls": 0
+}
