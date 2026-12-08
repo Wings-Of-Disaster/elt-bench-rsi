@@ -24,7 +24,8 @@ One real acknowledged update; four diagnostic rewards [1,0,0,0]. This diagnostic
 4. Concise implementation design
 Design content: docs/submission_design.txt.
 Covers task/state, prompts/tools/termination, destination extension, correctness/reward, training, reward hacking, efficiency and measured RSI extension.
-Final submission requires a Google Doc link as well as the repository link.
+Verified native Google Doc: https://docs.google.com/document/d/1RrgzlcsTSZ8034Ppr1FHaa9b36AFtOjL9z9cK0tzknk
+Public link access is enabled for viewing and commenting.
 
 Detailed local-model study: docs/successor_stage_results.txt.
 Current machine-readable aggregate: results/current_results.json.
